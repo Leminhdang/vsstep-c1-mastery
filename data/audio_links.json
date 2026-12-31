@@ -1,0 +1,1574 @@
+{
+  "_comment": "Mỗi mục: 'src' = file nghe, 'transcript' = lời thoại, 'segments' = kịch bản để tools/make_audio.py tạo lại file nghe ([giọng, lời] hoặc số giây im lặng). Nếu có file nghe riêng, chỉ cần đổi 'src'.",
+  "audio-b2-l2": {
+    "title": "Lecture 01: Urban Microclimates & Biophilic Architecture",
+    "src": "assets/audio/audio-b2-l2.m4a",
+    "transcript": "Welcome to today's lecture on urban microclimates and biophilic architecture. As metropolitan populations continue to expand, cities increasingly suffer from the urban heat island effect, where dense concrete and asphalt absorb solar radiation and elevate ambient temperatures by up to four degrees Celsius. In response, contemporary architects are turning to biophilic design, integrating vertical forests, permeable pavements, and living roofs into high-rise structures. Far from being merely aesthetic embellishments, these vegetative surfaces facilitate evapotranspiration, sequester carbon, and significantly mitigate thermal stress. Furthermore, empirical studies suggest that regular exposure to natural elements within built environments lowers cortisol levels and enhances cognitive restoration among city dwellers.",
+    "segments": [
+      [
+        "W",
+        "Welcome to today's lecture on urban microclimates and biophilic architecture."
+      ],
+      0.4,
+      [
+        "W",
+        "As metropolitan populations continue to expand, cities increasingly suffer from the urban heat island effect, where dense concrete and asphalt absorb solar radiation and elevate ambient temperatures by up to four degrees Celsius."
+      ],
+      0.4,
+      [
+        "W",
+        "In response, contemporary architects are turning to biophilic design, integrating vertical forests, permeable pavements, and living roofs into high-rise structures."
+      ],
+      0.4,
+      [
+        "W",
+        "Far from being merely aesthetic embellishments, these vegetative surfaces facilitate evapotranspiration, sequester carbon, and significantly mitigate thermal stress."
+      ],
+      0.4,
+      [
+        "W",
+        "Furthermore, empirical studies suggest that regular exposure to natural elements within built environments lowers cortisol levels and enhances cognitive restoration among city dwellers."
+      ],
+      0.4
+    ]
+  },
+  "audio-b2-l3": {
+    "title": "Lecture 02: The Economics of Attention and Deep Work",
+    "src": "assets/audio/audio-b2-l3.m4a",
+    "transcript": "In an era characterized by relentless digital notifications, human attention has become a scarce economic commodity. Tech platforms are engineered to capture user engagement through variable reward schedules, inadvertently fragmenting our capacity for sustained concentration. Cal Newport's concept of deep work emphasizes the ability to focus without distraction on cognitively demanding tasks. To cultivate this skill, individuals must establish deliberate boundaries, such as scheduling uninterrupted blocks of time and resisting the urge to check messages compulsively. Ultimately, those who master deep work gain a decisive competitive advantage in an economy that increasingly rewards complex problem-solving over superficial multitasking.",
+    "segments": [
+      [
+        "M",
+        "In an era characterized by relentless digital notifications, human attention has become a scarce economic commodity."
+      ],
+      0.4,
+      [
+        "M",
+        "Tech platforms are engineered to capture user engagement through variable reward schedules, inadvertently fragmenting our capacity for sustained concentration."
+      ],
+      0.4,
+      [
+        "M",
+        "Cal Newport's concept of deep work emphasizes the ability to focus without distraction on cognitively demanding tasks."
+      ],
+      0.4,
+      [
+        "M",
+        "To cultivate this skill, individuals must establish deliberate boundaries, such as scheduling uninterrupted blocks of time and resisting the urge to check messages compulsively."
+      ],
+      0.4,
+      [
+        "M",
+        "Ultimately, those who master deep work gain a decisive competitive advantage in an economy that increasingly rewards complex problem-solving over superficial multitasking."
+      ],
+      0.4
+    ]
+  },
+  "audio-b2-l7": {
+    "title": "Short announcements & messages",
+    "src": "assets/audio/audio-b2-l7.m4a",
+    "transcript": "<strong>Narrator:</strong> Announcement one.<br><br><strong>Woman:</strong> Good afternoon, passengers. Due to a signalling fault near Bien Hoa, the four fifteen service to Nha Trang will now depart at five o'clock. The platform remains unchanged. Passengers with onward connections should speak to staff at the information desk rather than the ticket office.<br><br><strong>Narrator:</strong> Announcement two.<br><br><strong>Man:</strong> Hello, this is Mark Ellis from the Language Centre. I'm calling about your speaking test on Thursday. The examiner is unwell, but instead of cancelling we've found a replacement, so please come at the same time. The one difference is the room: it's now B twelve, not B twenty. No need to call back.<br><br><strong>Narrator:</strong> Announcement three.<br><br><strong>Woman:</strong> Welcome to the City Museum. The ceramics gallery is closed for restoration until March. By way of apology, today's tickets also give you free entry to the photography exhibition, which normally carries a separate charge. Please keep your ticket, as you'll be asked to show it on the second floor.<br><br><strong>Narrator:</strong> Announcement four.<br><br><strong>Man:</strong> Attention, all staff. Tomorrow's fire drill will take place at ten thirty. You may have heard that lifts will be available for those carrying equipment. That is not the case. Leave equipment where it is and use the stairs. The drill should last no more than fifteen minutes.<br><br><strong>Narrator:</strong> Announcement five.<br><br><strong>Woman:</strong> Hi Linh, it's Sarah. I've read your translation. The terminology is spot on, and I wouldn't change a word of the legal section. The introduction, though, reads a little like a contract. Remember it's for the general public. Could you loosen it up and send it back by Friday?<br><br><strong>Narrator:</strong> Announcement six.<br><br><strong>Man:</strong> Students are reminded that the deadline for thesis proposals is the twentieth, not the thirtieth as printed in the handbook. Late proposals will be considered only with a medical certificate. If you have already submitted yours, you don't need to do anything further.",
+    "segments": [
+      [
+        "N",
+        "Announcement one."
+      ],
+      1,
+      [
+        "W",
+        "Good afternoon, passengers. Due to a signalling fault near Bien Hoa, the four fifteen service to Nha Trang will now depart at five o'clock. The platform remains unchanged. Passengers with onward connections should speak to staff at the information desk rather than the ticket office."
+      ],
+      3,
+      [
+        "N",
+        "Announcement two."
+      ],
+      1,
+      [
+        "M",
+        "Hello, this is Mark Ellis from the Language Centre. I'm calling about your speaking test on Thursday. The examiner is unwell, but instead of cancelling we've found a replacement, so please come at the same time. The one difference is the room: it's now B twelve, not B twenty. No need to call back."
+      ],
+      3,
+      [
+        "N",
+        "Announcement three."
+      ],
+      1,
+      [
+        "W2",
+        "Welcome to the City Museum. The ceramics gallery is closed for restoration until March. By way of apology, today's tickets also give you free entry to the photography exhibition, which normally carries a separate charge. Please keep your ticket, as you'll be asked to show it on the second floor."
+      ],
+      3,
+      [
+        "N",
+        "Announcement four."
+      ],
+      1,
+      [
+        "M2",
+        "Attention, all staff. Tomorrow's fire drill will take place at ten thirty. You may have heard that lifts will be available for those carrying equipment. That is not the case. Leave equipment where it is and use the stairs. The drill should last no more than fifteen minutes."
+      ],
+      3,
+      [
+        "N",
+        "Announcement five."
+      ],
+      1,
+      [
+        "W",
+        "Hi Linh, it's Sarah. I've read your translation. The terminology is spot on, and I wouldn't change a word of the legal section. The introduction, though, reads a little like a contract. Remember it's for the general public. Could you loosen it up and send it back by Friday?"
+      ],
+      3,
+      [
+        "N",
+        "Announcement six."
+      ],
+      1,
+      [
+        "M",
+        "Students are reminded that the deadline for thesis proposals is the twentieth, not the thirtieth as printed in the handbook. Late proposals will be considered only with a medical certificate. If you have already submitted yours, you don't need to do anything further."
+      ],
+      2
+    ]
+  },
+  "audio-b2-l8": {
+    "title": "Two conversations: a thesis tutorial & a hotel complaint",
+    "src": "assets/audio/audio-b2-l8.m4a",
+    "transcript": "<strong>Narrator:</strong> Conversation one. You will hear a student talking to her supervisor.<br><br><strong>Man:</strong> Come in, Mai. I've read your chapter. How do you feel about it?<br><br><strong>Woman:</strong> Honestly? I'm not sure it hangs together. I've read so much about subtitling that I tried to include everything.<br><br><strong>Man:</strong> That's exactly what struck me. Your analysis of the film dialogue is excellent, but the reader has to get through twenty pages of background to reach it.<br><br><strong>Woman:</strong> So should I cut the literature review?<br><br><strong>Man:</strong> Not cut it, reorganise it. At the moment you go author by author. Try grouping them by the problem they address: humour, say, or politeness.<br><br><strong>Woman:</strong> That makes sense. I was worried you'd say my sample was too small. It's only three films.<br><br><strong>Man:</strong> For a study that goes into this much depth, three is plenty. I'd worry more if you had ten.<br><br><strong>Woman:</strong> That's a relief. Shall I send you the new version next week?<br><br><strong>Man:</strong> I'm at a conference until the eighteenth, so take your time. Actually, before you rewrite anything, send me a one-page outline. It's easier to fix a plan than a chapter.<br><br><strong>Narrator:</strong> Conversation two. You will hear a guest speaking to a hotel manager.<br><br><strong>Woman:</strong> Good morning. I understand you wanted to see me about your room?<br><br><strong>Man:</strong> Yes. I booked a quiet room, and I've spent two nights above a karaoke bar.<br><br><strong>Woman:</strong> I'm so sorry. Was that request on your booking?<br><br><strong>Man:</strong> It was, and I have the confirmation email. To be fair, your receptionist was very polite about it. She just said she wasn't authorised to move me.<br><br><strong>Woman:</strong> She should have called me. I can offer you a garden room from tonight. It's one category higher, at no extra cost.<br><br><strong>Man:</strong> I appreciate that, but I check out tomorrow. It hardly seems worth packing twice.<br><br><strong>Woman:</strong> I understand. In that case, may I take last night off your bill?<br><br><strong>Man:</strong> That would be fair. And could you mention the bar on your website? I'd have booked elsewhere if I'd known.<br><br><strong>Woman:</strong> That's a reasonable point. I'll raise it with our marketing team today.",
+    "segments": [
+      [
+        "N",
+        "Conversation one. You will hear a student talking to her supervisor."
+      ],
+      1.5,
+      [
+        "M",
+        "Come in, Mai. I've read your chapter. How do you feel about it?"
+      ],
+      [
+        "W",
+        "Honestly? I'm not sure it hangs together. I've read so much about subtitling that I tried to include everything."
+      ],
+      [
+        "M",
+        "That's exactly what struck me. Your analysis of the film dialogue is excellent, but the reader has to get through twenty pages of background to reach it."
+      ],
+      [
+        "W",
+        "So should I cut the literature review?"
+      ],
+      [
+        "M",
+        "Not cut it, reorganise it. At the moment you go author by author. Try grouping them by the problem they address: humour, say, or politeness."
+      ],
+      [
+        "W",
+        "That makes sense. I was worried you'd say my sample was too small. It's only three films."
+      ],
+      [
+        "M",
+        "For a study that goes into this much depth, three is plenty. I'd worry more if you had ten."
+      ],
+      [
+        "W",
+        "That's a relief. Shall I send you the new version next week?"
+      ],
+      [
+        "M",
+        "I'm at a conference until the eighteenth, so take your time. Actually, before you rewrite anything, send me a one-page outline. It's easier to fix a plan than a chapter."
+      ],
+      3,
+      [
+        "N",
+        "Conversation two. You will hear a guest speaking to a hotel manager."
+      ],
+      1.5,
+      [
+        "W2",
+        "Good morning. I understand you wanted to see me about your room?"
+      ],
+      [
+        "M2",
+        "Yes. I booked a quiet room, and I've spent two nights above a karaoke bar."
+      ],
+      [
+        "W2",
+        "I'm so sorry. Was that request on your booking?"
+      ],
+      [
+        "M2",
+        "It was, and I have the confirmation email. To be fair, your receptionist was very polite about it. She just said she wasn't authorised to move me."
+      ],
+      [
+        "W2",
+        "She should have called me. I can offer you a garden room from tonight. It's one category higher, at no extra cost."
+      ],
+      [
+        "M2",
+        "I appreciate that, but I check out tomorrow. It hardly seems worth packing twice."
+      ],
+      [
+        "W2",
+        "I understand. In that case, may I take last night off your bill?"
+      ],
+      [
+        "M2",
+        "That would be fair. And could you mention the bar on your website? I'd have booked elsewhere if I'd known."
+      ],
+      [
+        "W2",
+        "That's a reasonable point. I'll raise it with our marketing team today."
+      ],
+      2
+    ]
+  },
+  "audio-b2-l9": {
+    "title": "Talk: Why we remember unfinished tasks",
+    "src": "assets/audio/audio-b2-l9.m4a",
+    "transcript": "<strong>Woman:</strong> Today I'd like to look at a small puzzle of everyday memory. Why does a task we haven't finished nag at us, while the ones we've completed slip quietly away?<br><br><strong>Woman:</strong> The question is usually traced back to the nineteen twenties and a psychologist named Bluma Zeigarnik. The story goes that she and her colleagues noticed that waiters could recall complicated orders perfectly, until the bill was paid. After that, the details were gone. In her experiments, people were interrupted during some tasks and allowed to finish others, and she reported that the interrupted ones were remembered better.<br><br><strong>Woman:</strong> Now, a word of caution. Later researchers have not always been able to reproduce this result, and it seems to depend on such things as how much people care about the task. So please don't leave here thinking it's a law of nature.<br><br><strong>Woman:</strong> What has attracted more recent interest is a practical question: does the nagging stop only when the job is done? Apparently not. There's evidence that simply making a specific plan, deciding when and where you'll finish something, can free up attention almost as well as finishing it.<br><br><strong>Woman:</strong> For you as students, the lesson is not to leave essays half written in the hope of remembering them. It's rather this. When you stop work for the day, don't just close the laptop. Write down the very next step. You'll sleep better, and starting again tomorrow will be far less painful.",
+    "segments": [
+      [
+        "W",
+        "Today I'd like to look at a small puzzle of everyday memory. Why does a task we haven't finished nag at us, while the ones we've completed slip quietly away?"
+      ],
+      0.6,
+      [
+        "W",
+        "The question is usually traced back to the nineteen twenties and a psychologist named Bluma Zeigarnik. The story goes that she and her colleagues noticed that waiters could recall complicated orders perfectly, until the bill was paid. After that, the details were gone. In her experiments, people were interrupted during some tasks and allowed to finish others, and she reported that the interrupted ones were remembered better."
+      ],
+      0.6,
+      [
+        "W",
+        "Now, a word of caution. Later researchers have not always been able to reproduce this result, and it seems to depend on such things as how much people care about the task. So please don't leave here thinking it's a law of nature."
+      ],
+      0.6,
+      [
+        "W",
+        "What has attracted more recent interest is a practical question: does the nagging stop only when the job is done? Apparently not. There's evidence that simply making a specific plan, deciding when and where you'll finish something, can free up attention almost as well as finishing it."
+      ],
+      0.6,
+      [
+        "W",
+        "For you as students, the lesson is not to leave essays half written in the hope of remembering them. It's rather this. When you stop work for the day, don't just close the laptop. Write down the very next step. You'll sleep better, and starting again tomorrow will be far less painful."
+      ],
+      2
+    ]
+  },
+  "audio-full-1-p1": {
+    "title": "Part 1 – Announcements (câu 1–8)",
+    "src": "assets/audio/audio-full-1-p1.m4a",
+    "transcript": "<strong>Narrator:</strong> VSTEP practice test. Listening, part one. You will hear eight short announcements or messages. There is one question for each. You will hear each recording once only.<br><br><strong>Narrator:</strong> Question 1.<br><br><strong>Woman:</strong> Good morning, shoppers. The food hall on the ground floor will close at two this afternoon for stocktaking, but the rooftop café will stay open until our usual closing time of nine. Customers with click and collect orders can pick them up at the main entrance.<br><br><strong>Narrator:</strong> Question 2.<br><br><strong>Man:</strong> Hi Emma, it's David from the travel agency. Your flight to Singapore is confirmed, but the hotel you wanted is full on the first night. I could book you into its sister hotel for that night, or move the whole trip back a day. Let me know which you'd prefer before noon, because the fare expires then.<br><br><strong>Narrator:</strong> Question 3.<br><br><strong>Woman:</strong> This is a message for residents of Block C. The water will be turned off on Wednesday from nine until noon while we replace a pump. This is not, as some of you feared, connected with last week's leak, which has been fully repaired. Please store enough water for the morning.<br><br><strong>Narrator:</strong> Question 4.<br><br><strong>Man:</strong> Welcome aboard the Riverside cruise. Because the tide is unusually high, we can't pass beneath the old bridge today, so we'll be turning round at the market instead. The trip will still last ninety minutes, as we'll be spending longer at the floating village.<br><br><strong>Narrator:</strong> Question 5.<br><br><strong>Woman:</strong> Hello, Professor Lam's office here. The professor enjoyed your application essay and would like to interview you. Before that, she needs a second reference, since one of your two referees has not replied. Could you either remind that person or suggest somebody else?<br><br><strong>Narrator:</strong> Question 6.<br><br><strong>Man:</strong> Attention, library users. From Monday, laptops may be borrowed for four hours rather than two. To make this possible, we're no longer accepting reservations. Laptops will be given out on a first come, first served basis at the desk on level one.<br><br><strong>Narrator:</strong> Question 7.<br><br><strong>Woman:</strong> Good evening. Tonight's performance will begin fifteen minutes late, as one of our musicians has been held up in traffic. The bar will remain open in the meantime. We'd also like to remind you that photography is welcome during the final song, but not before.<br><br><strong>Narrator:</strong> Question 8.<br><br><strong>Man:</strong> Hi, it's Raj. I've just come out of the client meeting. They loved the design and didn't even blink at the price. What bothers them is the schedule. They want everything finished by June, and I said I'd have to talk to you first. Ring me when you're free.<br><br><strong>Narrator:</strong> That is the end of part one.",
+    "segments": [
+      [
+        "N",
+        "VSTEP practice test. Listening, part one. You will hear eight short announcements or messages. There is one question for each. You will hear each recording once only."
+      ],
+      3,
+      [
+        "N",
+        "Question 1."
+      ],
+      4,
+      [
+        "W",
+        "Good morning, shoppers. The food hall on the ground floor will close at two this afternoon for stocktaking, but the rooftop café will stay open until our usual closing time of nine. Customers with click and collect orders can pick them up at the main entrance."
+      ],
+      9,
+      [
+        "N",
+        "Question 2."
+      ],
+      4,
+      [
+        "M",
+        "Hi Emma, it's David from the travel agency. Your flight to Singapore is confirmed, but the hotel you wanted is full on the first night. I could book you into its sister hotel for that night, or move the whole trip back a day. Let me know which you'd prefer before noon, because the fare expires then."
+      ],
+      9,
+      [
+        "N",
+        "Question 3."
+      ],
+      4,
+      [
+        "W2",
+        "This is a message for residents of Block C. The water will be turned off on Wednesday from nine until noon while we replace a pump. This is not, as some of you feared, connected with last week's leak, which has been fully repaired. Please store enough water for the morning."
+      ],
+      9,
+      [
+        "N",
+        "Question 4."
+      ],
+      4,
+      [
+        "M2",
+        "Welcome aboard the Riverside cruise. Because the tide is unusually high, we can't pass beneath the old bridge today, so we'll be turning round at the market instead. The trip will still last ninety minutes, as we'll be spending longer at the floating village."
+      ],
+      9,
+      [
+        "N",
+        "Question 5."
+      ],
+      4,
+      [
+        "W",
+        "Hello, Professor Lam's office here. The professor enjoyed your application essay and would like to interview you. Before that, she needs a second reference, since one of your two referees has not replied. Could you either remind that person or suggest somebody else?"
+      ],
+      9,
+      [
+        "N",
+        "Question 6."
+      ],
+      4,
+      [
+        "M",
+        "Attention, library users. From Monday, laptops may be borrowed for four hours rather than two. To make this possible, we're no longer accepting reservations. Laptops will be given out on a first come, first served basis at the desk on level one."
+      ],
+      9,
+      [
+        "N",
+        "Question 7."
+      ],
+      4,
+      [
+        "W2",
+        "Good evening. Tonight's performance will begin fifteen minutes late, as one of our musicians has been held up in traffic. The bar will remain open in the meantime. We'd also like to remind you that photography is welcome during the final song, but not before."
+      ],
+      9,
+      [
+        "N",
+        "Question 8."
+      ],
+      4,
+      [
+        "M2",
+        "Hi, it's Raj. I've just come out of the client meeting. They loved the design and didn't even blink at the price. What bothers them is the schedule. They want everything finished by June, and I said I'd have to talk to you first. Ring me when you're free."
+      ],
+      9,
+      [
+        "N",
+        "That is the end of part one."
+      ],
+      2
+    ]
+  },
+  "audio-full-1-p2": {
+    "title": "Part 2 – Conversations (câu 9–20)",
+    "src": "assets/audio/audio-full-1-p2.m4a",
+    "transcript": "<strong>Narrator:</strong> Listening, part two. You will hear three conversations. There are four questions for each conversation.<br><br><strong>Narrator:</strong> Conversation one. Questions nine to twelve. Two colleagues are talking about a training course. You have some time to read the questions.<br><br><strong>Woman:</strong> Hi Tom. How was the negotiation course? I'm thinking of signing up.<br><br><strong>Man:</strong> Better than I expected, actually. I went in thinking it would be two days of slides, but we were on our feet role playing from the first hour.<br><br><strong>Woman:</strong> Oh dear. I hate role play.<br><br><strong>Man:</strong> So do I, normally. But they film you, and then you watch it with a coach. It was excruciating, and it was also by far the most useful part. I discovered that I start talking whenever there's a silence.<br><br><strong>Woman:</strong> That's supposed to be a mistake, isn't it?<br><br><strong>Man:</strong> A costly one. In one exercise I lowered my price twice before the other side had said a word.<br><br><strong>Woman:</strong> And is it worth the money? It isn't cheap.<br><br><strong>Man:</strong> The company pays, as long as you apply before the end of the quarter. What I would say is, don't go in the week of a big deadline. I was answering emails at midnight.<br><br><strong>Woman:</strong> Good point. My report's due on the tenth, so I'll go for the November session. Could you send me the link to the form?<br><br><strong>Man:</strong> I'll do it now, before I forget.<br><br><strong>Narrator:</strong> Conversation two. Questions thirteen to sixteen. A student is talking to an adviser at a university. You have some time to read the questions.<br><br><strong>Man:</strong> Hello. I'd like to ask about dropping a course. It's Introduction to Statistics.<br><br><strong>Woman:</strong> All right. May I ask why? You're nearly halfway through.<br><br><strong>Man:</strong> It isn't that I can't follow it. I've started working evenings at a hotel, and the classes are at eight in the morning. I'm falling asleep.<br><br><strong>Woman:</strong> I see. Well, the deadline for dropping a course without a penalty was last Friday, I'm afraid. If you withdraw now, it will appear on your record, and you won't get the fee back.<br><br><strong>Man:</strong> Oh. I thought I had until the end of the month.<br><br><strong>Woman:</strong> That's the deadline for changing groups, which might actually be your answer. The same course is taught online on Saturday afternoons, and there are still a few places.<br><br><strong>Man:</strong> Really? Would my marks so far be transferred?<br><br><strong>Woman:</strong> Your quiz marks would. The group project is different, though. You'd have to join a new team, and they've already chosen their topic.<br><br><strong>Man:</strong> That's fine. Honestly, my present team has hardly met.<br><br><strong>Woman:</strong> Then fill in this form and get your lecturer's signature. The lecturer, mind you, not the department secretary. People get that wrong all the time.<br><br><strong>Narrator:</strong> Conversation three. Questions seventeen to twenty. A radio presenter is interviewing a literary translator. You have some time to read the questions.<br><br><strong>Man:</strong> My guest tonight is the translator Helen Marsh. Helen, your new book took four years. Was it the length?<br><br><strong>Woman:</strong> It's barely two hundred pages. No, it was the narrator. She's eight years old at the start and nearly forty by the end, and her language grows up with her. I had to find a voice that aged.<br><br><strong>Man:</strong> How did you go about it?<br><br><strong>Woman:</strong> I didn't translate it in order. I did the last chapter first, so that I knew where she was heading, and then worked back. I also spent a lot of time listening to my niece.<br><br><strong>Man:</strong> Were you in touch with the author?<br><br><strong>Woman:</strong> Constantly, at first. She was generous with her time, but after a while I realised I was asking permission for every comma. So I stopped writing to her for six months. I think the book is better for it, and she's kind enough to agree.<br><br><strong>Man:</strong> People say translation is under threat from machines.<br><br><strong>Woman:</strong> For instruction manuals, that ship has sailed, and I can't say I'm sorry. With fiction, I use software now and then to check I haven't skipped a line. But it gives you the likeliest sentence, and good writers don't write the likeliest sentence.<br><br><strong>Man:</strong> And what's next?<br><br><strong>Woman:</strong> My publisher wants another novel. I've told them I'm doing poetry, which pays nothing at all. They took it surprisingly well.<br><br><strong>Narrator:</strong> That is the end of part two.",
+    "segments": [
+      [
+        "N",
+        "Listening, part two. You will hear three conversations. There are four questions for each conversation."
+      ],
+      3,
+      [
+        "N",
+        "Conversation one. Questions nine to twelve. Two colleagues are talking about a training course. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W",
+        "Hi Tom. How was the negotiation course? I'm thinking of signing up."
+      ],
+      [
+        "M",
+        "Better than I expected, actually. I went in thinking it would be two days of slides, but we were on our feet role playing from the first hour."
+      ],
+      [
+        "W",
+        "Oh dear. I hate role play."
+      ],
+      [
+        "M",
+        "So do I, normally. But they film you, and then you watch it with a coach. It was excruciating, and it was also by far the most useful part. I discovered that I start talking whenever there's a silence."
+      ],
+      [
+        "W",
+        "That's supposed to be a mistake, isn't it?"
+      ],
+      [
+        "M",
+        "A costly one. In one exercise I lowered my price twice before the other side had said a word."
+      ],
+      [
+        "W",
+        "And is it worth the money? It isn't cheap."
+      ],
+      [
+        "M",
+        "The company pays, as long as you apply before the end of the quarter. What I would say is, don't go in the week of a big deadline. I was answering emails at midnight."
+      ],
+      [
+        "W",
+        "Good point. My report's due on the tenth, so I'll go for the November session. Could you send me the link to the form?"
+      ],
+      [
+        "M",
+        "I'll do it now, before I forget."
+      ],
+      18,
+      [
+        "N",
+        "Conversation two. Questions thirteen to sixteen. A student is talking to an adviser at a university. You have some time to read the questions."
+      ],
+      15,
+      [
+        "M2",
+        "Hello. I'd like to ask about dropping a course. It's Introduction to Statistics."
+      ],
+      [
+        "W2",
+        "All right. May I ask why? You're nearly halfway through."
+      ],
+      [
+        "M2",
+        "It isn't that I can't follow it. I've started working evenings at a hotel, and the classes are at eight in the morning. I'm falling asleep."
+      ],
+      [
+        "W2",
+        "I see. Well, the deadline for dropping a course without a penalty was last Friday, I'm afraid. If you withdraw now, it will appear on your record, and you won't get the fee back."
+      ],
+      [
+        "M2",
+        "Oh. I thought I had until the end of the month."
+      ],
+      [
+        "W2",
+        "That's the deadline for changing groups, which might actually be your answer. The same course is taught online on Saturday afternoons, and there are still a few places."
+      ],
+      [
+        "M2",
+        "Really? Would my marks so far be transferred?"
+      ],
+      [
+        "W2",
+        "Your quiz marks would. The group project is different, though. You'd have to join a new team, and they've already chosen their topic."
+      ],
+      [
+        "M2",
+        "That's fine. Honestly, my present team has hardly met."
+      ],
+      [
+        "W2",
+        "Then fill in this form and get your lecturer's signature. The lecturer, mind you, not the department secretary. People get that wrong all the time."
+      ],
+      18,
+      [
+        "N",
+        "Conversation three. Questions seventeen to twenty. A radio presenter is interviewing a literary translator. You have some time to read the questions."
+      ],
+      15,
+      [
+        "M",
+        "My guest tonight is the translator Helen Marsh. Helen, your new book took four years. Was it the length?"
+      ],
+      [
+        "W",
+        "It's barely two hundred pages. No, it was the narrator. She's eight years old at the start and nearly forty by the end, and her language grows up with her. I had to find a voice that aged."
+      ],
+      [
+        "M",
+        "How did you go about it?"
+      ],
+      [
+        "W",
+        "I didn't translate it in order. I did the last chapter first, so that I knew where she was heading, and then worked back. I also spent a lot of time listening to my niece."
+      ],
+      [
+        "M",
+        "Were you in touch with the author?"
+      ],
+      [
+        "W",
+        "Constantly, at first. She was generous with her time, but after a while I realised I was asking permission for every comma. So I stopped writing to her for six months. I think the book is better for it, and she's kind enough to agree."
+      ],
+      [
+        "M",
+        "People say translation is under threat from machines."
+      ],
+      [
+        "W",
+        "For instruction manuals, that ship has sailed, and I can't say I'm sorry. With fiction, I use software now and then to check I haven't skipped a line. But it gives you the likeliest sentence, and good writers don't write the likeliest sentence."
+      ],
+      [
+        "M",
+        "And what's next?"
+      ],
+      [
+        "W",
+        "My publisher wants another novel. I've told them I'm doing poetry, which pays nothing at all. They took it surprisingly well."
+      ],
+      18,
+      [
+        "N",
+        "That is the end of part two."
+      ],
+      2
+    ]
+  },
+  "audio-full-1-p3": {
+    "title": "Part 3 – Talks & Lectures (câu 21–35)",
+    "src": "assets/audio/audio-full-1-p3.m4a",
+    "transcript": "<strong>Narrator:</strong> Listening, part three. You will hear three talks or lectures. There are five questions for each.<br><br><strong>Narrator:</strong> Talk one. Questions twenty-one to twenty-five. You will hear a talk about night markets. You have some time to read the questions.<br><br><strong>Woman:</strong> When city officials think about night markets, they usually think about problems: noise, rubbish, blocked pavements. This evening I'd like to persuade you to see them as something else, namely as a kind of school.<br><br><strong>Woman:</strong> Consider how a small food business normally starts. You need a lease, equipment, perhaps a loan, all before you've sold a single bowl of noodles. A market stall turns that around. For a modest nightly fee, you can find out whether anyone wants what you're cooking. If they don't, you've lost a week, not your savings. Several restaurant owners I interviewed told me that their first menu was a disaster, and that they were grateful to have failed so cheaply.<br><br><strong>Woman:</strong> The second thing a market teaches is speed. A stallholder gets a reaction within seconds. You see the face, you hear the comment, and you adjust the recipe the next night. No consultant can give you that.<br><br><strong>Woman:</strong> Now, I'm not suggesting that anything goes. The complaints of residents are often justified. But the usual response, which is to move the market to an empty site on the edge of town, tends to kill it, because markets live on people who happen to be passing. What does work, in my experience, is less dramatic: fixed closing times, shared bins, and one person whom residents can actually telephone.<br><br><strong>Woman:</strong> So the next time somebody proposes closing a night market, I hope you'll ask a simple question. Not how much rubbish does it leave, but how many businesses did it start?<br><br><strong>Narrator:</strong> Talk two. Questions twenty-six to thirty. You will hear part of a lecture about maps. You have some time to read the questions.<br><br><strong>Man:</strong> We tend to trust maps. If a novel contradicts itself, we shrug, but if a map is wrong, we feel almost betrayed. In today's lecture I want to suggest that every map, including a perfectly accurate one, is an argument.<br><br><strong>Man:</strong> Let's begin with an unavoidable problem. The earth is round and paper is flat. You cannot flatten a globe without distorting something, whether shape, area, distance or direction. The well known Mercator projection, which dates from fifteen sixty-nine, keeps angles correct. That was exactly what sailors needed to steer by. The cost is that areas swell as you move away from the equator, so Greenland looks roughly as large as Africa, when Africa is in fact about fourteen times larger.<br><br><strong>Man:</strong> Was Mercator trying to deceive anyone? I don't believe so. He made a tool for navigation. The trouble began when that tool was hung on classroom walls, where nobody was navigating anything. A map that is excellent for one purpose can mislead when it is borrowed for another.<br><br><strong>Man:</strong> The second kind of choice is less technical: what to leave out. A map that showed everything would be useless. The underground railway map in many cities sacrifices true distance so that you can see at once where to change trains. Few passengers object, although the odd tourist does take a train between two stations that are a three minute walk apart.<br><br><strong>Man:</strong> So, for next week, I'd like you to choose any map you use regularly. Don't tell me whether it's accurate. Tell me what it was made for, and who might be badly served by it.<br><br><strong>Narrator:</strong> Talk three. Questions thirty-one to thirty-five. You will hear a talk about boredom. You have some time to read the questions.<br><br><strong>Woman:</strong> I'm going to defend something that has very few friends: boredom. Most of us now carry a device whose chief purpose, one sometimes feels, is to make sure that we never experience it.<br><br><strong>Woman:</strong> Let me be precise about what I mean. Boredom is not the same as rest, and it isn't laziness either. A lazy person is content to do nothing. A bored person wants to do something but can't find anything satisfying. It is, if you like, an itch. And the point of an itch is that it makes you move.<br><br><strong>Woman:</strong> Some psychologists have argued that this restlessness can be useful. In certain experiments, people who were first given a dull task, such as copying out telephone numbers, went on to produce more ideas in a creative exercise. I wouldn't build a philosophy on that. The effects are modest, and not every study finds them. But it does fit with what many writers and scientists say about their own working lives: ideas arrive in the shower, on the bus, in the queue.<br><br><strong>Woman:</strong> The difficulty is that we've become very good at scratching the itch before it has done its job. The moment a queue forms, out comes the phone. I'm not telling you to throw it away. I certainly haven't. What I tried, last spring, was leaving it in my bag on the journey to work. For the first week I was simply irritable. By the third, I'd planned two lectures and, rather to my surprise, begun talking to the man who sells me coffee.<br><br><strong>Woman:</strong> I should add that there's a darker kind of boredom, the sort that comes from having no choices, in a dead end job, say, or a long illness. That deserves sympathy, not praise. What I'm recommending is a small dose, freely chosen.<br><br><strong>Narrator:</strong> That is the end of the listening test.",
+    "segments": [
+      [
+        "N",
+        "Listening, part three. You will hear three talks or lectures. There are five questions for each."
+      ],
+      3,
+      [
+        "N",
+        "Talk one. Questions twenty-one to twenty-five. You will hear a talk about night markets. You have some time to read the questions."
+      ],
+      18,
+      [
+        "W2",
+        "When city officials think about night markets, they usually think about problems: noise, rubbish, blocked pavements. This evening I'd like to persuade you to see them as something else, namely as a kind of school."
+      ],
+      0.6,
+      [
+        "W2",
+        "Consider how a small food business normally starts. You need a lease, equipment, perhaps a loan, all before you've sold a single bowl of noodles. A market stall turns that around. For a modest nightly fee, you can find out whether anyone wants what you're cooking. If they don't, you've lost a week, not your savings. Several restaurant owners I interviewed told me that their first menu was a disaster, and that they were grateful to have failed so cheaply."
+      ],
+      0.6,
+      [
+        "W2",
+        "The second thing a market teaches is speed. A stallholder gets a reaction within seconds. You see the face, you hear the comment, and you adjust the recipe the next night. No consultant can give you that."
+      ],
+      0.6,
+      [
+        "W2",
+        "Now, I'm not suggesting that anything goes. The complaints of residents are often justified. But the usual response, which is to move the market to an empty site on the edge of town, tends to kill it, because markets live on people who happen to be passing. What does work, in my experience, is less dramatic: fixed closing times, shared bins, and one person whom residents can actually telephone."
+      ],
+      0.6,
+      [
+        "W2",
+        "So the next time somebody proposes closing a night market, I hope you'll ask a simple question. Not how much rubbish does it leave, but how many businesses did it start?"
+      ],
+      22,
+      [
+        "N",
+        "Talk two. Questions twenty-six to thirty. You will hear part of a lecture about maps. You have some time to read the questions."
+      ],
+      18,
+      [
+        "M",
+        "We tend to trust maps. If a novel contradicts itself, we shrug, but if a map is wrong, we feel almost betrayed. In today's lecture I want to suggest that every map, including a perfectly accurate one, is an argument."
+      ],
+      0.6,
+      [
+        "M",
+        "Let's begin with an unavoidable problem. The earth is round and paper is flat. You cannot flatten a globe without distorting something, whether shape, area, distance or direction. The well known Mercator projection, which dates from fifteen sixty-nine, keeps angles correct. That was exactly what sailors needed to steer by. The cost is that areas swell as you move away from the equator, so Greenland looks roughly as large as Africa, when Africa is in fact about fourteen times larger."
+      ],
+      0.6,
+      [
+        "M",
+        "Was Mercator trying to deceive anyone? I don't believe so. He made a tool for navigation. The trouble began when that tool was hung on classroom walls, where nobody was navigating anything. A map that is excellent for one purpose can mislead when it is borrowed for another."
+      ],
+      0.6,
+      [
+        "M",
+        "The second kind of choice is less technical: what to leave out. A map that showed everything would be useless. The underground railway map in many cities sacrifices true distance so that you can see at once where to change trains. Few passengers object, although the odd tourist does take a train between two stations that are a three minute walk apart."
+      ],
+      0.6,
+      [
+        "M",
+        "So, for next week, I'd like you to choose any map you use regularly. Don't tell me whether it's accurate. Tell me what it was made for, and who might be badly served by it."
+      ],
+      22,
+      [
+        "N",
+        "Talk three. Questions thirty-one to thirty-five. You will hear a talk about boredom. You have some time to read the questions."
+      ],
+      18,
+      [
+        "W",
+        "I'm going to defend something that has very few friends: boredom. Most of us now carry a device whose chief purpose, one sometimes feels, is to make sure that we never experience it."
+      ],
+      0.6,
+      [
+        "W",
+        "Let me be precise about what I mean. Boredom is not the same as rest, and it isn't laziness either. A lazy person is content to do nothing. A bored person wants to do something but can't find anything satisfying. It is, if you like, an itch. And the point of an itch is that it makes you move."
+      ],
+      0.6,
+      [
+        "W",
+        "Some psychologists have argued that this restlessness can be useful. In certain experiments, people who were first given a dull task, such as copying out telephone numbers, went on to produce more ideas in a creative exercise. I wouldn't build a philosophy on that. The effects are modest, and not every study finds them. But it does fit with what many writers and scientists say about their own working lives: ideas arrive in the shower, on the bus, in the queue."
+      ],
+      0.6,
+      [
+        "W",
+        "The difficulty is that we've become very good at scratching the itch before it has done its job. The moment a queue forms, out comes the phone. I'm not telling you to throw it away. I certainly haven't. What I tried, last spring, was leaving it in my bag on the journey to work. For the first week I was simply irritable. By the third, I'd planned two lectures and, rather to my surprise, begun talking to the man who sells me coffee."
+      ],
+      0.6,
+      [
+        "W",
+        "I should add that there's a darker kind of boredom, the sort that comes from having no choices, in a dead end job, say, or a long illness. That deserves sympathy, not praise. What I'm recommending is a small dose, freely chosen."
+      ],
+      22,
+      [
+        "N",
+        "That is the end of the listening test."
+      ],
+      1
+    ]
+  },
+  "audio-full-2-p1": {
+    "title": "Part 1 – Announcements (câu 1–8)",
+    "src": "assets/audio/audio-full-2-p1.m4a",
+    "transcript": "<strong>Narrator:</strong> VSTEP practice test two. Listening, part one. You will hear eight short announcements or messages. There is one question for each. You will hear each recording once only.<br><br><strong>Narrator:</strong> Question 1.<br><br><strong>Man:</strong> Attention, passengers on flight two one six to Da Nang. Boarding will now take place at gate nine instead of gate fourteen. The departure time has not changed, so please make your way there without delay. Passengers who need assistance should remain at gate fourteen, where a member of staff will meet them.<br><br><strong>Narrator:</strong> Question 2.<br><br><strong>Woman:</strong> Hello, Mr Hung, this is the dental clinic. We have you down for a check-up at three on Friday. The dentist has asked whether you could come at two instead, as she'd like to take an X-ray first. If that's impossible, keep the original time and we'll do the X-ray at your next visit. Just send us a text either way.<br><br><strong>Narrator:</strong> Question 3.<br><br><strong>Woman:</strong> Good morning, everyone, and welcome to the open day. The campus tour was due to start here, but with this rain we'll begin with the talk on scholarships in the main hall. The tour will follow at eleven, weather permitting. Lunch vouchers can be collected from the desk behind you.<br><br><strong>Narrator:</strong> Question 4.<br><br><strong>Man:</strong> This is a reminder from the swimming pool. From the first of next month, members will need to book lanes online. The price of membership is not going up, whatever you may have read on social media. Staff will be at reception all week to show you how the system works.<br><br><strong>Narrator:</strong> Question 5.<br><br><strong>Woman:</strong> Hi, Ben. It's Olivia, from upstairs. I'm afraid I've got your parcel. The courier left it with me on Tuesday and I went away the next morning without telling you. I'm back tonight after eight. Or, if it's urgent, my brother has a key and could let you in this afternoon.<br><br><strong>Narrator:</strong> Question 6.<br><br><strong>Man:</strong> Before we begin, a quick word about the workshop. You'll find a printed programme on your chair. Please ignore the second page. The session on contracts has been moved to the morning, and the correct order is on the screen behind me. Everything else is as printed.<br><br><strong>Narrator:</strong> Question 7.<br><br><strong>Woman:</strong> Customers are advised that the lift between the second and third floors is out of order. Engineers are on their way. If you are using a pushchair or a wheelchair, please ask any member of staff, who will take you up in the service lift at the back of the store.<br><br><strong>Narrator:</strong> Question 8.<br><br><strong>Man:</strong> Hi, Trang, it's Peter. Thanks for the draft brochure. The photographs are wonderful and the prices are all correct. I'm just wondering who it's aimed at. Half of it seems to be talking to families and half to business travellers. Could we meet tomorrow and settle on one or the other?<br><br><strong>Narrator:</strong> That is the end of part one.",
+    "segments": [
+      [
+        "N",
+        "VSTEP practice test two. Listening, part one. You will hear eight short announcements or messages. There is one question for each. You will hear each recording once only."
+      ],
+      3,
+      [
+        "N",
+        "Question 1."
+      ],
+      4,
+      [
+        "M",
+        "Attention, passengers on flight two one six to Da Nang. Boarding will now take place at gate nine instead of gate fourteen. The departure time has not changed, so please make your way there without delay. Passengers who need assistance should remain at gate fourteen, where a member of staff will meet them."
+      ],
+      9,
+      [
+        "N",
+        "Question 2."
+      ],
+      4,
+      [
+        "W2",
+        "Hello, Mr Hung, this is the dental clinic. We have you down for a check-up at three on Friday. The dentist has asked whether you could come at two instead, as she'd like to take an X-ray first. If that's impossible, keep the original time and we'll do the X-ray at your next visit. Just send us a text either way."
+      ],
+      9,
+      [
+        "N",
+        "Question 3."
+      ],
+      4,
+      [
+        "W",
+        "Good morning, everyone, and welcome to the open day. The campus tour was due to start here, but with this rain we'll begin with the talk on scholarships in the main hall. The tour will follow at eleven, weather permitting. Lunch vouchers can be collected from the desk behind you."
+      ],
+      9,
+      [
+        "N",
+        "Question 4."
+      ],
+      4,
+      [
+        "M2",
+        "This is a reminder from the swimming pool. From the first of next month, members will need to book lanes online. The price of membership is not going up, whatever you may have read on social media. Staff will be at reception all week to show you how the system works."
+      ],
+      9,
+      [
+        "N",
+        "Question 5."
+      ],
+      4,
+      [
+        "W2",
+        "Hi, Ben. It's Olivia, from upstairs. I'm afraid I've got your parcel. The courier left it with me on Tuesday and I went away the next morning without telling you. I'm back tonight after eight. Or, if it's urgent, my brother has a key and could let you in this afternoon."
+      ],
+      9,
+      [
+        "N",
+        "Question 6."
+      ],
+      4,
+      [
+        "M",
+        "Before we begin, a quick word about the workshop. You'll find a printed programme on your chair. Please ignore the second page. The session on contracts has been moved to the morning, and the correct order is on the screen behind me. Everything else is as printed."
+      ],
+      9,
+      [
+        "N",
+        "Question 7."
+      ],
+      4,
+      [
+        "W",
+        "Customers are advised that the lift between the second and third floors is out of order. Engineers are on their way. If you are using a pushchair or a wheelchair, please ask any member of staff, who will take you up in the service lift at the back of the store."
+      ],
+      9,
+      [
+        "N",
+        "Question 8."
+      ],
+      4,
+      [
+        "M2",
+        "Hi, Trang, it's Peter. Thanks for the draft brochure. The photographs are wonderful and the prices are all correct. I'm just wondering who it's aimed at. Half of it seems to be talking to families and half to business travellers. Could we meet tomorrow and settle on one or the other?"
+      ],
+      9,
+      [
+        "N",
+        "That is the end of part one."
+      ],
+      2
+    ]
+  },
+  "audio-full-2-p2": {
+    "title": "Part 2 – Conversations (câu 9–20)",
+    "src": "assets/audio/audio-full-2-p2.m4a",
+    "transcript": "<strong>Narrator:</strong> Listening, part two. You will hear three conversations. There are four questions for each conversation.<br><br><strong>Narrator:</strong> Conversation one. Questions nine to twelve. Two friends are talking about moving out of the city. You have some time to read the questions.<br><br><strong>Woman:</strong> So you've really done it. How's life in the countryside?<br><br><strong>Man:</strong> Quieter than I bargained for. The first night I couldn't sleep because there was nothing to hear.<br><br><strong>Woman:</strong> And the work? I assumed that would be the difficulty.<br><br><strong>Man:</strong> Oddly enough, no. The internet is faster than it was in our old flat. What I hadn't thought about was the car. In the city I walked everywhere. Here I drive twenty minutes for a loaf of bread.<br><br><strong>Woman:</strong> I thought you moved to save money.<br><br><strong>Man:</strong> That's what we told people. The rent is half what it was, but with petrol and repairs we come out about even. The real reason was my daughter. She has asthma, and the doctor thought cleaner air might help.<br><br><strong>Woman:</strong> And has it?<br><br><strong>Man:</strong> She's hardly coughed since March. So whatever I say about the shops, I wouldn't go back.<br><br><strong>Woman:</strong> Well, I'm envious. Do you get many visitors?<br><br><strong>Man:</strong> Everybody promises, nobody comes. You could be the first. We've got the harvest festival on the last weekend of the month.<br><br><strong>Woman:</strong> I'm working that Saturday, but I could drive up on the Sunday morning.<br><br><strong>Man:</strong> Perfect. Bring boots. And, if you don't mind, some decent bread.<br><br><strong>Narrator:</strong> Conversation two. Questions thirteen to sixteen. A job applicant is being interviewed for a post at a travel company. You have some time to read the questions.<br><br><strong>Woman:</strong> Thanks for coming in, Mr Duc. Your CV says you spent three years as a tour guide. Why move to an office?<br><br><strong>Man:</strong> I loved guiding, but I kept noticing that the problems my groups had were created months earlier, at the planning stage. I'd like to be where those decisions are made.<br><br><strong>Woman:</strong> Can you give me an example?<br><br><strong>Man:</strong> We once had a group of retired teachers booked on a walk with four hundred steps. Nobody had asked about their age. I changed the route on the spot, but by then two of them were in tears.<br><br><strong>Woman:</strong> How did head office react?<br><br><strong>Man:</strong> They were annoyed at first, because I'd broken the contract with the boat company. Later they put a question about mobility on the booking form.<br><br><strong>Woman:</strong> That's good to hear. Now, this post involves a lot of spreadsheets. How do you feel about that?<br><br><strong>Man:</strong> I won't pretend I'm an expert. I've kept budgets for groups of thirty, but nothing on your scale. I've signed up for an evening course that starts next week.<br><br><strong>Woman:</strong> I appreciate your being frank. One last thing. We'd need somebody by the first of May.<br><br><strong>Man:</strong> My contract requires a month's notice, so the earliest I could manage is the tenth.<br><br><strong>Woman:</strong> I'm sure we could live with that. You'll hear from us by Thursday.<br><br><strong>Narrator:</strong> Conversation three. Questions seventeen to twenty. Two teachers are discussing the use of phones in class. You have some time to read the questions.<br><br><strong>Woman:</strong> Have you seen the head's message? She wants our views on banning phones by Monday.<br><br><strong>Man:</strong> I have. I suppose you're all for it.<br><br><strong>Woman:</strong> You'd think so, wouldn't you? Last year I would have been. But I tried it with one class for a term, and I'm not so sure now.<br><br><strong>Man:</strong> Why, did they rebel?<br><br><strong>Woman:</strong> No, they were as good as gold. They talked to each other more at break as well, which was lovely. The trouble was the weaker students. They'd been using their phones to look up words, quietly, without anyone noticing. When the phones went, they just stopped asking.<br><br><strong>Man:</strong> Couldn't they use a paper dictionary?<br><br><strong>Woman:</strong> They could, but then the whole class sees you getting up to fetch it. That's what they minded.<br><br><strong>Man:</strong> I hadn't looked at it that way. In my lessons it's the strong ones who misuse them. They finish early and start playing games.<br><br><strong>Woman:</strong> Which rather suggests they need harder work, not a ban.<br><br><strong>Man:</strong> Ouch. Fair enough, though. So what will you tell the head?<br><br><strong>Woman:</strong> That each teacher should decide, lesson by lesson, as long as the rule is announced at the start.<br><br><strong>Man:</strong> She won't like it. She wants something she can print on a poster.<br><br><strong>Woman:</strong> Then let's write to her together. Two names are harder to ignore.<br><br><strong>Narrator:</strong> That is the end of part two.",
+    "segments": [
+      [
+        "N",
+        "Listening, part two. You will hear three conversations. There are four questions for each conversation."
+      ],
+      3,
+      [
+        "N",
+        "Conversation one. Questions nine to twelve. Two friends are talking about moving out of the city. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W",
+        "So you've really done it. How's life in the countryside?"
+      ],
+      [
+        "M2",
+        "Quieter than I bargained for. The first night I couldn't sleep because there was nothing to hear."
+      ],
+      [
+        "W",
+        "And the work? I assumed that would be the difficulty."
+      ],
+      [
+        "M2",
+        "Oddly enough, no. The internet is faster than it was in our old flat. What I hadn't thought about was the car. In the city I walked everywhere. Here I drive twenty minutes for a loaf of bread."
+      ],
+      [
+        "W",
+        "I thought you moved to save money."
+      ],
+      [
+        "M2",
+        "That's what we told people. The rent is half what it was, but with petrol and repairs we come out about even. The real reason was my daughter. She has asthma, and the doctor thought cleaner air might help."
+      ],
+      [
+        "W",
+        "And has it?"
+      ],
+      [
+        "M2",
+        "She's hardly coughed since March. So whatever I say about the shops, I wouldn't go back."
+      ],
+      [
+        "W",
+        "Well, I'm envious. Do you get many visitors?"
+      ],
+      [
+        "M2",
+        "Everybody promises, nobody comes. You could be the first. We've got the harvest festival on the last weekend of the month."
+      ],
+      [
+        "W",
+        "I'm working that Saturday, but I could drive up on the Sunday morning."
+      ],
+      [
+        "M2",
+        "Perfect. Bring boots. And, if you don't mind, some decent bread."
+      ],
+      18,
+      [
+        "N",
+        "Conversation two. Questions thirteen to sixteen. A job applicant is being interviewed for a post at a travel company. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W2",
+        "Thanks for coming in, Mr Duc. Your CV says you spent three years as a tour guide. Why move to an office?"
+      ],
+      [
+        "M",
+        "I loved guiding, but I kept noticing that the problems my groups had were created months earlier, at the planning stage. I'd like to be where those decisions are made."
+      ],
+      [
+        "W2",
+        "Can you give me an example?"
+      ],
+      [
+        "M",
+        "We once had a group of retired teachers booked on a walk with four hundred steps. Nobody had asked about their age. I changed the route on the spot, but by then two of them were in tears."
+      ],
+      [
+        "W2",
+        "How did head office react?"
+      ],
+      [
+        "M",
+        "They were annoyed at first, because I'd broken the contract with the boat company. Later they put a question about mobility on the booking form."
+      ],
+      [
+        "W2",
+        "That's good to hear. Now, this post involves a lot of spreadsheets. How do you feel about that?"
+      ],
+      [
+        "M",
+        "I won't pretend I'm an expert. I've kept budgets for groups of thirty, but nothing on your scale. I've signed up for an evening course that starts next week."
+      ],
+      [
+        "W2",
+        "I appreciate your being frank. One last thing. We'd need somebody by the first of May."
+      ],
+      [
+        "M",
+        "My contract requires a month's notice, so the earliest I could manage is the tenth."
+      ],
+      [
+        "W2",
+        "I'm sure we could live with that. You'll hear from us by Thursday."
+      ],
+      18,
+      [
+        "N",
+        "Conversation three. Questions seventeen to twenty. Two teachers are discussing the use of phones in class. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W",
+        "Have you seen the head's message? She wants our views on banning phones by Monday."
+      ],
+      [
+        "M2",
+        "I have. I suppose you're all for it."
+      ],
+      [
+        "W",
+        "You'd think so, wouldn't you? Last year I would have been. But I tried it with one class for a term, and I'm not so sure now."
+      ],
+      [
+        "M2",
+        "Why, did they rebel?"
+      ],
+      [
+        "W",
+        "No, they were as good as gold. They talked to each other more at break as well, which was lovely. The trouble was the weaker students. They'd been using their phones to look up words, quietly, without anyone noticing. When the phones went, they just stopped asking."
+      ],
+      [
+        "M2",
+        "Couldn't they use a paper dictionary?"
+      ],
+      [
+        "W",
+        "They could, but then the whole class sees you getting up to fetch it. That's what they minded."
+      ],
+      [
+        "M2",
+        "I hadn't looked at it that way. In my lessons it's the strong ones who misuse them. They finish early and start playing games."
+      ],
+      [
+        "W",
+        "Which rather suggests they need harder work, not a ban."
+      ],
+      [
+        "M2",
+        "Ouch. Fair enough, though. So what will you tell the head?"
+      ],
+      [
+        "W",
+        "That each teacher should decide, lesson by lesson, as long as the rule is announced at the start."
+      ],
+      [
+        "M2",
+        "She won't like it. She wants something she can print on a poster."
+      ],
+      [
+        "W",
+        "Then let's write to her together. Two names are harder to ignore."
+      ],
+      18,
+      [
+        "N",
+        "That is the end of part two."
+      ],
+      2
+    ]
+  },
+  "audio-full-2-p3": {
+    "title": "Part 3 – Talks & Lectures (câu 21–35)",
+    "src": "assets/audio/audio-full-2-p3.m4a",
+    "transcript": "<strong>Narrator:</strong> Listening, part three. You will hear three talks or lectures. There are five questions for each.<br><br><strong>Narrator:</strong> Talk one. Questions twenty-one to twenty-five. You will hear a museum curator talking about labels. You have some time to read the questions.<br><br><strong>Woman:</strong> I've worked in museums for twenty years, and I've written something like four thousand labels. You know, the little cards on the wall beside the objects. Tonight I'd like to confess that most of mine were dreadful.<br><br><strong>Woman:</strong> What was wrong with them? Certainly not the facts. Every date was checked twice. The problem was that I was writing for my colleagues. I was terrified that some professor would walk in and find a mistake. So I put in everything I knew, and the ordinary visitor, who has been on her feet for an hour, gave up after the first line.<br><br><strong>Woman:</strong> I found this out in rather a humbling way. One quiet afternoon I sat on a bench and pretended to read a newspaper while I watched people looking at a Roman bowl. The average visitor gave my label about four seconds. One small boy, on the other hand, stood there for five minutes. He'd noticed a thumbprint in the clay. My label didn't mention it.<br><br><strong>Woman:</strong> That thumbprint changed how I work. Now I begin with something you can see from where you're standing. I ask a question if I can. And I stop at fifty words, however painful that is. The rest goes on the website, for those who want it.<br><br><strong>Woman:</strong> Not everybody approves. A few colleagues feel that we're talking down to the public. I take the point, but I think they've confused being short with being simple. It took me a morning to write four thousand words about that bowl. It took me a week to write fifty.<br><br><strong>Narrator:</strong> Talk two. Questions twenty-six to thirty. You will hear part of a lecture about waiting in queues. You have some time to read the questions.<br><br><strong>Man:</strong> There's a story that is often told to business students. An airport was receiving a great many complaints about how long passengers had to wait for their luggage. The managers hired more staff and got the wait down to a reasonable eight minutes. The complaints continued. So they tried something else. They moved the arrival gates further away. Passengers now had to walk for several minutes, and by the time they reached the luggage hall, their bags were there. The complaints almost disappeared.<br><br><strong>Man:</strong> I can't vouch for every detail, but the principle behind it is well supported. How long we wait and how long we feel we've waited are two different things. Time that is filled passes more quickly than time that is empty. That's why there are mirrors beside so many hotel lifts.<br><br><strong>Man:</strong> A second principle concerns uncertainty. Tell people the train will be twenty minutes late and they'll sigh and open a book. Tell them nothing, and after ten minutes they're furious. Notice that the second group has actually waited less.<br><br><strong>Man:</strong> The third principle, and to my mind the most powerful, is fairness. People will put up with a long queue, provided that it's a just one. This is why many banks have replaced several short lines with a single long one. It isn't necessarily faster for you personally. But nobody who came in after you can be served before you.<br><br><strong>Man:</strong> Now, there's an ethical question here, which I'd like you to discuss in your seminars. If a company makes a wait feel shorter without making it shorter, has it solved a problem, or merely hidden one? I have my own opinion, but I'll keep it to myself until I've heard yours.<br><br><strong>Narrator:</strong> Talk three. Questions thirty-one to thirty-five. You will hear a talk about borrowed words. You have some time to read the questions.<br><br><strong>Woman:</strong> Every few years somebody writes to a newspaper to complain that the language is being ruined by foreign words. I collect these letters. The complaint is always the same. Only the guilty language changes.<br><br><strong>Woman:</strong> English is an amusing place to make such a complaint, because so much of it is borrowed. Take the farm and the kitchen. The animal in the field is a cow, which is an old English word. On the plate it becomes beef, which came from French after the Norman conquest. The usual explanation is that English speakers looked after the animals while French speakers ate them. It's a neat story, perhaps a little too neat, but it does show that words travel along with power.<br><br><strong>Woman:</strong> What surprises my students more is how deep borrowing can go. We expect to borrow names for food or machines. We don't expect to borrow a pronoun. Yet the word they, one of the commonest in the language, came from the Vikings. Nobody today feels it to be foreign. That, I think, is the fate of every successful loan. It becomes invisible.<br><br><strong>Woman:</strong> Borrowed words don't simply replace the old ones, either. Often the two settle down side by side and divide the work between them. Shirt and skirt began as the same word. One is the native form, the other arrived from Scandinavia, and now we'd be embarrassed to confuse them.<br><br><strong>Woman:</strong> So should we never worry? I wouldn't go that far. When a small community stops using its own language altogether, that's a real loss. But a language that borrows is not a dying one. It's a language whose speakers are talking to their neighbours. What I'd fear is the opposite, a language with no borrowed words at all, because it would mean that nobody had ever gone out to meet anyone.<br><br><strong>Narrator:</strong> That is the end of the listening test.",
+    "segments": [
+      [
+        "N",
+        "Listening, part three. You will hear three talks or lectures. There are five questions for each."
+      ],
+      3,
+      [
+        "N",
+        "Talk one. Questions twenty-one to twenty-five. You will hear a museum curator talking about labels. You have some time to read the questions."
+      ],
+      18,
+      [
+        "W2",
+        "I've worked in museums for twenty years, and I've written something like four thousand labels. You know, the little cards on the wall beside the objects. Tonight I'd like to confess that most of mine were dreadful."
+      ],
+      0.6,
+      [
+        "W2",
+        "What was wrong with them? Certainly not the facts. Every date was checked twice. The problem was that I was writing for my colleagues. I was terrified that some professor would walk in and find a mistake. So I put in everything I knew, and the ordinary visitor, who has been on her feet for an hour, gave up after the first line."
+      ],
+      0.6,
+      [
+        "W2",
+        "I found this out in rather a humbling way. One quiet afternoon I sat on a bench and pretended to read a newspaper while I watched people looking at a Roman bowl. The average visitor gave my label about four seconds. One small boy, on the other hand, stood there for five minutes. He'd noticed a thumbprint in the clay. My label didn't mention it."
+      ],
+      0.6,
+      [
+        "W2",
+        "That thumbprint changed how I work. Now I begin with something you can see from where you're standing. I ask a question if I can. And I stop at fifty words, however painful that is. The rest goes on the website, for those who want it."
+      ],
+      0.6,
+      [
+        "W2",
+        "Not everybody approves. A few colleagues feel that we're talking down to the public. I take the point, but I think they've confused being short with being simple. It took me a morning to write four thousand words about that bowl. It took me a week to write fifty."
+      ],
+      22,
+      [
+        "N",
+        "Talk two. Questions twenty-six to thirty. You will hear part of a lecture about waiting in queues. You have some time to read the questions."
+      ],
+      18,
+      [
+        "M",
+        "There's a story that is often told to business students. An airport was receiving a great many complaints about how long passengers had to wait for their luggage. The managers hired more staff and got the wait down to a reasonable eight minutes. The complaints continued. So they tried something else. They moved the arrival gates further away. Passengers now had to walk for several minutes, and by the time they reached the luggage hall, their bags were there. The complaints almost disappeared."
+      ],
+      0.6,
+      [
+        "M",
+        "I can't vouch for every detail, but the principle behind it is well supported. How long we wait and how long we feel we've waited are two different things. Time that is filled passes more quickly than time that is empty. That's why there are mirrors beside so many hotel lifts."
+      ],
+      0.6,
+      [
+        "M",
+        "A second principle concerns uncertainty. Tell people the train will be twenty minutes late and they'll sigh and open a book. Tell them nothing, and after ten minutes they're furious. Notice that the second group has actually waited less."
+      ],
+      0.6,
+      [
+        "M",
+        "The third principle, and to my mind the most powerful, is fairness. People will put up with a long queue, provided that it's a just one. This is why many banks have replaced several short lines with a single long one. It isn't necessarily faster for you personally. But nobody who came in after you can be served before you."
+      ],
+      0.6,
+      [
+        "M",
+        "Now, there's an ethical question here, which I'd like you to discuss in your seminars. If a company makes a wait feel shorter without making it shorter, has it solved a problem, or merely hidden one? I have my own opinion, but I'll keep it to myself until I've heard yours."
+      ],
+      22,
+      [
+        "N",
+        "Talk three. Questions thirty-one to thirty-five. You will hear a talk about borrowed words. You have some time to read the questions."
+      ],
+      18,
+      [
+        "W",
+        "Every few years somebody writes to a newspaper to complain that the language is being ruined by foreign words. I collect these letters. The complaint is always the same. Only the guilty language changes."
+      ],
+      0.6,
+      [
+        "W",
+        "English is an amusing place to make such a complaint, because so much of it is borrowed. Take the farm and the kitchen. The animal in the field is a cow, which is an old English word. On the plate it becomes beef, which came from French after the Norman conquest. The usual explanation is that English speakers looked after the animals while French speakers ate them. It's a neat story, perhaps a little too neat, but it does show that words travel along with power."
+      ],
+      0.6,
+      [
+        "W",
+        "What surprises my students more is how deep borrowing can go. We expect to borrow names for food or machines. We don't expect to borrow a pronoun. Yet the word they, one of the commonest in the language, came from the Vikings. Nobody today feels it to be foreign. That, I think, is the fate of every successful loan. It becomes invisible."
+      ],
+      0.6,
+      [
+        "W",
+        "Borrowed words don't simply replace the old ones, either. Often the two settle down side by side and divide the work between them. Shirt and skirt began as the same word. One is the native form, the other arrived from Scandinavia, and now we'd be embarrassed to confuse them."
+      ],
+      0.6,
+      [
+        "W",
+        "So should we never worry? I wouldn't go that far. When a small community stops using its own language altogether, that's a real loss. But a language that borrows is not a dying one. It's a language whose speakers are talking to their neighbours. What I'd fear is the opposite, a language with no borrowed words at all, because it would mean that nobody had ever gone out to meet anyone."
+      ],
+      22,
+      [
+        "N",
+        "That is the end of the listening test."
+      ],
+      1
+    ]
+  },
+  "audio-b4-l3": {
+    "title": "Ten short conversations",
+    "src": "assets/audio/audio-b4-l3.m4a",
+    "transcript": "<strong>Narrator:</strong> You will hear ten short conversations. After each one, you will hear a question.<br><br><strong>Narrator:</strong> Number 1.<br><br><strong>Man:</strong> Did you manage to get tickets for the concert?<br><br><strong>Woman:</strong> I queued for two hours, and the person in front of me bought the last pair.<br><br><strong>Narrator:</strong> What does the woman mean?<br><br><strong>Narrator:</strong> Number 2.<br><br><strong>Woman:</strong> I can't make head or tail of this statistics chapter.<br><br><strong>Man:</strong> Have you tried asking Karen? She got the top mark last term.<br><br><strong>Narrator:</strong> What does the man suggest?<br><br><strong>Narrator:</strong> Number 3.<br><br><strong>Man:</strong> I thought you said the bus was at half past.<br><br><strong>Woman:</strong> That was the winter timetable. We'd better start walking.<br><br><strong>Narrator:</strong> What does the woman imply?<br><br><strong>Narrator:</strong> Number 4.<br><br><strong>Woman:</strong> Professor Lee's lecture was hard to follow, wasn't it?<br><br><strong>Man:</strong> Was it ever! I gave up taking notes after ten minutes.<br><br><strong>Narrator:</strong> What does the man mean?<br><br><strong>Narrator:</strong> Number 5.<br><br><strong>Man:</strong> Would you mind if I opened the window?<br><br><strong>Woman:</strong> Not at all. I was just about to do it myself.<br><br><strong>Narrator:</strong> What will probably happen?<br><br><strong>Narrator:</strong> Number 6.<br><br><strong>Woman:</strong> So you finished the whole report last night?<br><br><strong>Man:</strong> I would have, if my computer hadn't crashed.<br><br><strong>Narrator:</strong> What does the man mean?<br><br><strong>Narrator:</strong> Number 7.<br><br><strong>Man:</strong> Jane says she's going to run a marathon.<br><br><strong>Woman:</strong> Jane? She gets out of breath climbing the stairs!<br><br><strong>Narrator:</strong> How does the woman feel about Jane's plan?<br><br><strong>Narrator:</strong> Number 8.<br><br><strong>Woman:</strong> I'm thinking of dropping French. I'm hopeless at it.<br><br><strong>Man:</strong> You and me both. But the first term is always the worst.<br><br><strong>Narrator:</strong> What does the man imply?<br><br><strong>Narrator:</strong> Number 9.<br><br><strong>Man:</strong> You didn't have to bring a present.<br><br><strong>Woman:</strong> Oh, it's nothing much. I just happened to see it and thought of you.<br><br><strong>Narrator:</strong> What does the woman say about the present?<br><br><strong>Narrator:</strong> Number 10.<br><br><strong>Woman:</strong> How come you're still here? I thought your flight was this morning.<br><br><strong>Man:</strong> So did I, until I looked at the ticket. It's this morning next week.<br><br><strong>Narrator:</strong> What was the man's mistake?",
+    "segments": [
+      [
+        "N",
+        "You will hear ten short conversations. After each one, you will hear a question."
+      ],
+      2,
+      [
+        "N",
+        "Number 1."
+      ],
+      1.2,
+      [
+        "M",
+        "Did you manage to get tickets for the concert?"
+      ],
+      [
+        "W",
+        "I queued for two hours, and the person in front of me bought the last pair."
+      ],
+      [
+        "N",
+        "What does the woman mean?"
+      ],
+      6,
+      [
+        "N",
+        "Number 2."
+      ],
+      1.2,
+      [
+        "W",
+        "I can't make head or tail of this statistics chapter."
+      ],
+      [
+        "M",
+        "Have you tried asking Karen? She got the top mark last term."
+      ],
+      [
+        "N",
+        "What does the man suggest?"
+      ],
+      6,
+      [
+        "N",
+        "Number 3."
+      ],
+      1.2,
+      [
+        "M2",
+        "I thought you said the bus was at half past."
+      ],
+      [
+        "W2",
+        "That was the winter timetable. We'd better start walking."
+      ],
+      [
+        "N",
+        "What does the woman imply?"
+      ],
+      6,
+      [
+        "N",
+        "Number 4."
+      ],
+      1.2,
+      [
+        "W",
+        "Professor Lee's lecture was hard to follow, wasn't it?"
+      ],
+      [
+        "M",
+        "Was it ever! I gave up taking notes after ten minutes."
+      ],
+      [
+        "N",
+        "What does the man mean?"
+      ],
+      6,
+      [
+        "N",
+        "Number 5."
+      ],
+      1.2,
+      [
+        "M2",
+        "Would you mind if I opened the window?"
+      ],
+      [
+        "W",
+        "Not at all. I was just about to do it myself."
+      ],
+      [
+        "N",
+        "What will probably happen?"
+      ],
+      6,
+      [
+        "N",
+        "Number 6."
+      ],
+      1.2,
+      [
+        "W2",
+        "So you finished the whole report last night?"
+      ],
+      [
+        "M",
+        "I would have, if my computer hadn't crashed."
+      ],
+      [
+        "N",
+        "What does the man mean?"
+      ],
+      6,
+      [
+        "N",
+        "Number 7."
+      ],
+      1.2,
+      [
+        "M",
+        "Jane says she's going to run a marathon."
+      ],
+      [
+        "W",
+        "Jane? She gets out of breath climbing the stairs!"
+      ],
+      [
+        "N",
+        "How does the woman feel about Jane's plan?"
+      ],
+      6,
+      [
+        "N",
+        "Number 8."
+      ],
+      1.2,
+      [
+        "W2",
+        "I'm thinking of dropping French. I'm hopeless at it."
+      ],
+      [
+        "M2",
+        "You and me both. But the first term is always the worst."
+      ],
+      [
+        "N",
+        "What does the man imply?"
+      ],
+      6,
+      [
+        "N",
+        "Number 9."
+      ],
+      1.2,
+      [
+        "M",
+        "You didn't have to bring a present."
+      ],
+      [
+        "W",
+        "Oh, it's nothing much. I just happened to see it and thought of you."
+      ],
+      [
+        "N",
+        "What does the woman say about the present?"
+      ],
+      6,
+      [
+        "N",
+        "Number 10."
+      ],
+      1.2,
+      [
+        "W",
+        "How come you're still here? I thought your flight was this morning."
+      ],
+      [
+        "M2",
+        "So did I, until I looked at the ticket. It's this morning next week."
+      ],
+      [
+        "N",
+        "What was the man's mistake?"
+      ],
+      6
+    ]
+  },
+  "audio-full-3-p1": {
+    "title": "Part 1 – Announcements (câu 1–8)",
+    "src": "assets/audio/audio-full-3-p1.m4a",
+    "transcript": "<strong>Narrator:</strong> VSTEP practice test three. Listening, part one. You will hear eight short announcements or messages. There is one question for each. You will hear each recording once only.<br><br><strong>Narrator:</strong> Question 1.<br><br><strong>Woman:</strong> Good afternoon. This is a message for anyone who has left a silver car outside the delivery entrance. A lorry is waiting to unload and cannot get in. You won't be fined, but please move the vehicle in the next ten minutes, or we shall have to have it towed away.<br><br><strong>Narrator:</strong> Question 2.<br><br><strong>Man:</strong> Hello, Mrs Lan, it's Steve from the furniture shop. Your table has arrived, and it's perfect. The chairs are another matter. They've sent us the wrong colour. I can deliver the table on its own tomorrow, or everything together in about two weeks. There's no charge in either case. Let me know what suits you.<br><br><strong>Narrator:</strong> Question 3.<br><br><strong>Woman:</strong> Attention, conference guests. The coach to the city centre will leave from the car park at the rear of the hotel, and not from the front entrance, because of the marathon. It will leave at six, as planned. Anyone who prefers to walk can pick up a map at reception.<br><br><strong>Narrator:</strong> Question 4.<br><br><strong>Man:</strong> Hi, Julia. I've had a look at your application letter. Your experience comes across really well, and I couldn't find a single spelling mistake. My only worry is that you don't mention why you want to work for that particular company. At the moment it could be sent to anyone. Add a couple of lines and it's ready to go.<br><br><strong>Narrator:</strong> Question 5.<br><br><strong>Woman:</strong> Welcome to the botanical garden. The tropical house is open today, but we ask you to go in groups of no more than ten, as the paths are being widened. The butterfly house, which was closed last week, is open again. The café is serving drinks only, since the kitchen is being cleaned.<br><br><strong>Narrator:</strong> Question 6.<br><br><strong>Man:</strong> This is a message for all students taking the evening photography class. Tonight's session will go ahead, although Ms Reed is ill. Her assistant will be teaching instead. You were asked to bring a tripod. Please leave it at home, because you'll be working on computers in room six.<br><br><strong>Narrator:</strong> Question 7.<br><br><strong>Woman:</strong> Hello, this is the city library. The book you reserved has come in, and we'll keep it for you until Saturday. After that it goes to the next person on the list. I should also mention that your card runs out this month, so bring some identification and we'll renew it while you're here.<br><br><strong>Narrator:</strong> Question 8.<br><br><strong>Man:</strong> Good morning, everyone. Thanks to your hard work, we finished the hotel project a week early. The client is delighted. I had planned to announce the next project today, but the contract hasn't been signed, so that will have to wait. What I can tell you is that Friday is a holiday for the whole team.<br><br><strong>Narrator:</strong> That is the end of part one.",
+    "segments": [
+      [
+        "N",
+        "VSTEP practice test three. Listening, part one. You will hear eight short announcements or messages. There is one question for each. You will hear each recording once only."
+      ],
+      3,
+      [
+        "N",
+        "Question 1."
+      ],
+      4,
+      [
+        "W2",
+        "Good afternoon. This is a message for anyone who has left a silver car outside the delivery entrance. A lorry is waiting to unload and cannot get in. You won't be fined, but please move the vehicle in the next ten minutes, or we shall have to have it towed away."
+      ],
+      9,
+      [
+        "N",
+        "Question 2."
+      ],
+      4,
+      [
+        "M",
+        "Hello, Mrs Lan, it's Steve from the furniture shop. Your table has arrived, and it's perfect. The chairs are another matter. They've sent us the wrong colour. I can deliver the table on its own tomorrow, or everything together in about two weeks. There's no charge in either case. Let me know what suits you."
+      ],
+      9,
+      [
+        "N",
+        "Question 3."
+      ],
+      4,
+      [
+        "W",
+        "Attention, conference guests. The coach to the city centre will leave from the car park at the rear of the hotel, and not from the front entrance, because of the marathon. It will leave at six, as planned. Anyone who prefers to walk can pick up a map at reception."
+      ],
+      9,
+      [
+        "N",
+        "Question 4."
+      ],
+      4,
+      [
+        "M2",
+        "Hi, Julia. I've had a look at your application letter. Your experience comes across really well, and I couldn't find a single spelling mistake. My only worry is that you don't mention why you want to work for that particular company. At the moment it could be sent to anyone. Add a couple of lines and it's ready to go."
+      ],
+      9,
+      [
+        "N",
+        "Question 5."
+      ],
+      4,
+      [
+        "W2",
+        "Welcome to the botanical garden. The tropical house is open today, but we ask you to go in groups of no more than ten, as the paths are being widened. The butterfly house, which was closed last week, is open again. The café is serving drinks only, since the kitchen is being cleaned."
+      ],
+      9,
+      [
+        "N",
+        "Question 6."
+      ],
+      4,
+      [
+        "M",
+        "This is a message for all students taking the evening photography class. Tonight's session will go ahead, although Ms Reed is ill. Her assistant will be teaching instead. You were asked to bring a tripod. Please leave it at home, because you'll be working on computers in room six."
+      ],
+      9,
+      [
+        "N",
+        "Question 7."
+      ],
+      4,
+      [
+        "W",
+        "Hello, this is the city library. The book you reserved has come in, and we'll keep it for you until Saturday. After that it goes to the next person on the list. I should also mention that your card runs out this month, so bring some identification and we'll renew it while you're here."
+      ],
+      9,
+      [
+        "N",
+        "Question 8."
+      ],
+      4,
+      [
+        "M2",
+        "Good morning, everyone. Thanks to your hard work, we finished the hotel project a week early. The client is delighted. I had planned to announce the next project today, but the contract hasn't been signed, so that will have to wait. What I can tell you is that Friday is a holiday for the whole team."
+      ],
+      9,
+      [
+        "N",
+        "That is the end of part one."
+      ],
+      2
+    ]
+  },
+  "audio-full-3-p2": {
+    "title": "Part 2 – Conversations (câu 9–20)",
+    "src": "assets/audio/audio-full-3-p2.m4a",
+    "transcript": "<strong>Narrator:</strong> Listening, part two. You will hear three conversations. There are four questions for each conversation.<br><br><strong>Narrator:</strong> Conversation one. Questions nine to twelve. A brother and sister are talking about their father. You have some time to read the questions.<br><br><strong>Woman:</strong> Have you spoken to Dad this week? He wants to sell the house.<br><br><strong>Man:</strong> He told me. I nearly dropped the phone. He's always said they'd have to carry him out.<br><br><strong>Woman:</strong> I know. But he's been alone there for two years, and I think the garden is getting too much for him.<br><br><strong>Man:</strong> He could pay somebody to do the garden.<br><br><strong>Woman:</strong> I suggested that. He said that if he can't dig it himself, he doesn't want to look at it.<br><br><strong>Man:</strong> That sounds like Dad. Where would he go? He'd hate a flat.<br><br><strong>Woman:</strong> That's what I assumed. It turns out he's already seen one, near the chess club. It's on the ground floor, and there's a balcony big enough for his tomatoes.<br><br><strong>Man:</strong> He's seen one? He never mentioned that to me.<br><br><strong>Woman:</strong> He was afraid you'd be upset, since it's the house you grew up in. I was only a baby when we left the old place, but you remember him building the kitchen.<br><br><strong>Man:</strong> I am a bit upset, to be honest. But it's his life. What does he need from us?<br><br><strong>Woman:</strong> Not money. He wants someone to go through the attic with him. There are forty years of boxes up there.<br><br><strong>Man:</strong> I'll take the first week of June off. Tell him not to throw anything away before then.<br><br><strong>Narrator:</strong> Conversation two. Questions thirteen to sixteen. A student is talking to an officer about a study abroad programme. You have some time to read the questions.<br><br><strong>Woman:</strong> Come in. You're here about the exchange programme, I believe?<br><br><strong>Man:</strong> Yes. I applied for Edinburgh, and I've been offered Dublin. I wondered if there'd been a mistake.<br><br><strong>Woman:</strong> No mistake, I'm afraid. We had thirty applications for four places in Edinburgh. Dublin was your second choice.<br><br><strong>Man:</strong> I only wrote that because the form wouldn't let me leave it blank.<br><br><strong>Woman:</strong> You'd be surprised how many people tell me that. May I ask what attracted you to Edinburgh?<br><br><strong>Man:</strong> They have a course on literary translation. It's what I want to specialise in.<br><br><strong>Woman:</strong> Then have a look at this. Dublin started a very similar course last September. It isn't in the brochure yet, because the brochure was printed in the summer.<br><br><strong>Man:</strong> Oh, that changes things. And the teaching is in English?<br><br><strong>Woman:</strong> Entirely. The one drawback is the rent. Dublin is an expensive city, and the grant is the same wherever you go.<br><br><strong>Man:</strong> I've got some savings. How long do I have to decide?<br><br><strong>Woman:</strong> Officially until Friday. But if you'd like to talk to somebody who has just come back from Dublin, I can give you a name, and I'd be willing to wait until Monday.<br><br><strong>Man:</strong> I'd really appreciate that.<br><br><strong>Narrator:</strong> Conversation three. Questions seventeen to twenty. A radio presenter is interviewing a man who records natural sounds for films. You have some time to read the questions.<br><br><strong>Woman:</strong> My guest is Alan Price, who records sounds for nature films. Alan, I was shocked to learn that most of what we hear in them isn't recorded on the spot.<br><br><strong>Man:</strong> People often are. But think about it. If the camera is half a kilometre away from a bear, no microphone on earth will pick up its footsteps. So we make them later in a studio.<br><br><strong>Woman:</strong> With what?<br><br><strong>Man:</strong> For snow, a leather bag filled with flour. It sounds more like snow than snow does.<br><br><strong>Woman:</strong> Isn't that cheating?<br><br><strong>Man:</strong> I used to lose sleep over that. These days I think of it as translation. I'd never add a sound that couldn't have been there. If the animal was silent, it stays silent. But if I leave out the footsteps altogether, viewers feel that something is wrong, and that's a kind of falsehood too.<br><br><strong>Woman:</strong> So what do you record outdoors?<br><br><strong>Man:</strong> Places. The background of a forest at dawn can't be faked. I go back to the same wood in Wales every May. I've got twenty-six years of it now.<br><br><strong>Woman:</strong> Has it changed?<br><br><strong>Man:</strong> Sadly, yes. When I play the first tape and the latest one side by side, nobody needs a graph. There used to be so many birds that I couldn't tell them apart. Now I could give you a list.<br><br><strong>Woman:</strong> Have scientists shown an interest?<br><br><strong>Man:</strong> A university asked for copies last year. I'd only ever made them for my own pleasure, so I was rather touched.<br><br><strong>Narrator:</strong> That is the end of part two.",
+    "segments": [
+      [
+        "N",
+        "Listening, part two. You will hear three conversations. There are four questions for each conversation."
+      ],
+      3,
+      [
+        "N",
+        "Conversation one. Questions nine to twelve. A brother and sister are talking about their father. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W",
+        "Have you spoken to Dad this week? He wants to sell the house."
+      ],
+      [
+        "M",
+        "He told me. I nearly dropped the phone. He's always said they'd have to carry him out."
+      ],
+      [
+        "W",
+        "I know. But he's been alone there for two years, and I think the garden is getting too much for him."
+      ],
+      [
+        "M",
+        "He could pay somebody to do the garden."
+      ],
+      [
+        "W",
+        "I suggested that. He said that if he can't dig it himself, he doesn't want to look at it."
+      ],
+      [
+        "M",
+        "That sounds like Dad. Where would he go? He'd hate a flat."
+      ],
+      [
+        "W",
+        "That's what I assumed. It turns out he's already seen one, near the chess club. It's on the ground floor, and there's a balcony big enough for his tomatoes."
+      ],
+      [
+        "M",
+        "He's seen one? He never mentioned that to me."
+      ],
+      [
+        "W",
+        "He was afraid you'd be upset, since it's the house you grew up in. I was only a baby when we left the old place, but you remember him building the kitchen."
+      ],
+      [
+        "M",
+        "I am a bit upset, to be honest. But it's his life. What does he need from us?"
+      ],
+      [
+        "W",
+        "Not money. He wants someone to go through the attic with him. There are forty years of boxes up there."
+      ],
+      [
+        "M",
+        "I'll take the first week of June off. Tell him not to throw anything away before then."
+      ],
+      18,
+      [
+        "N",
+        "Conversation two. Questions thirteen to sixteen. A student is talking to an officer about a study abroad programme. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W2",
+        "Come in. You're here about the exchange programme, I believe?"
+      ],
+      [
+        "M2",
+        "Yes. I applied for Edinburgh, and I've been offered Dublin. I wondered if there'd been a mistake."
+      ],
+      [
+        "W2",
+        "No mistake, I'm afraid. We had thirty applications for four places in Edinburgh. Dublin was your second choice."
+      ],
+      [
+        "M2",
+        "I only wrote that because the form wouldn't let me leave it blank."
+      ],
+      [
+        "W2",
+        "You'd be surprised how many people tell me that. May I ask what attracted you to Edinburgh?"
+      ],
+      [
+        "M2",
+        "They have a course on literary translation. It's what I want to specialise in."
+      ],
+      [
+        "W2",
+        "Then have a look at this. Dublin started a very similar course last September. It isn't in the brochure yet, because the brochure was printed in the summer."
+      ],
+      [
+        "M2",
+        "Oh, that changes things. And the teaching is in English?"
+      ],
+      [
+        "W2",
+        "Entirely. The one drawback is the rent. Dublin is an expensive city, and the grant is the same wherever you go."
+      ],
+      [
+        "M2",
+        "I've got some savings. How long do I have to decide?"
+      ],
+      [
+        "W2",
+        "Officially until Friday. But if you'd like to talk to somebody who has just come back from Dublin, I can give you a name, and I'd be willing to wait until Monday."
+      ],
+      [
+        "M2",
+        "I'd really appreciate that."
+      ],
+      18,
+      [
+        "N",
+        "Conversation three. Questions seventeen to twenty. A radio presenter is interviewing a man who records natural sounds for films. You have some time to read the questions."
+      ],
+      15,
+      [
+        "W",
+        "My guest is Alan Price, who records sounds for nature films. Alan, I was shocked to learn that most of what we hear in them isn't recorded on the spot."
+      ],
+      [
+        "M",
+        "People often are. But think about it. If the camera is half a kilometre away from a bear, no microphone on earth will pick up its footsteps. So we make them later in a studio."
+      ],
+      [
+        "W",
+        "With what?"
+      ],
+      [
+        "M",
+        "For snow, a leather bag filled with flour. It sounds more like snow than snow does."
+      ],
+      [
+        "W",
+        "Isn't that cheating?"
+      ],
+      [
+        "M",
+        "I used to lose sleep over that. These days I think of it as translation. I'd never add a sound that couldn't have been there. If the animal was silent, it stays silent. But if I leave out the footsteps altogether, viewers feel that something is wrong, and that's a kind of falsehood too."
+      ],
+      [
+        "W",
+        "So what do you record outdoors?"
+      ],
+      [
+        "M",
+        "Places. The background of a forest at dawn can't be faked. I go back to the same wood in Wales every May. I've got twenty-six years of it now."
+      ],
+      [
+        "W",
+        "Has it changed?"
+      ],
+      [
+        "M",
+        "Sadly, yes. When I play the first tape and the latest one side by side, nobody needs a graph. There used to be so many birds that I couldn't tell them apart. Now I could give you a list."
+      ],
+      [
+        "W",
+        "Have scientists shown an interest?"
+      ],
+      [
+        "M",
+        "A university asked for copies last year. I'd only ever made them for my own pleasure, so I was rather touched."
+      ],
+      18,
+      [
+        "N",
+        "That is the end of part two."
+      ],
+      2
+    ]
+  },
+  "audio-full-3-p3": {
+    "title": "Part 3 – Talks & Lectures (câu 21–35)",
+    "src": "assets/audio/audio-full-3-p3.m4a",
+    "transcript": "<strong>Narrator:</strong> Listening, part three. You will hear three talks or lectures. There are five questions for each.<br><br><strong>Narrator:</strong> Talk one. Questions twenty-one to twenty-five. You will hear a former chef talking about food waste. You have some time to read the questions.<br><br><strong>Man:</strong> I ran a restaurant kitchen for fifteen years, and if you'd asked me then whether we wasted food, I'd have been insulted. Every chef believes that waste is what happens in other people's kitchens.<br><br><strong>Man:</strong> Then a student came to us with a rather odd request. She wanted to weigh our rubbish. For two weeks she stood by the back door with three buckets. One was for food that had gone off in the fridge, one was for peelings and bones, and the last was for whatever came back on the plates. I was sure that the second bucket would be the heaviest. In fact, it was the third, and by a long way.<br><br><strong>Man:</strong> My first thought was that the customers were to blame. Then I looked at what was in the bucket. It was nearly all rice and chips. Nobody had asked for that much. We'd been piling it on because a full plate looks generous, and because rice is cheap.<br><br><strong>Man:</strong> So we tried something simple. We served less, and the waiters told people that they could have more for nothing. I expected a queue of angry customers. About one in ten asked for more, and complaints didn't go up at all. The bucket was half as heavy within a month.<br><br><strong>Man:</strong> I've since visited dozens of restaurants, and I always start in the same way. I don't give a speech about the planet. Chefs are tired, and they've heard it. I just ask for three buckets. Once people have seen their own rubbish on the scales, you hardly need to say a word.<br><br><strong>Narrator:</strong> Talk two. Questions twenty-six to thirty. You will hear part of a lecture about the history of colour. You have some time to read the questions.<br><br><strong>Woman:</strong> If you had walked down a street in the eighteen forties, you'd have seen plenty of colour, but it wouldn't have been cheap, and a good deal of it wouldn't have lasted. Dyes came from plants, from insects and even from shellfish. Purple, in particular, had been so costly in the ancient world that it became a sign of power.<br><br><strong>Woman:</strong> That changed because of a failure. In eighteen fifty-six an eighteen-year-old student called William Perkin was working at home in London during his holidays. He was trying to make quinine, a medicine for malaria, from chemicals found in coal tar. What he got instead was a dark sludge. Most of us would have thrown it away. Perkin noticed that when he cleaned the flask with alcohol, the liquid turned a brilliant purple.<br><br><strong>Woman:</strong> Now, we like to call this a lucky accident, and I think that's unfair. Other chemists had surely seen strange colours in their flasks. What set Perkin apart was the next step. He tested the colour on silk, found that it didn't fade, left college and, with his family's money, built a factory. He was a chemist who thought like a merchant.<br><br><strong>Woman:</strong> The consequences went well beyond fashion. Companies which had learned to make dyes from coal tar went on to make medicines, and some of today's great drug firms began in just that way. So a failed attempt to make a medicine led to a dye, and the dye led back to medicines.<br><br><strong>Woman:</strong> But I don't want you to go away with too cheerful a story. The new factories poured their waste into rivers, and farmers who had grown plants for dyeing lost their living. In next week's lecture we'll look at one of those communities, in the south of France.<br><br><strong>Narrator:</strong> Talk three. Questions thirty-one to thirty-five. You will hear a talk about conversations with strangers. You have some time to read the questions.<br><br><strong>Man:</strong> Picture a railway carriage on a weekday morning. Forty people, forty phones, and not a word. If you asked those passengers, most would tell you that they like it that way. Tonight I'd like to ask whether they're right.<br><br><strong>Man:</strong> Some years ago, two researchers in Chicago tried an experiment. They asked some commuters to talk to a stranger on the train, and others to sit in silence. A separate group was asked simply to predict which would be more pleasant. The predictions were clear. Silence would win. The results were just as clear, and they pointed the other way. Those who had talked reported the better journey.<br><br><strong>Man:</strong> Why do we get it so wrong? It isn't that we dislike people. It's that each of us supposes the others don't wish to be disturbed. Forty people are sitting there, each one willing to talk and each one convinced that nobody else is. It's a misunderstanding, politely shared by an entire carriage.<br><br><strong>Man:</strong> I ought to be careful here. These were short conversations, and people were free to end them. Nobody is suggesting that you should trap a tired nurse who has just come off a night shift. And what is friendly in one city may be alarming in another. When similar work was done in London, the results were encouraging, but I'd want to see it repeated in many more places.<br><br><strong>Man:</strong> What I would suggest is an experiment of your own. Once this week, say something to a stranger, something small, about the weather or the delay. If you get a short answer, smile and go back to your book. You'll have lost ten seconds. But I think you'll find, more often than not, that the other person has been waiting for someone to begin.<br><br><strong>Narrator:</strong> That is the end of the listening test.",
+    "segments": [
+      [
+        "N",
+        "Listening, part three. You will hear three talks or lectures. There are five questions for each."
+      ],
+      3,
+      [
+        "N",
+        "Talk one. Questions twenty-one to twenty-five. You will hear a former chef talking about food waste. You have some time to read the questions."
+      ],
+      18,
+      [
+        "M2",
+        "I ran a restaurant kitchen for fifteen years, and if you'd asked me then whether we wasted food, I'd have been insulted. Every chef believes that waste is what happens in other people's kitchens."
+      ],
+      0.6,
+      [
+        "M2",
+        "Then a student came to us with a rather odd request. She wanted to weigh our rubbish. For two weeks she stood by the back door with three buckets. One was for food that had gone off in the fridge, one was for peelings and bones, and the last was for whatever came back on the plates. I was sure that the second bucket would be the heaviest. In fact, it was the third, and by a long way."
+      ],
+      0.6,
+      [
+        "M2",
+        "My first thought was that the customers were to blame. Then I looked at what was in the bucket. It was nearly all rice and chips. Nobody had asked for that much. We'd been piling it on because a full plate looks generous, and because rice is cheap."
+      ],
+      0.6,
+      [
+        "M2",
+        "So we tried something simple. We served less, and the waiters told people that they could have more for nothing. I expected a queue of angry customers. About one in ten asked for more, and complaints didn't go up at all. The bucket was half as heavy within a month."
+      ],
+      0.6,
+      [
+        "M2",
+        "I've since visited dozens of restaurants, and I always start in the same way. I don't give a speech about the planet. Chefs are tired, and they've heard it. I just ask for three buckets. Once people have seen their own rubbish on the scales, you hardly need to say a word."
+      ],
+      22,
+      [
+        "N",
+        "Talk two. Questions twenty-six to thirty. You will hear part of a lecture about the history of colour. You have some time to read the questions."
+      ],
+      18,
+      [
+        "W2",
+        "If you had walked down a street in the eighteen forties, you'd have seen plenty of colour, but it wouldn't have been cheap, and a good deal of it wouldn't have lasted. Dyes came from plants, from insects and even from shellfish. Purple, in particular, had been so costly in the ancient world that it became a sign of power."
+      ],
+      0.6,
+      [
+        "W2",
+        "That changed because of a failure. In eighteen fifty-six an eighteen-year-old student called William Perkin was working at home in London during his holidays. He was trying to make quinine, a medicine for malaria, from chemicals found in coal tar. What he got instead was a dark sludge. Most of us would have thrown it away. Perkin noticed that when he cleaned the flask with alcohol, the liquid turned a brilliant purple."
+      ],
+      0.6,
+      [
+        "W2",
+        "Now, we like to call this a lucky accident, and I think that's unfair. Other chemists had surely seen strange colours in their flasks. What set Perkin apart was the next step. He tested the colour on silk, found that it didn't fade, left college and, with his family's money, built a factory. He was a chemist who thought like a merchant."
+      ],
+      0.6,
+      [
+        "W2",
+        "The consequences went well beyond fashion. Companies which had learned to make dyes from coal tar went on to make medicines, and some of today's great drug firms began in just that way. So a failed attempt to make a medicine led to a dye, and the dye led back to medicines."
+      ],
+      0.6,
+      [
+        "W2",
+        "But I don't want you to go away with too cheerful a story. The new factories poured their waste into rivers, and farmers who had grown plants for dyeing lost their living. In next week's lecture we'll look at one of those communities, in the south of France."
+      ],
+      22,
+      [
+        "N",
+        "Talk three. Questions thirty-one to thirty-five. You will hear a talk about conversations with strangers. You have some time to read the questions."
+      ],
+      18,
+      [
+        "M",
+        "Picture a railway carriage on a weekday morning. Forty people, forty phones, and not a word. If you asked those passengers, most would tell you that they like it that way. Tonight I'd like to ask whether they're right."
+      ],
+      0.6,
+      [
+        "M",
+        "Some years ago, two researchers in Chicago tried an experiment. They asked some commuters to talk to a stranger on the train, and others to sit in silence. A separate group was asked simply to predict which would be more pleasant. The predictions were clear. Silence would win. The results were just as clear, and they pointed the other way. Those who had talked reported the better journey."
+      ],
+      0.6,
+      [
+        "M",
+        "Why do we get it so wrong? It isn't that we dislike people. It's that each of us supposes the others don't wish to be disturbed. Forty people are sitting there, each one willing to talk and each one convinced that nobody else is. It's a misunderstanding, politely shared by an entire carriage."
+      ],
+      0.6,
+      [
+        "M",
+        "I ought to be careful here. These were short conversations, and people were free to end them. Nobody is suggesting that you should trap a tired nurse who has just come off a night shift. And what is friendly in one city may be alarming in another. When similar work was done in London, the results were encouraging, but I'd want to see it repeated in many more places."
+      ],
+      0.6,
+      [
+        "M",
+        "What I would suggest is an experiment of your own. Once this week, say something to a stranger, something small, about the weather or the delay. If you get a short answer, smile and go back to your book. You'll have lost ten seconds. But I think you'll find, more often than not, that the other person has been waiting for someone to begin."
+      ],
+      22,
+      [
+        "N",
+        "That is the end of the listening test."
+      ],
+      1
+    ]
+  }
+}

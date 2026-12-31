@@ -1,0 +1,300 @@
+{
+  "appInfo": {
+    "title": "VSTEP C1 Mastery — OU/ELO",
+    "subtitle": "Chuẩn đầu ra Bậc 5/6 • Ngôn ngữ Anh (Đào tạo từ xa)",
+    "targetScore": 8.5
+  },
+  "books": [
+    {
+      "id": "book-1",
+      "shortTitle": "Quyển 1",
+      "title": "Ngữ pháp & Từ vựng C1",
+      "subtitle": "Cấu trúc nâng cao & Từ vựng học thuật VSTEP",
+      "lessons": [
+        {
+          "id": "b1-l1",
+          "title": "Bài 1: Đảo ngữ nâng cao & Câu chẻ nhấn mạnh",
+          "tag": "Ngữ pháp C1",
+          "duration": "15 phút",
+          "theory": "<p>Ở trình độ <strong>Bậc 5 (C1 - VSTEP)</strong> dành cho sinh viên Ngôn ngữ Anh (OU/ELO), việc sử dụng linh hoạt các cấu trúc <strong>đảo ngữ (Inversion)</strong> và <strong>câu chẻ (Cleft sentences)</strong> giúp bài viết và bài nói đạt điểm tối đa ở tiêu chí <em>Grammatical Range & Accuracy</em>.</p><div class='theory-grid'><div class='theory-card'><h4>1. Đảo ngữ với trạng từ phủ định</h4><ul><li><code>Hardly / Scarcely + had + S + V3 ... when + S + V2</code> (Vừa mới ... thì...)</li><li><code>No sooner + had + S + V3 ... than + S + V2</code> (Ngay khi ... thì...)</li><li><code>Not only + trợ động từ + S + V ... but also ...</code></li><li><code>Little + did/does + S + V(nguyên mẫu)</code> (Hầu như không hề biết...)</li></ul></div><div class='theory-card'><h4>2. Đảo ngữ câu điều kiện & Câu chẻ</h4><ul><li><strong>Loại 2:</strong> <code>Were + S + (to V) ..., S + would + V</code></li><li><strong>Loại 3:</strong> <code>Had + S + V3 ..., S + would have + V3</code></li><li><strong>Câu chẻ (Emphasis):</strong> <code>It is/was + [thành phần nhấn mạnh] + that/who + ...</code></li><li><code>What + S + V + is/was + ...</code> (Điều mà ... chính là...)</li></ul></div></div><p class='tip-box'><strong>Mẹo tra từ:</strong> Bạn có thể <em>click đúp</em> hoặc <em>bôi đen</em> bất kỳ từ tiếng Anh nào như <code>scarcely</code>, <code>inversion</code>, <code>emphasis</code> để mở từ điển nhanh!</p>"
+        },
+        {
+          "id": "b1-l2",
+          "title": "Bài 2: Collocations & Thành ngữ học thuật C1",
+          "tag": "Từ vựng C1",
+          "duration": "15 phút",
+          "theory": "<p>Để đạt mốc <strong>8.5/10 (Bậc 5)</strong>, thí sinh cần thay thế các từ vựng phổ thông bằng các <strong>Academic Collocations</strong> tự nhiên và chính xác trong văn cảnh học thuật.</p><div class='theory-grid'><div class='theory-card'><h4>Collocations chủ đề Giáo dục & Xã hội</h4><ul><li><strong>mitigate the impact / risk:</strong> giảm nhẹ tác động / rủi ro</li><li><strong>exacerbate the issue / disparity:</strong> làm trầm trọng thêm vấn đề / sự chênh lệch</li><li><strong>staunch advocate (of):</strong> người ủng hộ kiên định</li><li><strong>bridge the chasm / gap:</strong> thu hẹp khoảng cách, hố sâu ngăn cách</li></ul></div><div class='theory-card'><h4>Từ vựng & Thành ngữ đắt giá</h4><ul><li><strong>ubiquitous presence:</strong> sự hiện diện khắp mọi nơi</li><li><strong>a double-edged sword:</strong> con dao hai lưỡi</li><li><strong>take precedence over:</strong> được ưu tiên hơn so với</li><li><strong>food for thought:</strong> điều đáng để suy ngẫm</li></ul></div></div>"
+        },
+        {
+          "id": "b1-l3",
+          "title": "Bài 3: Câu điều kiện hỗn hợp & Thức giả định",
+          "tag": "Ngữ pháp C1",
+          "duration": "20 phút",
+          "theory": "<p>Hai điểm ngữ pháp giúp bạn diễn đạt giả thuyết, tiếc nuối và đề xuất trang trọng, rất hữu ích cho Writing Task 2.</p><div class='theory-grid'><div class='theory-card'><h4>1. Điều kiện hỗn hợp</h4><ul><li><strong>Quá khứ → hiện tại:</strong> <code>If + had V3, S + would + V (now)</code></li><li><strong>Hiện tại → quá khứ:</strong> <code>If + V2/were, S + would have + V3</code></li><li><strong>Thay cho if:</strong> <code>but for / without + N</code>, <code>provided that</code>, <code>unless</code>, <code>otherwise</code></li></ul></div><div class='theory-card'><h4>2. Thức giả định</h4><ul><li><code>recommend / insist / demand / propose + that + S + V nguyên mẫu</code></li><li><code>It is essential / vital / imperative that + S + V nguyên mẫu</code></li><li>Phủ định: <code>that + S + <strong>not</strong> + V</code></li><li><code>It's (high) time + S + V2</code>; <code>would rather + S + V2</code></li></ul></div></div>"
+        },
+        {
+          "id": "b1-l4",
+          "title": "Bài 4: Mệnh đề phân từ & Mệnh đề quan hệ nâng cao",
+          "tag": "Ngữ pháp C1",
+          "duration": "20 phút",
+          "theory": "<p>Rút gọn mệnh đề giúp câu văn cô đọng. Lỗi nặng nhất cần tránh là <strong>dangling participle</strong>: chủ ngữ ẩn của phân từ khác chủ ngữ của câu.</p><div class='theory-grid'><div class='theory-card'><h4>1. Mệnh đề phân từ</h4><ul><li><strong>Chủ động:</strong> <code>V-ing..., S + V</code></li><li><strong>Bị động:</strong> <code>V3..., S + V</code></li><li><strong>Xảy ra trước:</strong> <code>Having + V3..., S + V</code></li><li><strong>Phủ định:</strong> <code>Not + V-ing / Not having + V3</code></li></ul></div><div class='theory-card'><h4>2. Mệnh đề quan hệ</h4><ul><li><code>giới từ + which / whom</code>: <em>the extent to which</em></li><li><code>quantifier + of which / whom</code>: <em>many of whom</em></li><li><strong>which</strong> thay cho cả mệnh đề đứng trước</li><li>Rút gọn: <code>the first / only + N + to V</code></li></ul></div></div>"
+        },
+        {
+          "id": "b1-l5",
+          "title": "Bài 5: Hedging, Modal hoàn thành & Bị động tường thuật",
+          "tag": "Ngữ pháp C1",
+          "duration": "20 phút",
+          "theory": "<p>Văn học thuật tránh khẳng định tuyệt đối. <strong>Hedging</strong> (rào đón) cho thấy bạn kiểm soát được mức độ chắc chắn.</p><div class='theory-grid'><div class='theory-card'><h4>1. Suy đoán về quá khứ</h4><ul><li><code>must have V3</code>: gần như chắc chắn đã</li><li><code>can't / couldn't have V3</code>: chắc chắn không</li><li><code>may / might have V3</code>: có thể đã</li><li><code>should have V3</code>: đáng lẽ nên (nhưng không làm)</li><li><code>needn't have V3</code>: đã làm nhưng không cần</li></ul></div><div class='theory-card'><h4>2. Tường thuật & hedging</h4><ul><li><code>S + is said / believed + to V / to have V3</code></li><li><code>It is widely acknowledged that ...</code></li><li><code>tend to</code>, <code>appear to</code>, <code>be likely to</code></li><li><code>arguably</code>, <code>to some extent</code>, <code>in most cases</code></li></ul></div></div>"
+        },
+        {
+          "id": "b1-l6",
+          "title": "Bài 6: Từ nối, Nhượng bộ & Danh hóa",
+          "tag": "Ngữ pháp C1",
+          "duration": "20 phút",
+          "theory": "<p>Mạch lạc không có nghĩa là nhồi từ nối. Hãy chọn đúng <strong>quan hệ logic</strong> và đúng <strong>cấu trúc ngữ pháp</strong> đi sau.</p><div class='theory-grid'><div class='theory-card'><h4>1. Nhượng bộ & tương phản</h4><ul><li><code>although / even though + mệnh đề</code></li><li><code>despite / in spite of / notwithstanding + N / V-ing</code></li><li><code>Adj + as / though + S + be, ...</code></li><li><code>However + adj/adv + S + V, ...</code></li><li><code>; however, / ; nevertheless,</code> nối hai câu độc lập</li></ul></div><div class='theory-card'><h4>2. Danh hóa</h4><ul><li><em>Prices rose sharply, which worried...</em> → <strong>The sharp rise in prices</strong> worried...</li><li><em>decide → decision; fail → failure; expand → expansion</em></li><li>Thêm danh từ khái quát: <code>this trend / approach / shift</code></li></ul></div></div>"
+        },
+        {
+          "id": "b1-l7",
+          "title": "Bài 7: Phrasal verbs, Thành ngữ & Giới từ đi kèm",
+          "tag": "Từ vựng C1",
+          "duration": "20 phút",
+          "theory": "<p>Những cụm này hay gặp trong hội thoại phần Nghe và giúp phần Nói tự nhiên hơn. Hạn chế dùng thành ngữ trong bài luận trang trọng.</p><div class='theory-grid'><div class='theory-card'><h4>Phrasal verbs</h4><ul><li><strong>bring about:</strong> gây ra, mang lại</li><li><strong>phase out:</strong> loại bỏ dần</li><li><strong>account for:</strong> giải thích; chiếm (tỉ lệ)</li><li><strong>fall through:</strong> đổ bể, không thành</li><li><strong>come up against:</strong> vấp phải</li><li><strong>play down:</strong> làm nhẹ đi, xem nhẹ</li></ul></div><div class='theory-card'><h4>Thành ngữ & giới từ</h4><ul><li><strong>cut corners:</strong> làm ẩu để tiết kiệm</li><li><strong>on the fence:</strong> còn lưỡng lự</li><li><strong>get the ball rolling:</strong> khởi động việc gì</li><li><strong>conducive to / susceptible to / prone to</strong></li><li><strong>at odds with:</strong> mâu thuẫn với</li><li><strong>in the long run:</strong> về lâu dài</li></ul></div></div>"
+        },
+        {
+          "id": "b1-l8",
+          "title": "Bài 8: Cấu tạo từ học thuật (Word formation)",
+          "tag": "Từ vựng C1",
+          "duration": "20 phút",
+          "theory": "<p>Biết một họ từ là có ngay nhiều cách paraphrase. Với mỗi chỗ trống, hãy xác định <strong>từ loại</strong> trước, sau đó xét nghĩa <strong>khẳng định hay phủ định</strong>.</p><div class='theory-grid'><div class='theory-card'><h4>Tiền tố hay gặp</h4><ul><li><strong>mis-</strong> sai: <em>misinterpret</em></li><li><strong>under- / over-</strong>: <em>underestimate, overlook</em></li><li><strong>ir- / il- / im- / in-</strong>: <em>irreversible, illegible</em></li><li><strong>counter-</strong>: <em>counterproductive</em></li></ul></div><div class='theory-card'><h4>Hậu tố hay gặp</h4><ul><li>Danh từ: <strong>-ity, -ance, -ment, -ness</strong></li><li>Tính từ: <strong>-ive, -able, -ous, -al</strong></li><li>Động từ: <strong>-ify, -ise/-ize, en-</strong></li><li>Trạng từ: tính từ + <strong>-ly</strong></li></ul></div></div>"
+        },
+        {
+          "id": "b1-l9",
+          "title": "Bài 9: Collocations theo chủ đề (Du lịch, Thương mại, Dịch thuật, Môi trường)",
+          "tag": "Từ vựng C1",
+          "duration": "20 phút",
+          "theory": "<p>Bám theo các mảng tiếng Anh du lịch, thương mại, biên phiên dịch và học thuật mà chương trình Ngôn ngữ Anh của trường giới thiệu.</p><div class='theory-grid'><div class='theory-card'><h4>Du lịch & Thương mại</h4><ul><li><strong>off the beaten track:</strong> nơi ít người biết</li><li><strong>a surge in demand:</strong> nhu cầu tăng vọt</li><li><strong>gain a foothold in:</strong> có chỗ đứng ở</li><li><strong>meet a deadline / close a deal</strong></li><li><strong>generate revenue:</strong> tạo doanh thu</li></ul></div><div class='theory-card'><h4>Dịch thuật & Môi trường</h4><ul><li><strong>convey a meaning / nuance:</strong> truyền tải sắc thái</li><li><strong>a faithful translation:</strong> bản dịch trung thành</li><li><strong>lost in translation:</strong> mất đi khi dịch</li><li><strong>carbon footprint:</strong> dấu chân carbon</li><li><strong>deplete resources:</strong> làm cạn kiệt tài nguyên</li></ul></div></div>"
+        },
+        {
+          "id": "b1-l10",
+          "title": "Bài 10: Tìm & sửa lỗi sai thường gặp",
+          "tag": "Tổng ôn",
+          "duration": "20 phút",
+          "theory": "<p>Mỗi câu chứa một lỗi mà người Việt học tiếng Anh hay mắc trong bài viết. Hãy tự tìm lỗi trước khi nhìn lựa chọn.</p><div class='theory-grid'><div class='theory-card'><h4>Danh sách tự kiểm tra</h4><ul><li>Hòa hợp chủ ngữ – động từ khi có cụm chen giữa</li><li>Danh từ không đếm được: <em>information, advice, research, equipment</em></li><li>Mạo từ với danh từ số ít đếm được</li></ul></div><div class='theory-card'><h4>Lỗi cấu trúc</h4><ul><li><em>Although ... <s>but</s></em>, <em>Because ... <s>so</s></em></li><li>Comma splice: hai câu độc lập nối bằng dấu phẩy</li><li><em>discuss <s>about</s></em>, <em>emphasise <s>on</s></em></li><li>Song hành: <code>V-ing, V-ing and V-ing</code></li></ul></div></div>"
+        }
+      ]
+    },
+    {
+      "id": "book-2",
+      "shortTitle": "Quyển 2",
+      "title": "Luyện Đọc & Nghe C1",
+      "subtitle": "Đọc hiểu học thuật & Audio Listening kèm Transcript",
+      "lessons": [
+        {
+          "id": "b2-l1",
+          "title": "Bài 1 (Reading): Nghịch lý của Thuật toán trong Giáo dục Đại học",
+          "tag": "Reading C1",
+          "duration": "20 phút",
+          "theory": "<p>Trong phần <strong>VSTEP Reading Bậc 5</strong>, các đoạn văn thường dài và chứa nhiều từ vựng trừu tượng. Hãy đọc lướt tìm ý chính (Skimming), sau đó dùng <strong>Popup Dictionary</strong> (bôi đen hoặc click đúp) để tra nhanh các từ mới ngay trên đoạn văn.</p>",
+          "passage": "<div class='reading-passage'><h3>The Paradox of Algorithmic Curation in Higher Education</h3><p>Over the past decade, digital learning platforms have transformed how university students discover scholarly literature. Through sophisticated <strong>algorithmic curation</strong>, academic databases now recommend articles tailored to a student's past searches, citation habits, and reading speed. Proponents argue that this personalization saves invaluable research time and reduces cognitive overload when navigating millions of peer-reviewed papers.</p><p>However, a growing cohort of educators warns of an unintended <strong>paradox</strong>: while algorithms optimize efficiency, they may quietly erode intellectual <strong>serendipity</strong>. In traditional physical libraries, students browsing adjacent shelves frequently stumbled upon peripheral theories that challenged their initial assumptions. By contrast, recommendation engines tend to reinforce existing viewpoints, trapping autonomous learners inside a subtle academic <strong>echo</strong> chamber.</p><p>Consequently, cultivating genuine critical literacy requires more than passive consumption of curated feeds. Pedagogical experts contend that universities must train students to interrogate how search rankings are constructed, deliberately seek out dissenting perspectives, and maintain a <strong>nuanced</strong> grasp of interdisciplinary debates. Only then can technology remain an <strong>indispensable</strong> servant rather than an invisible gatekeeper of knowledge.</p></div>"
+        },
+        {
+          "id": "b2-l2",
+          "title": "Bài 2 (Listening): Vi khí hậu đô thị & Kiến trúc ưa sinh học",
+          "tag": "Listening C1",
+          "duration": "15 phút",
+          "theory": "<p>Luyện nghe bài giảng học thuật ngắn (tương đương <strong>VSTEP Listening Part 3</strong>). Bạn có thể điều chỉnh tốc độ <strong>0.75x - 1x - 1.25x</strong> hoặc tua <strong>±5 giây</strong> để nghe bắt từ khóa, sau đó bật <strong>Transcript</strong> để đối chiếu.</p>",
+          "audioId": "audio-b2-l2"
+        },
+        {
+          "id": "b2-l3",
+          "title": "Bài 3 (Listening): Kinh tế học sự chú ý & Làm việc sâu",
+          "tag": "Listening C1",
+          "duration": "12 phút",
+          "theory": "<p>Bài nghe số 2 tập trung vào chủ đề <strong>Attention Economy & Deep Work</strong> — chủ đề thường xuyên xuất hiện trong các đề thi VSTEP Bậc 5.</p>",
+          "audioId": "audio-b2-l3"
+        },
+        {
+          "id": "b2-l4",
+          "title": "Bài 4 (Reading): Tâm lý học về giá cả",
+          "tag": "Reading C1",
+          "duration": "20 phút",
+          "theory": "<p>Chiến lược cho hai dạng câu hỏi dễ mất điểm.</p><div class='theory-grid'><div class='theory-card'><h4>Câu hỏi chi tiết</h4><ul><li>Gạch chân từ khóa rồi tìm <strong>từ đồng nghĩa</strong> trong bài</li><li>Loại đáp án đúng ngoài đời nhưng bài không nói</li></ul></div><div class='theory-card'><h4>Câu hỏi suy luận</h4><ul><li>Đáp án là điều bài <strong>buộc phải đúng</strong>, không phải điều có thể đúng</li><li>Cảnh giác với <em>all, never, only</em></li></ul></div></div>",
+          "passage": "<div class='reading-passage'><h3>What a Price Really Says</h3><p>Economists once assumed that shoppers carry around a fairly stable sense of what things are worth. Faced with a jacket, the rational buyer consults this inner valuation, compares it with the label and decides. Decades of behavioural research suggest that something far less orderly takes place. Most of us have only the haziest idea of what a jacket ought to cost, so we look around for clues, and sellers are only too willing to supply them.</p><p>The best-documented clue is the anchor: an initial figure that colours every judgement that follows. A restaurant that lists one extravagantly expensive dish may sell few portions of it, yet the item earns its place on the menu by making everything beneath it look reasonable. A crossed-out ‘original’ price works in the same way. What is striking is that anchors exert their pull even when people are aware of them; knowing the trick is not the same as being immune to it.</p><p>Context matters as much as numbers. Customers who would balk at paying a premium for bottled water in a supermarket hand over the same sum without complaint at an airport. Part of the explanation is simple scarcity, but part is a sense of what is fair in a particular setting. When a seller violates that sense, for example by raising the price of umbrellas during a downpour, the resentment can outlast the rain. Short-term profit is then bought at the expense of goodwill.</p><p>None of this means that consumers are helpless. Deciding on a maximum before entering a shop, or waiting a day before making a large purchase, blunts the effect of most anchors. Nor are the techniques inherently sinister: a charity that suggests a donation amount is using an anchor too. The more interesting question is not whether prices influence us, since they plainly do, but whether those who set them are prepared to be open about how.</p></div>"
+        },
+        {
+          "id": "b2-l5",
+          "title": "Bài 5 (Reading): Khi tiếng mẹ đẻ phai dần",
+          "tag": "Reading C1",
+          "duration": "20 phút",
+          "theory": "<p>Bài đọc thuộc lĩnh vực ngôn ngữ học, gần với chuyên ngành của bạn. Hãy chú ý cách tác giả chuyển từ quan niệm phổ biến sang quan điểm khác.</p><div class='theory-grid'><div class='theory-card'><h4>Tìm ý chính nhanh</h4><ul><li>Đọc câu đầu và câu cuối mỗi đoạn</li><li>Khoanh các từ xoay ý: <em>yet, however, rather</em></li></ul></div><div class='theory-card'><h4>Từ quy chiếu</h4><ul><li>Với <em>it / they / this</em>, thử thay đáp án vào câu và đọc lại</li><li>Danh từ gần nhất <strong>không phải lúc nào cũng</strong> là đáp án</li></ul></div></div>",
+          "passage": "<div class='reading-passage'><h3>Losing Your First Language</h3><p>Ask people whether it is possible to forget one's mother tongue, and most will say no. A second language may rust for want of practice, the reasoning goes, but the first is surely fixed for life. Long-term emigrants often tell a different story. After years abroad they grope for everyday words, borrow the grammar of their adopted language or are told by relatives that they have begun to sound foreign. Linguists call this process first language attrition, and it is less exceptional than it sounds.</p><p>The most dramatic cases involve children. Those who are cut off from their first language at an early age, as happens in some international adoptions, may retain almost no conscious knowledge of it. For adults the picture is quite different. Their grammar tends to hold firm; what suffers is access. The words have not vanished but take longer to retrieve, because another language is constantly competing for the same mental space. Many speakers find that a few weeks back home restore much of their former ease.</p><p>It would be natural to suppose that attrition is simply a matter of how little the language is used. Yet studies of emigrants have found the link to be weaker than expected. Attitude appears to matter as well: a person who associates the language with a painful past may let it go more readily than one who treasures it, however rarely either of them speaks it. Language, in other words, is bound up with identity as well as habit.</p><p>Perhaps the most helpful shift is to stop regarding attrition as failure. A bilingual mind is not two monolingual minds housed in one head, and influence flows in both directions. The emigrant who hesitates over a word is not losing a possession so much as managing two systems at once. Seen in this light, the occasional odd phrase is less a sign of decay than the price, and a modest one, of a richer linguistic life.</p></div>"
+        },
+        {
+          "id": "b2-l6",
+          "title": "Bài 6 (Reading): Làm việc từ xa & Những cuộc gặp tình cờ",
+          "tag": "Reading C1",
+          "duration": "20 phút",
+          "theory": "<p>Luyện phân biệt <strong>ý kiến của tác giả</strong> với ý kiến được tác giả <strong>trích lại</strong>.</p><div class='theory-grid'><div class='theory-card'><h4>Dấu hiệu trích ý người khác</h4><ul><li><em>Critics argue, supporters claim, it is often said</em></li><li>Theo sau thường có <em>but / yet / however</em></li></ul></div><div class='theory-card'><h4>Dấu hiệu ý tác giả</h4><ul><li><em>The real question is ..., What matters is ...</em></li><li>Tính từ đánh giá: <em>telling, misguided, plausible</em></li></ul></div></div>",
+          "passage": "<div class='reading-passage'><h3>The Myth of the Water Cooler</h3><p>Whenever a large employer summons its staff back to the office, one argument is almost certain to appear in the announcement: innovation depends on chance encounters. Put people under one roof, the theory runs, and ideas will spark at the coffee machine. It is an attractive picture, not least because it turns an unpopular instruction into an act of creativity.</p><p>The claim is not baseless. Physical distance has long been known to affect who talks to whom, and colleagues seated far apart communicate noticeably less than neighbours. Remote teams, for their part, often report that ties within the group stay strong while links to other departments wither. Since fresh ideas frequently come from outside one's immediate circle, that loss deserves to be taken seriously.</p><p>But proximity guarantees contact, not conversation, let alone insight. When companies tore down partitions in order to encourage exchange, many employees responded by putting on headphones and sending messages to people sitting a few metres away. Being visible all day proved tiring, and they guarded their attention accordingly. Anyone who has worked in an open-plan office will find this unsurprising.</p><p>What the debate tends to overlook is that chance can be designed. Some organisations rotate staff through short projects with unfamiliar partners; others bring everyone together for a few well-planned days each quarter and leave the rest of the calendar alone. Such arrangements demand more thought than an attendance rule, which may be precisely why they are less common. The real question for managers is not how many days people spend at a desk, but what is supposed to happen when they get there.</p></div>"
+        },
+        {
+          "id": "b2-l7",
+          "title": "Bài 7 (Listening): Thông báo & Tin nhắn ngắn",
+          "tag": "Listening Part 1",
+          "duration": "15 phút",
+          "audioId": "audio-b2-l7",
+          "theory": "<p>Mỗi đoạn ứng với <strong>một câu hỏi</strong>. Bẫy thường gặp là nhắc cả thông tin cũ lẫn thông tin mới.</p><div class='theory-grid'><div class='theory-card'><h4>Trước khi nghe</h4><ul><li>Đọc câu hỏi, gạch chân <em>who / when / why / what</em></li></ul></div><div class='theory-card'><h4>Trong khi nghe</h4><ul><li>Chú ý từ đính chính: <em>instead, rather than, not ... as printed, that is not the case</em></li><li>Nghe hết đoạn rồi mới chọn</li></ul></div></div>"
+        },
+        {
+          "id": "b2-l8",
+          "title": "Bài 8 (Listening): Hội thoại – Gặp giáo viên hướng dẫn & Khiếu nại khách sạn",
+          "tag": "Listening Part 2",
+          "duration": "20 phút",
+          "audioId": "audio-b2-l8",
+          "theory": "<p>Hội thoại dài thường hỏi <strong>thái độ</strong>, <strong>lý do</strong> và <strong>việc sẽ làm tiếp theo</strong>.</p><div class='theory-grid'><div class='theory-card'><h4>Nghe thái độ</h4><ul><li><em>To be fair ...</em>: thừa nhận mặt tốt của phía kia</li><li><em>That's a relief</em>: đã từng lo lắng</li><li><em>It hardly seems worth ...</em>: từ chối khéo</li></ul></div><div class='theory-card'><h4>Thứ tự</h4><ul><li>Câu hỏi thường đi theo thứ tự bài nghe</li><li>Lỡ một câu thì bỏ qua ngay để giữ câu sau</li></ul></div></div>"
+        },
+        {
+          "id": "b2-l9",
+          "title": "Bài 9 (Listening): Bài giảng – Vì sao ta nhớ việc dang dở",
+          "tag": "Listening Part 3",
+          "duration": "15 phút",
+          "audioId": "audio-b2-l9",
+          "theory": "<p>Bài giảng có bố cục rõ. Bắt được các <strong>câu chuyển ý</strong> là bắt được đáp án.</p><div class='theory-grid'><div class='theory-card'><h4>Tín hiệu bố cục</h4><ul><li><em>Today I'd like to look at ...</em>: chủ đề</li><li><em>Now, a word of caution</em>: hạn chế</li><li><em>The lesson is not ... It's rather this</em>: kết luận</li></ul></div><div class='theory-card'><h4>Ghi chú</h4><ul><li>Ghi từ khóa và mũi tên, không chép cả câu</li><li>Đánh dấu <strong>!</strong> khi người nói đổi quan điểm</li></ul></div></div>"
+        }
+      ]
+    },
+    {
+      "id": "book-3",
+      "shortTitle": "Quyển 3",
+      "title": "Kỹ năng Viết & Nói C1",
+      "subtitle": "VSTEP Writing Task 2 & Speaking Part 3 Topic Development",
+      "lessons": [
+        {
+          "id": "b3-l1",
+          "title": "Bài 1 (Writing Task 2): AI & Tính liêm chính học thuật",
+          "tag": "Writing C1",
+          "duration": "20 phút",
+          "theory": "<p><strong>Đề bài VSTEP Writing Task 2:</strong> <em>\"Generative AI tools are becoming ubiquitous in universities. While some argue they threaten academic integrity, others view them as a catalyst for personalized learning. Discuss both views and give your own opinion.\"</em></p><div class='theory-grid'><div class='theory-card'><h4>Cấu trúc bài luận C1 (4 đoạn - ~280 từ)</h4><ul><li><strong>Introduction:</strong> Paraphrase đề bài + Thesis statement nêu rõ quan điểm cá nhân.</li><li><strong>Body 1 (Mặt lo ngại):</strong> Nguy cơ <em>plagiarism</em>, suy giảm tư duy phản biện nếu lạm dụng.</li><li><strong>Body 2 (Mặt tích cực + Quan điểm):</strong> Đóng vai trò <em>catalyst</em> hỗ trợ phản hồi tức thì, nhưng cần quy chuẩn minh bạch.</li><li><strong>Conclusion:</strong> Tóm tắt hai luồng ý kiến và khẳng định lại lập trường.</li></ul></div><div class='theory-card'><h4>Từ nối & Cụm từ nâng điểm</h4><ul><li><code>Notwithstanding these concerns, ...</code></li><li><code>A balanced regulatory framework...</code></li><li><code>Render traditional assessment obsolete</code></li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem bài mẫu tham khảo trình độ Bậc 5 (C1 - 9.0/10)",
+            "content": "<p>The rapid proliferation of generative artificial intelligence has sparked an intense debate within higher education. While critics contend that such tools undermine <strong>academic integrity</strong>, proponents maintain that AI serves as a powerful <strong>catalyst</strong> for individualized instruction. This essay will examine both perspectives before arguing that responsible integration, rather than outright prohibition, is the most viable path forward.</p><p>On the one hand, apprehension regarding AI-assisted dishonesty is well-founded. When students rely on chatbots to draft entire essays, they bypass the cognitive struggle essential for developing analytical writing skills. Moreover, effortless text generation blurs the boundary between original scholarship and automated <strong>plagiarism</strong>, potentially rendering conventional take-home assignments <strong>obsolete</strong>.</p><p><strong>Notwithstanding</strong> these legitimate concerns, dismissing generative AI altogether overlooks its immense pedagogical potential. When deployed ethically, AI tutors can provide instantaneous feedback on grammar, clarify complex theories, and adapt exercises to an individual learner's pace—thereby bridging support gaps for disadvantaged students. Rather than banning these technologies, universities should redesign assessments toward oral defenses and process-based portfolios.</p><p>In conclusion, although generative AI poses undeniable challenges to traditional evaluation, its capacity to democratize personalized learning cannot be ignored. Ultimately, cultivating critical AI literacy will empower students to harness innovation without compromising scholarly ethics.</p>"
+          }
+        },
+        {
+          "id": "b3-l2",
+          "title": "Bài 2 (Speaking Part 3): Học tập suốt đời & Khả năng thích nghi",
+          "tag": "Speaking C1",
+          "duration": "15 phút",
+          "theory": "<p>Ở <strong>VSTEP Speaking Part 3 (Topic Development)</strong>, thí sinh có 1 phút chuẩn bị và 4 phút trình bày dựa trên sơ đồ Mindmap gồm 3 nhánh gợi ý + 1 câu hỏi mở rộng (Follow-up question).</p><div class='theory-grid'><div class='theory-card'><h4>Topic: Lifelong learning is essential in the modern era</h4><ul><li><strong>Nhánh 1:</strong> Career adaptability (thích nghi nghề nghiệp)</li><li><strong>Nhánh 2:</strong> Cognitive resilience (duy trì sự minh mẫn nhận thức)</li><li><strong>Nhánh 3:</strong> Personal fulfillment (sự viên mãn cá nhân)</li></ul></div><div class='theory-card'><h4>Cụm từ ghi điểm Fluency & Discourse Markers</h4><ul><li><code>To kick things off, ...</code></li><li><code>Equally pivotal is the fact that...</code></li><li><code>That brings me to my final point...</code></li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem dàn ý trả lời mẫu Speaking Part 3 (Bậc 5 - C1)",
+            "content": "<p><strong>Mở bài:</strong> \"In today's rapidly shifting knowledge economy, static qualifications are no longer sufficient; therefore, I firmly believe that lifelong learning has become indispensable.\"</p><p><strong>Nhánh 1 (Adaptability):</strong> \"To kick things off, continuous upskilling fosters <strong>adaptability</strong>. As automation reshapes industries at an <strong>unprecedented</strong> pace, professionals who proactively acquire new competencies remain employable.\"</p><p><strong>Nhánh 2 (Cognitive Resilience):</strong> \"Equally <strong>pivotal</strong> is cognitive <strong>resilience</strong>. Engaging with unfamiliar subjects keeps neural pathways active and staves off intellectual stagnation.\"</p><p><strong>Kết luận:</strong> \"All things considered, embracing a growth mindset transforms learning from a temporary phase into a lifelong asset.\"</p>"
+          }
+        },
+        {
+          "id": "b3-l3",
+          "title": "Bài 3 (Writing Task 1): Thư khiếu nại & đề nghị trang trọng",
+          "tag": "Writing Task 1",
+          "duration": "25 phút",
+          "theory": "<p><strong>Đề bài:</strong> <em>You recently took a two-day guided tour that did not match its description: the hotel was changed without notice and the guide spoke very little English. Write a letter to the tour company. In your letter, describe what happened, explain how it affected you, and say what you would like the company to do. (at least 120 words)</em></p><p>Task 1 chiếm <strong>1/3 điểm Viết</strong>, nên dành khoảng 20 phút. Trả lời <strong>đủ mọi ý</strong> trong đề và giữ một giọng văn thống nhất.</p><div class='theory-grid'><div class='theory-card'><h4>Khung thư 4 phần</h4><ul><li><strong>Mở:</strong> <code>I am writing to express my dissatisfaction with ...</code></li><li><strong>Sự việc:</strong> ngày, nơi, điều khác với mô tả</li><li><strong>Hậu quả:</strong> <code>As a consequence, ...</code></li><li><strong>Yêu cầu:</strong> <code>I would therefore appreciate it if you could ...</code></li></ul></div><div class='theory-card'><h4>Chào đầu & kết thư</h4><ul><li><code>Dear Sir or Madam</code> → <code>Yours faithfully</code></li><li><code>Dear Ms Tran</code> → <code>Yours sincerely</code></li><li>Không viết tắt: <em>I am</em>, không dùng <em>I'm</em></li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem thư mẫu tham khảo",
+            "content": "<p>Dear Sir or Madam,</p><p>I am writing to express my dissatisfaction with your two-day Mekong Delta tour, which I joined on 12 and 13 October.</p><p>According to your website, guests would stay at a riverside hotel and be accompanied by an English-speaking guide. On arrival, however, we were taken without notice to a guesthouse beside a busy road. Moreover, our guide, although friendly, could barely explain the places we visited in English.</p><p>As a consequence, my two overseas colleagues, for whom I had chosen this tour, understood very little, and I spent most of the trip interpreting instead of enjoying it.</p><p>I would therefore appreciate it if you could refund the difference in hotel price and part of the guiding fee. I would also suggest informing customers of any changes before departure.</p><p>I look forward to hearing from you within ten days.</p><p>Yours faithfully,<br>Nguyen Minh An</p>"
+          }
+        },
+        {
+          "id": "b3-l4",
+          "title": "Bài 4 (Writing Task 1): Email thân mật & bán trang trọng",
+          "tag": "Writing Task 1",
+          "duration": "25 phút",
+          "theory": "<p><strong>Đề bài:</strong> <em>Your English friend Tom is planning to spend three months in Vietnam to learn Vietnamese. He has asked for your advice on where to stay, how to learn and what to prepare. Write an email replying to him. (at least 120 words)</em></p><p>Thư thân mật vẫn cần chia đoạn và đủ ý, chỉ khác ở <strong>giọng văn</strong>.</p><div class='theory-grid'><div class='theory-card'><h4>Ngôn ngữ thân mật</h4><ul><li><code>Great to hear from you!</code></li><li><code>If I were you, I'd ...</code></li><li><code>Whatever you do, don't ...</code></li><li>Dùng được dạng rút gọn và phrasal verb</li></ul></div><div class='theory-card'><h4>Bán trang trọng (giảng viên, đồng nghiệp)</h4><ul><li><code>I was wondering if you could ...</code></li><li><code>Would it be possible to ...?</code></li><li><code>Thank you for your understanding.</code></li><li><code>Best regards,</code></li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem email mẫu tham khảo",
+            "content": "<p>Hi Tom,</p><p>Great to hear from you, and what brilliant news! Three months should be long enough to get well beyond ordering coffee.</p><p>As for where to stay, I'd go for a homestay rather than a flat. You'll be forced to speak Vietnamese at breakfast, and your hosts will correct you far more patiently than any app. Hoi An is lovely, but if you want to avoid slipping back into English, a smaller city such as Quy Nhon might suit you better.</p><p>When it comes to learning, focus on the tones from day one. They feel awkward at first, but skipping them now means relearning everything later. I'd also find a language partner; I know a couple of students who would jump at the chance.</p><p>Finally, sort out your visa early and pack for sudden rain!</p><p>Let me know your dates and I'll meet you at the airport.</p><p>All the best,<br>Linh</p>"
+          }
+        },
+        {
+          "id": "b3-l5",
+          "title": "Bài 5 (Writing Task 2): Du lịch đại trà – lợi hay hại?",
+          "tag": "Writing Task 2",
+          "duration": "40 phút",
+          "theory": "<p><strong>Đề bài:</strong> <em>\"Mass tourism brings more harm than good to local communities.\" To what extent do you agree or disagree? Give reasons and examples from your knowledge and experience. (at least 250 words)</em></p><p>Task 2 chiếm <strong>2/3 điểm Viết</strong>. Dành khoảng 40 phút: 5 phút lập dàn ý, 30 phút viết, 5 phút soát lỗi.</p><div class='theory-grid'><div class='theory-card'><h4>Dàn ý mẫu</h4><ul><li><strong>Luận điểm:</strong> đồng ý một phần, vấn đề nằm ở cách quản lý</li><li><strong>Thân 1:</strong> lợi ích có thật: việc làm, hạ tầng</li><li><strong>Thân 2:</strong> tác hại: giá thuê nhà, rác, thương mại hóa văn hóa</li><li><strong>Thân 3:</strong> giải pháp: giới hạn khách, giữ doanh thu lại địa phương</li></ul></div><div class='theory-card'><h4>Phát triển một đoạn (PEEL)</h4><ul><li><strong>P</strong>oint: câu chủ đề</li><li><strong>E</strong>xplain: vì sao</li><li><strong>E</strong>xample: ví dụ cụ thể</li><li><strong>L</strong>ink: nối lại với luận điểm</li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem bài luận mẫu tham khảo",
+            "content": "<p>Few industries transform a place as quickly as tourism. While it is often blamed for eroding the very communities it depends on, I would argue that the harm stems less from visitor numbers in themselves than from the failure to manage them.</p><p>It would be unfair to dismiss the benefits. In many coastal towns, tourism has created work for people who previously had to migrate to the cities, and the roads, clinics and internet connections built for visitors also serve residents. For a family that has turned a spare room into a homestay, the industry is not an abstract threat but a source of independence.</p><p>These gains, however, are unevenly distributed. As apartments are converted into short-term rentals, rents climb beyond the reach of local workers. Waste systems designed for a small population are overwhelmed each summer, and festivals that once had spiritual meaning may be shortened and staged for cameras. When most of the profit flows to outside investors, residents are left to bear the costs without sharing the rewards.</p><p>Fortunately, such outcomes are not inevitable. Limiting daily entries to fragile sites, licensing holiday rentals and reserving part of the entrance fees for local services can all shift the balance. Equally important is giving residents a voice in planning, since they are the first to notice when a destination has reached its limit.</p><p>In conclusion, mass tourism can indeed do more harm than good, but only where growth is treated as an end in itself. Properly regulated, it can sustain communities rather than displace them.</p>"
+          }
+        },
+        {
+          "id": "b3-l6",
+          "title": "Bài 6 (Writing Task 2): Ngân hàng 12 đề luyện viết",
+          "tag": "Writing Task 2",
+          "duration": "40 phút/đề",
+          "theory": "<p>Chọn một đề, bấm giờ 40 phút và viết tối thiểu 250 từ. Các đề do trang này biên soạn để luyện tập, không phải đề thi thật.</p><p>Trước khi viết, hãy xác định <strong>dạng đề</strong>, vì mỗi dạng cần một bố cục khác.</p><div class='theory-grid'><div class='theory-card'><h4>Nêu quan điểm</h4><ul><li>University attendance should be optional for students who study well online. Do you agree?</li><li>Public libraries are no longer necessary in the digital age. To what extent do you agree?</li><li>Every student should do community service before graduation. Do you agree or disagree?</li></ul></div><div class='theory-card'><h4>Thảo luận hai mặt</h4><ul><li>Some believe machine translation will replace human translators; others disagree. Discuss both views and give your opinion.</li><li>Some prefer to live near their parents after marriage; others value independence. Discuss.</li><li>Some say success depends on talent; others say on effort. Discuss.</li></ul></div><div class='theory-card'><h4>Nguyên nhân – Giải pháp</h4><ul><li>Many graduates work in jobs unrelated to their degrees. What are the causes and possible solutions?</li><li>Traffic congestion is worsening in big cities. Why, and what can be done?</li><li>Young people read fewer books than before. Suggest reasons and solutions.</li></ul></div><div class='theory-card'><h4>Lợi – Hại</h4><ul><li>Discuss the advantages and disadvantages of working while studying at university.</li><li>More people are shopping online. Discuss the effects on small local businesses.</li><li>What are the benefits and drawbacks of moving from the countryside to a big city?</li></ul></div></div>"
+        },
+        {
+          "id": "b3-l7",
+          "title": "Bài 7 (Speaking Part 1): Tương tác xã hội",
+          "tag": "Speaking Part 1",
+          "duration": "15 phút",
+          "theory": "<p>Bạn trả lời <strong>3 đến 6 câu hỏi về 2 chủ đề</strong>. Công thức gọn: <strong>trả lời thẳng → lý do → ví dụ hoặc chi tiết</strong>, 2 đến 4 câu mỗi câu hỏi.</p><div class='theory-grid'><div class='theory-card'><h4>Chủ đề: Việc học</h4><ul><li>What do you enjoy most about studying English?</li><li>Do you prefer studying alone or with others?</li><li>How has online learning changed the way you study?</li></ul></div><div class='theory-card'><h4>Chủ đề: Nơi bạn sống</h4><ul><li>What is the best thing about your neighbourhood?</li><li>Has it changed much in recent years?</li><li>Would you like to live there in the future?</li></ul></div><div class='theory-card'><h4>Chủ đề: Thời gian rảnh</h4><ul><li>How do you usually unwind after a long day?</li><li>Do you have more or less free time than before?</li><li>Is there a hobby you would like to take up?</li></ul></div><div class='theory-card'><h4>Cụm mở đầu tự nhiên</h4><ul><li><code>What I enjoy most is ...</code></li><li><code>It depends, really. If ..., but ...</code></li><li><code>I've never given it much thought, but ...</code></li><li><code>I used to ..., whereas now ...</code></li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem câu trả lời mẫu",
+            "content": "<p><strong>Do you prefer studying alone or with others?</strong></p><p>\"It depends on what I'm studying, really. For reading I'd rather be on my own, because I tend to lose my thread if someone starts talking. But when it comes to speaking, there's no substitute for a partner. A friend and I call each other twice a week, and we've both become far less self-conscious.\"</p><p><strong>How do you usually unwind after a long day?</strong></p><p>\"Nothing too adventurous, I'm afraid. I work full time and study in the evenings, so what I look forward to most is cooking something simple with music on. It's one of the few moments when I'm not looking at a screen.\"</p>"
+          }
+        },
+        {
+          "id": "b3-l8",
+          "title": "Bài 8 (Speaking Part 2): Thảo luận giải pháp",
+          "tag": "Speaking Part 2",
+          "duration": "20 phút",
+          "theory": "<p><strong>Tình huống:</strong> <em>A group of English majors wants to improve their speaking before the C1 exam. Three solutions are suggested: <strong>joining an evening class</strong>, <strong>forming a study group</strong>, and <strong>practising with an app</strong>. Which do you think is the best choice?</em></p><p>Chọn <strong>một</strong> giải pháp, bảo vệ nó và <strong>phản biện cả hai</strong> giải pháp còn lại. Quên phản biện là lỗi hay gặp nhất.</p><div class='theory-grid'><div class='theory-card'><h4>Khung trả lời</h4><ul><li>Nêu lựa chọn ngay câu đầu</li><li>2 lý do, mỗi lý do 1 ví dụ</li><li>Vì sao không chọn B</li><li>Vì sao không chọn C</li><li>Chốt lại</li></ul></div><div class='theory-card'><h4>Ngôn ngữ so sánh & phản biện</h4><ul><li><code>Of the three options, I'd go for ...</code></li><li><code>... has its merits, but ...</code></li><li><code>The main drawback of ... is that ...</code></li><li><code>That's why, on balance, ...</code></li></ul></div><div class='theory-card'><h4>Tình huống luyện thêm</h4><ul><li>Quà chia tay đồng nghiệp nước ngoài: <em>a book / a painting / a dinner</em></li><li>Phương tiện đi thực tế: <em>coach / train / motorbikes</em></li><li>Gây quỹ cho thư viện: <em>a concert / a book sale / online donations</em></li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem câu trả lời mẫu",
+            "content": "<p>\"Of the three options, I'd go for forming a study group. First and foremost, speaking improves through interaction, and in a group of four everyone gets to talk, disagree and ask for clarification, which is much closer to the real exam. On top of that, it's free and flexible, so people who work during the day can still take part.\"</p><p>\"An evening class certainly has its merits, especially feedback from a teacher. The trouble is that with twenty people in a room, you might speak for only five minutes. As for an app, it's convenient for pronunciation, but it can't really challenge your opinions or react the way a person does.\"</p><p>\"So, on balance, a study group strikes me as the most effective choice, provided that members agree on a fixed schedule.\"</p>"
+          }
+        },
+        {
+          "id": "b3-l9",
+          "title": "Bài 9 (Speaking Part 3): Phát triển chủ đề & câu hỏi mở rộng",
+          "tag": "Speaking Part 3",
+          "duration": "20 phút",
+          "theory": "<p><strong>Chủ đề:</strong> <em>Learning a foreign language changes the way people see the world.</em> Gợi ý: <em>access to information / understanding other cultures / better job opportunities / (your own idea)</em></p><p>Bạn có thể dùng ý cho sẵn <strong>hoặc tự thêm ý</strong>. Nói sâu 2 đến 3 ý tốt hơn lướt qua nhiều ý.</p><div class='theory-grid'><div class='theory-card'><h4>Triển khai một ý</h4><ul><li>Nêu ý → giải thích → ví dụ → hệ quả</li><li><code>Take my own case, for example.</code></li><li><code>What this means in practice is that ...</code></li></ul></div><div class='theory-card'><h4>Trả lời câu hỏi mở rộng</h4><ul><li><code>I'd say so, up to a point.</code></li><li><code>That's a fair point, although ...</code></li><li><code>I can see why people think that, but ...</code></li></ul></div><div class='theory-card'><h4>Chủ đề luyện thêm</h4><ul><li>Living in a big city offers more than living in the countryside.</li><li>Technology brings families closer together.</li><li>Reading is still the best way to learn.</li></ul></div></div>",
+          "sampleBox": {
+            "title": "Xem bài nói mẫu",
+            "content": "<p>\"I'm going to talk about how learning a foreign language changes our view of the world, and I'll focus on two aspects.\"</p><p>\"The first is access to information. Once you can read in English, you're no longer dependent on what someone has chosen to translate. Take my own case: I started following foreign news about Vietnam, and it was quite eye-opening to see the same event described in completely different terms.\"</p><p>\"The second, which I find even more interesting, is cultural understanding. Languages divide up the world differently. In Vietnamese, for instance, I have to choose a pronoun that reflects age and relationship, whereas English has just 'you'. Learning to switch between them made me aware of assumptions I'd never noticed.\"</p><p>\"So while job prospects are the usual reason given, I'd argue that the deeper benefit is learning that your own way of seeing things is only one of many.\"</p><p><strong>Follow-up: Should everyone be required to learn a foreign language?</strong></p><p>\"Up to a point, yes. I'd make it compulsory at school, so that everyone has a fair start, but leave it to adults to decide whether to go further.\"</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-4",
+      "shortTitle": "Bổ trợ",
+      "title": "Luyện theo dạng TOEFL (dùng kèm Delta's Key to the TOEFL Test)",
+      "subtitle": "Structure, Written Expression, Listening Part A",
+      "lessons": [
+        {
+          "id": "b4-l1",
+          "title": "Bài 1: Structure – Hoàn thành câu",
+          "tag": "TOEFL Structure",
+          "duration": "15 phút",
+          "theory": "<p>Dạng này kiểm tra xem câu đã đủ thành phần chưa. VSTEP không có phần ngữ pháp riêng, nhưng kỹ năng này giúp bạn viết câu dài mà không gãy và đọc câu phức nhanh hơn.</p><div class='theory-grid'><div class='theory-card'><h4>3 bước làm bài</h4><ul><li>Tìm <strong>động từ chính</strong> đã chia thì</li><li>Tìm <strong>chủ ngữ</strong> của động từ đó</li><li>Đếm mệnh đề: <code>số liên từ = số mệnh đề − 1</code></li></ul></div><div class='theory-card'><h4>Bẫy thường gặp</h4><ul><li>Thừa chủ ngữ: <em>The river it flows ...</em></li><li>Phân từ đứng một mình bị nhầm là động từ chính</li><li>Đồng vị ngữ giữa hai dấu phẩy không có động từ</li></ul></div></div>"
+        },
+        {
+          "id": "b4-l2",
+          "title": "Bài 2: Written Expression – Tìm phần sai",
+          "tag": "TOEFL Written Expression",
+          "duration": "15 phút",
+          "theory": "<p>Mỗi câu có bốn phần được đánh dấu trong ngoặc vuông. Hãy chọn <strong>phần sai</strong>, rồi tự sửa trước khi xem giải thích. Đây là bài tập soát lỗi rất tốt cho phần Viết.</p><div class='theory-grid'><div class='theory-card'><h4>Kiểm tra theo thứ tự</h4><ul><li>Hòa hợp chủ ngữ – động từ</li><li>Dạng động từ sau trợ động từ và giới từ</li><li>Danh từ số ít, số nhiều, không đếm được</li></ul></div><div class='theory-card'><h4>Rồi đến</h4><ul><li>Từ loại: tính từ hay trạng từ</li><li>Song hành trong chuỗi liệt kê</li><li>Đại từ, mạo từ, so sánh</li></ul></div></div>"
+        },
+        {
+          "id": "b4-l3",
+          "title": "Bài 3: Listening – Hội thoại ngắn & Hàm ý",
+          "tag": "TOEFL Listening Part A",
+          "duration": "15 phút",
+          "audioId": "audio-b4-l3",
+          "theory": "<p>Đáp án hiếm khi lặp lại lời người nói. Hãy nghe <strong>hàm ý của câu cuối</strong>. Kỹ năng này giúp trực tiếp cho câu hỏi suy luận ở VSTEP Listening Part 2.</p><div class='theory-grid'><div class='theory-card'><h4>Mẫu câu có hàm ý</h4><ul><li><code>I would have, if ...</code> → đã không làm</li><li><code>Was it ever! / You can say that again</code> → đồng ý mạnh</li><li><code>You and me both</code> → tôi cũng vậy</li></ul></div><div class='theory-card'><h4>Bẫy âm thanh</h4><ul><li>Lựa chọn lặp lại đúng từ nghe được thường là bẫy</li><li>Ưu tiên lựa chọn <strong>diễn đạt lại</strong> bằng từ khác</li></ul></div></div>"
+        }
+      ]
+    }
+  ]
+}

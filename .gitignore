@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+# Hai file âm thanh cũ chỉ có tiếng bíp, không còn dùng
+assets/audio/c1-listening-*.wav

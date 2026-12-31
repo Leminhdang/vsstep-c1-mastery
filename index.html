@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VSTEP C1 Mastery (OU/ELO) — Chuẩn đầu ra Bậc 5/6 Ngôn ngữ Anh</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232563eb'/><text x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='white'>C1</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Overlay cho Sidebar trên mobile -->
+    <div id="sidebarOverlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <!-- SIDEBAR BÊN TRÁI -->
+    <aside id="sidebar" class="sidebar" aria-label="Danh mục sách và bài học">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">C1</div>
+          <div>
+            <h1 class="brand-title">VSTEP C1 Mastery</h1>
+            <p class="brand-subtitle">OU/ELO • Chuẩn đầu ra Bậc 5/6</p>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng menu">
+          ✕
+        </button>
+      </div>
+
+      <!-- Thống kê tiến độ tổng quan -->
+      <div class="progress-summary">
+        <div class="progress-summary-top">
+          <span>Tiến độ ôn tập</span>
+          <strong id="overallProgressText">0/0 bài</strong>
+        </div>
+        <div class="progress-track">
+          <div id="overallProgressBar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="progress-meta">
+          <span>Điểm TB: <strong id="averageScoreText">--</strong></span>
+          <button id="openBookmarksBtn" class="bookmarks-trigger" type="button">
+            ★ Từ đã lưu (<span id="bookmarkCount">0</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- Nút vào chế độ Thi thử mô phỏng 4 kỹ năng -->
+      <div class="mock-test-cta-wrap">
+        <button id="openMockTestBtn" class="mock-test-cta" type="button">
+          <span>🎯 Thi thử VSTEP.3-5</span>
+          <span class="mock-badge">4 kỹ năng</span>
+        </button>
+      </div>
+
+      <!-- Danh sách 3 bộ sách -->
+      <nav id="booksNav" class="books-nav"></nav>
+
+      <div class="sidebar-footer">
+        <button id="resetProgressBtn" class="btn-text-danger" type="button">
+          Đặt lại tiến độ học tập
+        </button>
+      </div>
+    </aside>
+
+    <!-- KHU VỰC HỌC TẬP CHÍNH -->
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Mở menu bài học">
+            ☰
+          </button>
+          <div id="breadcrumb" class="breadcrumb">Quyển 1</div>
+        </div>
+        <div class="topbar-right">
+          <span class="dict-hint desktop-only" title="Bôi đen hoặc click đúp vào từ tiếng Anh bất kỳ">
+            💡 Bôi đen / click đúp từ tiếng Anh để tra từ điển
+          </span>
+          <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Chuyển chế độ Sáng/Tối">
+            <span id="themeIcon">🌙</span>
+            <span id="themeLabel" class="desktop-only">Dark Mode</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="lessonContainer" class="lesson-container">
+        <!-- Nội dung bài học được render động bởi js/app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- POPUP TỪ ĐIỂN TRỰC TIẾP -->
+  <div id="dictPopup" class="dict-popup hidden" role="dialog" aria-label="Tra từ điển nhanh">
+    <div class="dict-popup-header">
+      <div>
+        <span id="dictWord" class="dict-word">word</span>
+        <span id="dictPhonetic" class="dict-phonetic">/wɜːd/</span>
+      </div>
+      <div class="dict-actions">
+        <button id="dictSpeakBtn" class="icon-btn-sm" type="button" title="Nghe phát âm">🔊</button>
+        <button id="dictSaveBtn" class="icon-btn-sm" type="button" title="Lưu vào Flashcards">☆</button>
+        <button id="dictCloseBtn" class="icon-btn-sm" type="button" title="Đóng">✕</button>
+      </div>
+    </div>
+    <div id="dictBody" class="dict-body">
+      <!-- Nội dung nghĩa tiếng Việt / API -->
+    </div>
+  </div>
+
+  <!-- MODAL FLASHCARDS / TỪ VỰNG ĐÃ LƯU -->
+  <div id="bookmarksModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bookmarksModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="bookmarksModalTitle">Từ vựng đã đánh dấu (Flashcards)</h2>
+          <p class="modal-subtitle">Nhấp vào thẻ để lật xem nghĩa tiếng Việt & ví dụ</p>
+        </div>
+        <button id="closeBookmarksModalBtn" class="icon-btn" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div id="bookmarksList" class="bookmarks-grid"></div>
+    </div>
+  </div>
+
+  <!-- Scripts: Từ điển nội bộ + Logic ứng dụng (tải dữ liệu từ data/*.json) -->
+  <script src="data/dictionary.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
