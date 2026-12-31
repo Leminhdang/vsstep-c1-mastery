@@ -1310,3 +1310,70 @@ html, body {
 .user-essay { white-space: pre-wrap; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--bg-subtle); }
 .recorder { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
 .self-score { min-width: 130px; margin-left: 6px; }
+
+/* ==========================================================================
+   THU GỌN MENU & HƯỚNG DẪN SỬ DỤNG
+   ========================================================================== */
+#openSidebarBtn,
+#closeSidebarBtn { flex-shrink: 0; }
+
+@media (min-width: 901px) {
+  .sidebar {
+    flex-shrink: 0;
+    transition: margin-left 0.25s ease;
+  }
+  .sidebar-collapsed .sidebar {
+    margin-left: calc(-1 * var(--sidebar-width));
+    visibility: hidden;
+    transition: margin-left 0.25s ease, visibility 0s 0.25s;
+  }
+  body:not(.sidebar-collapsed) #openSidebarBtn { display: none; }
+}
+
+.book-group-header { font-family: inherit; border-radius: var(--radius-sm); }
+.book-group-header:hover { background: var(--bg-subtle); }
+.book-chevron { color: var(--text-secondary); font-size: 1.5rem; line-height: 1; transition: transform 0.2s ease; }
+.book-group-header[aria-expanded="false"] .book-chevron { transform: rotate(-90deg); }
+
+.guide-content details { border-bottom: 1px solid var(--border-color); }
+.guide-content details:last-child { border-bottom: none; }
+.guide-content summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
+.guide-content ul,
+.guide-content ol { margin: 0 0 14px; padding-left: 22px; color: var(--text-secondary); font-size: 0.92rem; }
+.guide-content li { margin-bottom: 6px; }
+.guide-content p { margin: 0 0 14px; color: var(--text-secondary); font-size: 0.92rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar, .sidebar-collapsed .sidebar, .book-chevron { transition: none; }
+}
+
+/* ==========================================================================
+   TOUR GIỚI THIỆU
+   ========================================================================== */
+.tour { position: fixed; inset: 0; z-index: 100; }
+.tour-spotlight {
+  position: fixed;
+  border-radius: var(--radius-md);
+  box-shadow: 0 0 0 3px var(--accent), 0 0 0 200vmax rgba(15, 23, 42, 0.62);
+  transition: left 0.25s ease, top 0.25s ease, width 0.25s ease, height 0.25s ease;
+}
+.tour-card {
+  position: fixed;
+  width: min(340px, calc(100vw - 24px));
+  padding: 18px 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+.tour-card h2 { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.35; }
+.tour-card #tourText { margin: 0 0 16px; color: var(--text-secondary); font-size: 0.92rem; }
+.tour-actions { display: flex; align-items: center; gap: 8px; }
+.tour-actions #tourSkipBtn { margin-right: auto; padding: 8px 0; }
+
+/* Menu phải đứng yên ngay để đo đúng vị trí cần làm nổi */
+.tour-active .sidebar { transition: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-spotlight { transition: none; }
+}

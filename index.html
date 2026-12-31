@@ -25,8 +25,8 @@
             <p class="brand-subtitle">OU/ELO • Chuẩn đầu ra Bậc 5/6</p>
           </div>
         </div>
-        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng menu">
-          ✕
+        <button id="closeSidebarBtn" class="icon-btn" type="button" aria-label="Thu gọn menu" title="Thu gọn menu">
+          «
         </button>
       </div>
 
@@ -69,7 +69,7 @@
     <div class="main-wrapper">
       <header class="topbar">
         <div class="topbar-left">
-          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Mở menu bài học">
+          <button id="openSidebarBtn" class="icon-btn" type="button" aria-label="Mở menu bài học" title="Mở menu bài học">
             ☰
           </button>
           <div id="breadcrumb" class="breadcrumb">Quyển 1</div>
@@ -78,6 +78,10 @@
           <span class="dict-hint desktop-only" title="Bôi đen hoặc click đúp vào từ tiếng Anh bất kỳ">
             💡 Bôi đen / click đúp từ tiếng Anh để tra từ điển
           </span>
+          <button id="openGuideBtn" class="theme-toggle" type="button" aria-label="Hướng dẫn sử dụng" aria-haspopup="dialog">
+            <span aria-hidden="true">❓</span>
+            <span class="desktop-only">Hướng dẫn</span>
+          </button>
           <button id="themeToggleBtn" class="theme-toggle" type="button" aria-label="Chuyển chế độ Sáng/Tối">
             <span id="themeIcon">🌙</span>
             <span id="themeLabel" class="desktop-only">Dark Mode</span>
@@ -120,6 +124,99 @@
         <button id="closeBookmarksModalBtn" class="icon-btn" type="button" aria-label="Đóng">✕</button>
       </div>
       <div id="bookmarksList" class="bookmarks-grid"></div>
+    </div>
+  </div>
+
+  <!-- MODAL HƯỚNG DẪN SỬ DỤNG -->
+  <div id="guideModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="guideModalTitle">Hướng dẫn sử dụng</h2>
+          <p class="modal-subtitle">Bấm vào từng mục để xem cách dùng</p>
+        </div>
+        <button id="closeGuideModalBtn" class="icon-btn" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <button id="startTourBtn" class="btn-secondary" type="button">▶ Xem tour giới thiệu</button>
+      <div class="guide-content">
+        <details open>
+          <summary>Bắt đầu học</summary>
+          <ol>
+            <li>Chọn một bài trong menu bên trái.</li>
+            <li>Đọc phần kiến thức, bài đọc hoặc nghe audio của bài.</li>
+            <li>Làm bài tập ở cuối trang. Đáp án được chấm ngay sau mỗi câu.</li>
+            <li>Bấm <strong>Bài tiếp theo</strong> để học tiếp, hoặc <strong>Làm lại bài này</strong> để xóa câu trả lời và làm lại từ đầu.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Thu gọn và mở rộng menu</summary>
+          <ul>
+            <li>Bấm <strong>«</strong> ở đầu menu để ẩn cả menu, bấm <strong>☰</strong> ở góc trên bên trái để mở lại.</li>
+            <li>Bấm vào tên quyển để ẩn hoặc hiện danh sách bài của quyển đó.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Làm bài tập và xem giải thích</summary>
+          <ul>
+            <li>Câu trắc nghiệm: bấm vào đáp án. Câu điền từ: gõ từ rồi nhấn Enter hoặc <strong>Kiểm tra</strong>.</li>
+            <li>Mỗi câu chỉ trả lời được một lần, muốn sửa thì làm lại cả bài.</li>
+            <li>Bấm <strong>Xem đáp án &amp; Giải thích</strong> dưới mỗi câu để xem lý do.</li>
+            <li>Bài được tính là hoàn thành khi bạn đã trả lời hết các câu, kể cả câu sai.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Luyện nghe</summary>
+          <ul>
+            <li>Dùng nút ±5s hoặc thanh trượt để tua, và chọn tốc độ 0.75x, 1x hoặc 1.25x.</li>
+            <li>Nên nghe và trả lời trước, sau đó mới bấm <strong>Hiện Transcript</strong> để đối chiếu.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Tra từ và lưu từ vựng</summary>
+          <ul>
+            <li>Click đúp hoặc bôi đen một từ tiếng Anh trong bài để xem nghĩa.</li>
+            <li>Bấm 🔊 để nghe phát âm, bấm ☆ để lưu từ.</li>
+            <li>Xem lại ở mục <strong>Từ đã lưu</strong> trong menu. Bấm vào thẻ để hiện nghĩa.</li>
+            <li>Từ không có trong từ điển kèm theo sẽ được tra qua mạng, và nghĩa hiện bằng tiếng Anh.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Thi thử VSTEP.3-5</summary>
+          <ul>
+            <li>Bấm <strong>Thi thử VSTEP.3-5</strong> trong menu, rồi chọn thi cả 4 kỹ năng hoặc chỉ một kỹ năng.</li>
+            <li>Mỗi phần có đồng hồ đếm ngược và tự nộp khi hết giờ. Phần đã nộp không sửa lại được.</li>
+            <li>Nếu rời bài giữa chừng, đồng hồ sẽ dừng. Vào lại trang thi thử và bấm <strong>Làm tiếp</strong>.</li>
+            <li>Nghe và Đọc được chấm tự động. Viết và Nói do bạn tự chấm theo tiêu chí ở trang kết quả.</li>
+            <li>Phần Nói cần quyền dùng micro. Bản ghi âm sẽ mất khi tải lại trang.</li>
+          </ul>
+          <p>Mở hướng dẫn này không làm dừng đồng hồ thi.</p>
+        </details>
+        <details>
+          <summary>Tiến độ và dữ liệu</summary>
+          <ul>
+            <li>Tiến độ, từ đã lưu và bài thi được lưu tự động trong trình duyệt này. Đổi máy hoặc trình duyệt sẽ không thấy dữ liệu cũ.</li>
+            <li>Xóa dữ liệu trình duyệt sẽ làm mất tiến độ.</li>
+            <li><strong>Đặt lại tiến độ học tập</strong> ở cuối menu xóa toàn bộ điểm, bài thi và từ đã lưu, không khôi phục được.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOUR GIỚI THIỆU: tự chạy ở lần vào đầu tiên -->
+  <div id="tour" class="tour hidden">
+    <div id="tourSpotlight" class="tour-spotlight" aria-hidden="true"></div>
+    <div id="tourCard" class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tourTitle" aria-describedby="tourText">
+      <p id="tourCount" class="section-label"></p>
+      <div aria-live="polite">
+        <h2 id="tourTitle"></h2>
+        <p id="tourText"></p>
+      </div>
+      <div class="tour-actions">
+        <button id="tourSkipBtn" class="btn-text-danger" type="button">Bỏ qua</button>
+        <button id="tourPrevBtn" class="btn-secondary" type="button">Quay lại</button>
+        <button id="tourNextBtn" class="btn-primary" type="button">Tiếp</button>
+      </div>
     </div>
   </div>
 

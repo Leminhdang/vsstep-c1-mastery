@@ -35,7 +35,10 @@
           answers: parsed.answers || {},
           bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
           mock: parsed.mock || null,
-          mockHistory: Array.isArray(parsed.mockHistory) ? parsed.mockHistory : []
+          mockHistory: Array.isArray(parsed.mockHistory) ? parsed.mockHistory : [],
+          tourDone: parsed.tourDone === true,
+          sidebarCollapsed: parsed.sidebarCollapsed === true,
+          collapsedBooks: Array.isArray(parsed.collapsedBooks) ? parsed.collapsedBooks : []
         };
       }
     } catch (err) {
@@ -47,7 +50,10 @@
       answers: {},
       bookmarks: [],
       mock: null,
-      mockHistory: []
+      mockHistory: [],
+      tourDone: false,
+      sidebarCollapsed: false,
+      collapsedBooks: []
     };
   }
 
@@ -98,6 +104,11 @@
   const closeBookmarksModalBtn = document.getElementById("closeBookmarksModalBtn");
   const bookmarksListEl = document.getElementById("bookmarksList");
 
+  // Guide Modal
+  const openGuideBtn = document.getElementById("openGuideBtn");
+  const guideModalEl = document.getElementById("guideModal");
+  const closeGuideModalBtn = document.getElementById("closeGuideModalBtn");
+
   let activeAudios = []; // Các audio đang có trên trang: { audio, url }
   let currentDictEntry = null;
   let mockTimerInterval = null;
@@ -141,6 +152,7 @@
 
       renderSidebar();
       renderLesson();
+      if (!state.tourDone) startTour();
     } catch (err) {
       console.error(err);
       lessonContainerEl.innerHTML = `
@@ -183,6 +195,15 @@
   // =========================================================================
   // 5. SIDEBAR & MOBILE DRAWER
   // =========================================================================
+  // Màn hình nhỏ: menu là ngăn kéo tạm thời. Màn hình lớn: thu gọn và được ghi nhớ.
+  const mobileQuery = window.matchMedia("(max-width: 900px)");
+
+  function setSidebarCollapsed(collapsed) {
+    state.sidebarCollapsed = collapsed;
+    document.body.classList.toggle("sidebar-collapsed", collapsed);
+    saveState();
+  }
+
   function openSidebar() {
     sidebarEl.classList.add("open");
     sidebarOverlayEl.classList.add("active");
@@ -193,8 +214,16 @@
     sidebarOverlayEl.classList.remove("active");
   }
 
-  openSidebarBtn.addEventListener("click", openSidebar);
-  closeSidebarBtn.addEventListener("click", closeSidebar);
+  openSidebarBtn.addEventListener("click", () => {
+    if (mobileQuery.matches) openSidebar();
+    else setSidebarCollapsed(false);
+    closeSidebarBtn.focus();
+  });
+  closeSidebarBtn.addEventListener("click", () => {
+    if (mobileQuery.matches) closeSidebar();
+    else setSidebarCollapsed(true);
+    openSidebarBtn.focus();
+  });
   sidebarOverlayEl.addEventListener("click", closeSidebar);
 
   function getLessonStats(lesson) {
@@ -223,18 +252,33 @@
       const group = document.createElement("div");
       group.className = "book-group";
 
-      const header = document.createElement("div");
+      const isCollapsed = state.collapsedBooks.includes(book.id);
+      const header = document.createElement("button");
+      header.type = "button";
       header.className = "book-group-header";
+      header.setAttribute("aria-expanded", String(!isCollapsed));
+      header.setAttribute("aria-controls", `lessons-${book.id}`);
       header.innerHTML = `
-        <div>
+        <span>
           <span class="book-kicker">${book.shortTitle}</span>
           <span class="book-name">${book.title}</span>
-        </div>
+        </span>
+        <span class="book-chevron" aria-hidden="true">▾</span>
       `;
       group.appendChild(header);
 
       const ul = document.createElement("ul");
+      ul.id = `lessons-${book.id}`;
       ul.className = "lesson-list";
+      ul.classList.toggle("hidden", isCollapsed);
+
+      header.addEventListener("click", () => {
+        const collapsed = ul.classList.toggle("hidden");
+        header.setAttribute("aria-expanded", String(!collapsed));
+        state.collapsedBooks = state.collapsedBooks.filter((id) => id !== book.id);
+        if (collapsed) state.collapsedBooks.push(book.id);
+        saveState();
+      });
 
       book.lessons.forEach((rawLesson) => {
         const lesson = ALL_LESSONS.find((l) => l.id === rawLesson.id) || rawLesson;
@@ -310,6 +354,9 @@
     cleanupMediaAndTimers();
     isMockMode = false;
     state.currentLessonId = lessonId;
+    // Mở quyển chứa bài vừa chọn để luôn thấy bài đang học trong menu
+    const selected = ALL_LESSONS.find((l) => l.id === lessonId);
+    if (selected) state.collapsedBooks = state.collapsedBooks.filter((id) => id !== selected.bookId);
     saveState();
     renderSidebar();
     renderLesson();
@@ -1589,9 +1636,183 @@
   });
 
   // =========================================================================
-  // 12. KHỞI TẠO ỨNG DỤNG
+  // 12. MODAL HƯỚNG DẪN SỬ DỤNG
+  // =========================================================================
+  function closeGuide() {
+    guideModalEl.classList.add("hidden");
+    openGuideBtn.focus();
+  }
+
+  openGuideBtn.addEventListener("click", () => {
+    guideModalEl.classList.remove("hidden");
+    closeGuideModalBtn.focus();
+  });
+  closeGuideModalBtn.addEventListener("click", closeGuide);
+  guideModalEl.addEventListener("click", (e) => {
+    if (e.target === guideModalEl) closeGuide();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !guideModalEl.classList.contains("hidden")) closeGuide();
+  });
+
+  // =========================================================================
+  // 13. TOUR GIỚI THIỆU TỪNG MỤC
+  // =========================================================================
+  const appShellEl = document.querySelector(".app-shell");
+  const tourEl = document.getElementById("tour");
+  const tourSpotlightEl = document.getElementById("tourSpotlight");
+  const tourCardEl = document.getElementById("tourCard");
+  const tourCountEl = document.getElementById("tourCount");
+  const tourTitleEl = document.getElementById("tourTitle");
+  const tourTextEl = document.getElementById("tourText");
+  const tourPrevBtn = document.getElementById("tourPrevBtn");
+  const tourNextBtn = document.getElementById("tourNextBtn");
+
+  // sidebar: mục nằm trong menu; lesson: chỉ có khi đang mở bài học
+  const TOUR_STEPS = [
+    { title: "Chào mừng bạn đến với VSTEP C1 Mastery", text: "Cùng xem nhanh các phần chính của trang. Bạn có thể bỏ qua bất cứ lúc nào." },
+    { target: "#booksNav", sidebar: true, title: "Danh sách bài học", text: "Bấm vào một bài để học. Bấm vào tên quyển để ẩn hoặc hiện các bài của quyển đó." },
+    { target: "#closeSidebarBtn", sidebar: true, title: "Thu gọn menu", text: "Bấm « để ẩn menu cho rộng chỗ học. Bấm ☰ ở góc trên bên trái để mở lại." },
+    { target: ".progress-summary", sidebar: true, title: "Tiến độ và từ đã lưu", text: "Xem số bài đã hoàn thành, điểm trung bình và ôn lại các từ bạn đã lưu." },
+    { target: "#openMockTestBtn", sidebar: true, title: "Thi thử VSTEP.3-5", text: "Làm đề có tính giờ, thi cả 4 kỹ năng hoặc chọn riêng một kỹ năng." },
+    { target: "#lessonContainer .card", lesson: true, title: "Nội dung bài và tra từ", text: "Đọc nội dung bài ở đây. Click đúp vào một từ tiếng Anh để xem nghĩa, nghe phát âm và lưu từ." },
+    { target: "#lessonContainer .question-card", lesson: true, title: "Bài tập", text: "Trả lời để được chấm ngay, rồi bấm “Xem đáp án & Giải thích” để hiểu lý do." },
+    { target: "#themeToggleBtn", title: "Giao diện sáng hoặc tối", text: "Đổi sang nền tối nếu bạn học buổi tối cho đỡ chói mắt." },
+    { target: "#openGuideBtn", title: "Hướng dẫn", text: "Khi cần xem lại cách dùng hoặc chạy lại tour này, hãy bấm vào đây." }
+  ];
+
+  let tourSteps = [];
+  let tourIndex = 0;
+  let tourScrollY = 0;
+
+  function isTourOpen() {
+    return !tourEl.classList.contains("hidden");
+  }
+
+  function startTour() {
+    tourSteps = TOUR_STEPS.filter(
+      (s) => !(s.lesson && isMockMode) && (!s.target || document.querySelector(s.target))
+    );
+    tourScrollY = window.scrollY;
+    appShellEl.inert = true;
+    // Mở menu tạm thời, không đổi lựa chọn thu gọn đã lưu
+    document.body.classList.add("tour-active");
+    document.body.classList.remove("sidebar-collapsed");
+    tourEl.classList.remove("hidden");
+    showTourStep(0);
+  }
+
+  function endTour() {
+    tourEl.classList.add("hidden");
+    closeSidebar();
+    document.body.classList.toggle("sidebar-collapsed", state.sidebarCollapsed);
+    document.body.classList.remove("tour-active");
+    appShellEl.inert = false;
+    state.tourDone = true;
+    saveState();
+    window.scrollTo({ top: tourScrollY });
+    openGuideBtn.focus({ preventScroll: true });
+  }
+
+  function showTourStep(index) {
+    tourIndex = index;
+    const step = tourSteps[index];
+    const isLast = index === tourSteps.length - 1;
+    tourCountEl.textContent = `Bước ${index + 1}/${tourSteps.length}`;
+    tourTitleEl.textContent = step.title;
+    tourTextEl.textContent = step.text;
+    tourPrevBtn.classList.toggle("hidden", index === 0);
+    tourNextBtn.textContent = isLast ? "Bắt đầu học" : "Tiếp";
+    focusTourTarget();
+    tourNextBtn.focus({ preventScroll: true });
+  }
+
+  function focusTourTarget() {
+    const step = tourSteps[tourIndex];
+    if (step.sidebar && mobileQuery.matches) openSidebar();
+    else closeSidebar();
+    if (step.lesson) {
+      // Chừa chỗ cho thanh trên cùng
+      const top = document.querySelector(step.target).getBoundingClientRect().top;
+      window.scrollTo({ top: window.scrollY + top - 90 });
+    }
+    positionTour();
+  }
+
+  function positionTour() {
+    const step = tourSteps[tourIndex];
+    const vw = document.documentElement.clientWidth;
+    const vh = window.innerHeight;
+    const margin = 12;
+    const cardW = tourCardEl.offsetWidth;
+    const cardH = tourCardEl.offsetHeight;
+    const clamp = (v, max) => Math.max(margin, Math.min(v, max - margin));
+
+    let box = { left: vw / 2, top: vh / 2, right: vw / 2, bottom: vh / 2 };
+    let left = (vw - cardW) / 2;
+    let top = (vh - cardH) / 2;
+
+    if (step.target) {
+      const r = document.querySelector(step.target).getBoundingClientRect();
+      box = {
+        left: Math.max(4, r.left - 6),
+        top: Math.max(4, r.top - 6),
+        right: Math.min(vw - 4, r.right + 6),
+        bottom: Math.min(vh - 4, r.bottom + 6)
+      };
+      if (box.bottom + margin + cardH + margin <= vh) {
+        left = box.left;
+        top = box.bottom + margin;
+      } else if (box.right + margin + cardW + margin <= vw) {
+        left = box.right + margin;
+        top = box.top;
+      } else if (box.top - margin - cardH >= margin) {
+        left = box.left;
+        top = box.top - margin - cardH;
+      } else {
+        // Mục quá lớn: đặt thẻ ở cuối màn hình
+        top = vh;
+      }
+    }
+
+    tourSpotlightEl.style.left = `${box.left}px`;
+    tourSpotlightEl.style.top = `${box.top}px`;
+    tourSpotlightEl.style.width = `${Math.max(0, box.right - box.left)}px`;
+    tourSpotlightEl.style.height = `${Math.max(0, box.bottom - box.top)}px`;
+    tourCardEl.style.left = `${clamp(left, vw - cardW)}px`;
+    tourCardEl.style.top = `${clamp(top, vh - cardH)}px`;
+  }
+
+  function nextTourStep() {
+    if (tourIndex === tourSteps.length - 1) endTour();
+    else showTourStep(tourIndex + 1);
+  }
+
+  function prevTourStep() {
+    if (tourIndex > 0) showTourStep(tourIndex - 1);
+  }
+
+  tourNextBtn.addEventListener("click", nextTourStep);
+  tourPrevBtn.addEventListener("click", prevTourStep);
+  document.getElementById("tourSkipBtn").addEventListener("click", endTour);
+  document.getElementById("startTourBtn").addEventListener("click", () => {
+    closeGuide();
+    startTour();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!isTourOpen()) return;
+    if (e.key === "Escape") endTour();
+    else if (e.key === "ArrowRight") nextTourStep();
+    else if (e.key === "ArrowLeft") prevTourStep();
+  });
+  window.addEventListener("resize", () => isTourOpen() && focusTourTarget());
+  window.addEventListener("scroll", () => isTourOpen() && positionTour(), { passive: true });
+
+  // =========================================================================
+  // 14. KHỞI TẠO ỨNG DỤNG
   // =========================================================================
   window.addEventListener("pagehide", saveState);
   applyTheme(state.theme);
+  document.body.classList.toggle("sidebar-collapsed", state.sidebarCollapsed);
   loadJsonData();
 })();
