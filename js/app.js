@@ -1412,6 +1412,11 @@
       const res = await fetch(`${DELTA_DIR}book.json`, { cache: "no-cache" });
       if (!res.ok) return;
       DELTA = await res.json();
+      const viRes = await fetch(`${DELTA_DIR}vi.json`, { cache: "no-cache" });
+      const vi = viRes.ok ? await viRes.json() : {};
+      [DELTA.units, DELTA.tests].flat().flatMap((g) => g.sets).concat(DELTA.quizzes, DELTA.reviews).forEach((s) =>
+        s.questions.forEach((q, i) => (q.vi = (vi[s.id] || {})[i + 1]))
+      );
       deltaSets = [
         ...DELTA.tests.slice(0, 1).flatMap((t) => t.sets.map((s) => ({ ...s, title: `${t.title} – ${s.title}` }))),
         ...DELTA.units.flatMap((u) => u.sets.map((s) => ({ ...s, sub: `${u.code} ${u.title}` }))),
@@ -1437,12 +1442,18 @@
     return normal(ans) === normal(q.a);
   }
 
+  // Câu chọn nhiều hoặc xếp thứ tự chỉ tính là đã làm khi đủ số chữ cái
+  function isDeltaAnswered(q, ans) {
+    const count = (v) => String(v || "").toUpperCase().replace(/[^A-F]/g, "").length;
+    return count(ans) >= count(q.a);
+  }
+
   function deltaScore(set) {
     const rec = state.delta[set.id];
     const qs = set.questions.map((q, i) => ({ q, n: i + 1 })).filter(({ q }) => !q.missing);
     return {
       total: qs.length,
-      answered: rec ? qs.filter(({ n }) => rec.answers[n]).length : 0,
+      answered: rec ? qs.filter(({ q, n }) => isDeltaAnswered(q, rec.answers[n])).length : 0,
       correct: rec ? qs.filter(({ q, n }) => isDeltaCorrect(q, rec.answers[n])).length : 0,
       done: Boolean(rec && rec.done)
     };
@@ -1480,7 +1491,7 @@
     addCard(`
       <p class="section-label">Delta's Key to the TOEFL Test – Nancy Gallagher</p>
       <h3 class="mock-card-title">Học theo sách, từ dễ đến nâng cao</h3>
-      <p class="mock-note">Đề và bài tập là nguyên trang sách. Bạn trả lời trên phiếu bên cạnh, nộp bài rồi xem điểm và lời giải của sách. Đã xong <strong>${done}/${deltaSets.length}</strong> bộ.</p>
+      <p class="mock-note">Đề và bài tập là nguyên trang sách. Chọn đáp án trên phiếu bên cạnh là biết ngay đúng sai, kèm giải thích tiếng Việt. Đã xong <strong>${done}/${deltaSets.length}</strong> bộ.</p>
       ${next ? `<div class="mock-actions">${`<button type="button" class="btn-primary" data-set="${next.id}">${done ? "Học tiếp" : "Bắt đầu"}: ${next.title}</button>`}</div>` : ""}
     `);
 
@@ -1515,7 +1526,7 @@
 
     addCard(`
       <p class="section-label">Mức 2 · Trung bình</p>
-      <h3 class="mock-card-title">Quiz có tính giờ</h3>
+      <h3 class="mock-card-title">Quiz từng nhóm kỹ năng</h3>
       ${["listening", "structure", "reading"]
         .map(
           (sec) => `<h4 class="mock-group-title">${SECTION_ICONS[sec]} ${SECTION_NAMES[sec]}</h4>
@@ -1630,7 +1641,7 @@
     lessonContainerEl.appendChild(buildBookPages(unit.theory));
   }
 
-  function openDeltaSet(id) {
+  function openDeltaSet(id, exam = false) {
     const set = deltaSets.find((s) => s.id === id);
     if (!set) return;
     const rec = deltaRecord(id);
@@ -1649,9 +1660,8 @@
 
     let player = null;
     if (set.audio) {
-      const isDrill = !set.minutes;
       main.appendChild(
-        buildAudioPlayer({ title: set.title, src: DELTA_DIR + set.audio, transcript: set.transcript }, isDrill || rec.done)
+        buildAudioPlayer({ title: set.title, src: DELTA_DIR + set.audio, transcript: set.transcript }, !exam)
       );
       player = activeAudios[activeAudios.length - 1];
     }
@@ -1664,31 +1674,39 @@
       openDeltaSet(id);
     };
 
-    if (set.minutes && !rec.done) {
+    if (exam) {
+      const timer = document.createElement("div");
+      timer.className = "mock-timer";
+      actions.appendChild(timer);
+      startCountdown({ remaining: set.minutes * 60 }, timer, finish);
+    } else if (set.minutes && !rec.done) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "btn-secondary";
-      btn.textContent = `⏱ Tính giờ ${set.minutes} phút`;
+      btn.textContent = `⏱ Thi tính giờ ${set.minutes} phút`;
       btn.addEventListener("click", () => {
-        const timer = document.createElement("div");
-        timer.className = "mock-timer";
-        btn.replaceWith(timer);
-        startCountdown({ remaining: set.minutes * 60 }, timer, finish);
+        if (!set.essay) {
+          if (deltaScore(set).answered && !confirm("Bắt đầu thi sẽ xóa các câu đã làm của bộ này. Tiếp tục?")) return;
+          delete state.delta[id];
+          saveState();
+        }
+        openDeltaSet(id, true);
       });
       actions.appendChild(btn);
     }
 
     if (set.essay) buildEssaySheet(set, rec, sheet, finish);
     else if (set.self) buildSelfSheet(set, rec, sheet, finish);
-    else buildAnswerSheet(set, rec, sheet, player, finish);
+    else buildAnswerSheet(set, rec, sheet, player, exam, finish);
 
     const index = deltaSets.indexOf(set);
     const next = deltaSets[index + 1];
-    if (rec.done) {
+    if (rec.done || (!exam && !set.essay && !set.self)) {
       const foot = document.createElement("div");
       foot.className = "mock-actions";
       foot.innerHTML = `<button type="button" class="btn-secondary">↻ Làm lại</button>${next ? `<button type="button" class="btn-primary" data-set="${next.id}">Tiếp: ${next.title} →</button>` : ""}`;
       foot.firstElementChild.addEventListener("click", () => {
+        if (!rec.done && Object.keys(rec.answers).length && !confirm("Xóa các câu đã làm của bộ này?")) return;
         if (set.essay) rec.done = false;
         else delete state.delta[id];
         saveState();
@@ -1699,80 +1717,131 @@
     }
   }
 
-  function buildAnswerSheet(set, rec, sheet, player, finish) {
-    const score = deltaScore(set);
+  // Luyện tập: chấm và giải thích ngay từng câu. Thi (exam): chỉ chấm khi nộp bài hoặc hết giờ.
+  function buildAnswerSheet(set, rec, sheet, player, exam, finish) {
     sheet.innerHTML = `
       <p class="section-label">Phiếu trả lời</p>
-      <div class="delta-sheet-head"><strong id="deltaCount"></strong>${rec.done ? `<label class="mock-note"><input type="checkbox" id="deltaOnlyWrong" /> Chỉ câu sai</label>` : ""}</div>
+      <div class="delta-sheet-head"><strong id="deltaCount"></strong><label class="mock-note" id="deltaWrongFilter" hidden><input type="checkbox" /> Chỉ câu sai</label></div>
+      <p class="mock-note" id="deltaHinted"></p>
       <div class="delta-rows"></div>
     `;
     const rows = sheet.querySelector(".delta-rows");
-    const count = () => {
+    const filter = sheet.querySelector("#deltaWrongFilter");
+    filter.addEventListener("change", (e) => rows.classList.toggle("only-wrong", e.target.checked));
+
+    const refresh = () => {
       const s = deltaScore(set);
-      sheet.querySelector("#deltaCount").textContent = rec.done
-        ? `Đúng ${s.correct}/${s.total} (${Math.round((s.correct / s.total) * 100)}%)`
-        : `Đã trả lời ${s.answered}/${s.total}`;
+      const hinted = Object.keys(rec.hints || {}).length;
+      const count = sheet.querySelector("#deltaCount");
+      if (exam) count.textContent = `Đã trả lời ${s.answered}/${s.total}`;
+      else if (rec.done) count.textContent = `Đúng ${s.correct}/${s.total} (${Math.round((s.correct / s.total) * 100)}%)`;
+      else count.textContent = `Đúng ${s.correct} · Đã làm ${s.answered}/${s.total}`;
+      sheet.querySelector("#deltaHinted").textContent = exam
+        ? "Đang tính giờ: kết quả hiện sau khi nộp bài."
+        : hinted
+        ? `💡 Đã xem gợi ý ${hinted} câu`
+        : rec.done
+        ? ""
+        : "Chọn đáp án để xem kết quả và giải thích ngay.";
+      filter.hidden = !rec.done;
     };
-    count();
+
+    const save = (n, value) => {
+      rec.answers[n] = value;
+      const s = deltaScore(set);
+      if (!exam && s.answered === s.total) rec.done = true;
+      saveState();
+      refresh();
+    };
 
     set.questions.forEach((q, i) => {
-      const n = i + 1;
       if (q.missing) return;
-      const multi = q.a.includes(",");
-      const order = q.a.includes("-");
-      const ok = isDeltaCorrect(q, rec.answers[n]);
       const row = document.createElement("div");
-      row.className = `delta-row ${rec.done ? (ok ? "is-correct" : "is-wrong") : ""}`;
+      rows.appendChild(row);
+      drawRow(row, q, i + 1, false);
+    });
+
+    function drawRow(row, q, n, showKey) {
+      const multi = q.a.includes(",");
+      const answer = rec.answers[n] || "";
+      const answered = isDeltaAnswered(q, answer);
+      const locked = rec.done || (!exam && answered);
+      const ok = isDeltaCorrect(q, answer);
+      row.className = `delta-row ${locked ? (ok ? "is-correct" : "is-wrong") : ""}`;
+      row.innerHTML = "";
       const line = document.createElement("div");
       line.className = "delta-row-line";
       line.innerHTML = `<span class="delta-num">${n}</span>`;
+      row.appendChild(line);
 
-      if (order) {
+      // Chấm xong thì vẽ lại câu này: khóa lựa chọn, tô màu và mở giải thích
+      const grade = (value) => {
+        save(n, value);
+        drawRow(row, q, n, true);
+        const hint = row.querySelector(".delta-hint");
+        if (hint) hint.focus({ preventScroll: true });
+      };
+
+      if (q.a.includes("-")) {
         const input = document.createElement("input");
         input.type = "text";
         input.className = "fill-input";
         input.placeholder = `Thứ tự, ví dụ ${[..."ABCDEF"].slice(0, q.a.split("-").length).join("-")}`;
         input.setAttribute("aria-label", `Câu ${n}: nhập thứ tự`);
-        input.value = rec.answers[n] || "";
-        input.disabled = rec.done;
-        input.addEventListener("input", () => {
-          rec.answers[n] = input.value.trim();
-          saveState();
-          count();
-        });
+        input.value = answer;
+        input.disabled = locked;
         line.appendChild(input);
+        if (exam) input.addEventListener("input", () => save(n, input.value.trim()));
+        else if (!locked) {
+          const check = document.createElement("button");
+          check.type = "button";
+          check.className = "btn-secondary delta-set-btn";
+          check.textContent = "Kiểm tra";
+          const submit = () => isDeltaAnswered(q, input.value) && grade(input.value.trim());
+          check.addEventListener("click", submit);
+          input.addEventListener("keydown", (e) => {
+            if (e.key !== "Enter") return;
+            e.preventDefault(); // tránh Enter bấm luôn vào nút 💡 vừa được focus
+            submit();
+          });
+          line.appendChild(check);
+        }
       } else {
         const letters = document.createElement("div");
         letters.className = "delta-letters";
         letters.setAttribute("role", "group");
         letters.setAttribute("aria-label", `Câu ${n}${multi ? ", chọn 2 đáp án" : ""}`);
+        const paint = () =>
+          [...letters.children].forEach((btn) => {
+            const on = (rec.answers[n] || "").includes(btn.textContent);
+            btn.classList.toggle("selected", on);
+            btn.setAttribute("aria-pressed", String(on));
+          });
         [..."ABCD"].forEach((letter) => {
           const btn = document.createElement("button");
           btn.type = "button";
           btn.textContent = letter;
-          btn.disabled = rec.done;
-          const paint = () => {
-            const on = (rec.answers[n] || "").includes(letter);
-            btn.classList.toggle("selected", on);
-            btn.setAttribute("aria-pressed", String(on));
-          };
-          btn.paint = paint;
-          paint();
-          if (rec.done) {
-            if (q.a.includes(letter)) btn.classList.add("correct");
-            else if ((rec.answers[n] || "").includes(letter)) btn.classList.add("wrong");
-          }
+          btn.disabled = locked;
+          if (locked && q.a.includes(letter)) btn.classList.add("correct");
+          else if (locked && answer.includes(letter)) btn.classList.add("wrong");
           btn.addEventListener("click", () => {
             const cur = rec.answers[n] || "";
-            if (!multi) rec.answers[n] = letter;
-            else if (cur.includes(letter)) rec.answers[n] = cur.replace(letter, "");
-            else if (cur.length < q.a.split(",").length) rec.answers[n] = cur + letter;
-            saveState();
-            [...letters.children].forEach((b) => b.paint());
-            count();
+            let value = letter;
+            if (multi) {
+              if (cur.includes(letter)) value = cur.replace(letter, "");
+              else if (cur.length < q.a.split(",").length) value = cur + letter;
+              else return;
+            }
+            if (!exam && isDeltaAnswered(q, value)) {
+              grade(value);
+              return;
+            }
+            save(n, value);
+            paint();
           });
           letters.appendChild(btn);
         });
+        paint();
         line.appendChild(letters);
         if (multi) line.insertAdjacentHTML("beforeend", `<small class="delta-dim">chọn 2</small>`);
       }
@@ -1791,23 +1860,52 @@
         });
         line.appendChild(listen);
       }
-      row.appendChild(line);
+      if (exam) return;
 
-      if (rec.done) {
-        const key = document.createElement("p");
-        key.className = "delta-key";
-        const strong = document.createElement("strong");
-        strong.textContent = ok ? `✓ ${q.a}` : `✗ Đáp án: ${q.a}${rec.answers[n] ? "" : " (bỏ trống)"}`;
-        key.append(strong, q.e ? ` – ${q.e}` : "");
-        row.appendChild(key);
+      if (locked) {
+        const feedback = document.createElement("p");
+        feedback.className = `question-feedback ${ok ? "correct" : "wrong"}`;
+        feedback.textContent = ok ? "✓ Chính xác!" : `✗ ${answered ? "Chưa đúng" : "Bỏ trống"}. Đáp án đúng là ${q.a}.`;
+        if (rec.hints && rec.hints[n]) feedback.insertAdjacentHTML("beforeend", ` <span class="delta-dim">(đã xem gợi ý)</span>`);
+        row.appendChild(feedback);
       }
-      rows.appendChild(row);
-    });
 
-    if (rec.done) {
-      sheet.querySelector("#deltaOnlyWrong").addEventListener("change", (e) => rows.classList.toggle("only-wrong", e.target.checked));
-      return;
+      const key = document.createElement("div");
+      key.className = "delta-key";
+      key.hidden = !(showKey || rec.done);
+      if (!locked) key.insertAdjacentHTML("beforeend", `<p><strong>Đáp án đúng:</strong> ${q.a}</p>`);
+      const explain = document.createElement("p");
+      if (q.vi) explain.innerHTML = `<strong>Giải thích:</strong> ${q.vi}`;
+      else if (q.e) explain.append(`Giải thích của sách: ${q.e}`);
+      key.appendChild(explain);
+      if (q.vi && q.e.length > 8) {
+        const original = document.createElement("details");
+        original.innerHTML = "<summary>Nguyên văn trong sách</summary>";
+        original.append(q.e);
+        key.appendChild(original);
+      }
+      row.appendChild(key);
+
+      const hint = document.createElement("button");
+      hint.type = "button";
+      hint.className = "icon-btn-sm delta-hint";
+      hint.textContent = "💡";
+      hint.title = locked ? `Ẩn hoặc hiện giải thích câu ${n}` : `Xem đáp án và giải thích câu ${n}`;
+      hint.setAttribute("aria-label", hint.title);
+      hint.setAttribute("aria-expanded", String(!key.hidden));
+      hint.addEventListener("click", () => {
+        key.hidden = !key.hidden;
+        hint.setAttribute("aria-expanded", String(!key.hidden));
+        if (locked) return;
+        rec.hints = { ...rec.hints, [n]: true };
+        saveState();
+        refresh();
+      });
+      line.appendChild(hint);
     }
+
+    refresh();
+    if (!exam) return;
     const submit = document.createElement("button");
     submit.type = "button";
     submit.className = "btn-primary delta-submit";
@@ -1819,7 +1917,6 @@
       finish();
     });
     sheet.appendChild(submit);
-    if (score.total === 0) submit.disabled = true;
   }
 
   // Bài trả lời tự do: tự so với đáp án của sách

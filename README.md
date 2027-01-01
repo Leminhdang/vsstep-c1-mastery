@@ -46,7 +46,7 @@ Trên Windows, Linux hoặc khi chạy bằng Terminal, hãy tự mở <http://l
 
 ## Sách Delta's TOEFL
 
-Nút **Sách Delta's TOEFL** mở trang sách gốc kèm phiếu trả lời, chấm điểm theo đáp án và lời giải của sách. Trang sách, đáp án và file nghe nằm trong `local/delta/`. Sách có bản quyền nên thư mục này **không được đưa lên git**: muốn học trên máy khác, hãy tự chép thư mục `local` sang. Khi không có thư mục đó, các phần còn lại vẫn chạy bình thường.
+Nút **Sách Delta's TOEFL** mở trang sách gốc kèm phiếu trả lời, chấm ngay từng câu và giải thích bằng tiếng Việt dựa trên lời giải của sách. Trang sách, đáp án và file nghe nằm trong `local/delta/`. Sách có bản quyền nên thư mục này **không được đưa lên git**: muốn học trên máy khác, hãy tự chép thư mục `local` sang. Khi không có thư mục đó, các phần còn lại vẫn chạy bình thường.
 
 - Bản scan thiếu trang 353–362 (Quiz 1 phần Đọc) và trang 574–575 (lựa chọn câu 1–15 phần Nghe, Practice Test 3).
 - File nghe do máy đọc theo lời thoại in trong sách, không phải băng gốc.
