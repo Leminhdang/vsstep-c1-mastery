@@ -1570,5 +1570,297 @@
       ],
       1
     ]
+  },
+  "audio-b5-l8": {
+    "title": "Bài 8 (Listening A): Hội thoại ngắn & 4 kiểu bẫy",
+    "src": "assets/audio/audio-b5-l8.m4a",
+    "transcript": "<strong>Narrator:</strong> Number 1.<br><br><strong>Man:</strong> Shall I turn on the heater?<br><br><strong>Woman:</strong> Please do. It's freezing in here.<br><br><strong>Narrator:</strong> What does the woman mean?<br><br><strong>Narrator:</strong> Number 2.<br><br><strong>Woman:</strong> Are you coming to the gym tonight?<br><br><strong>Man:</strong> I'd better not. I've been feeling under the weather all day.<br><br><strong>Narrator:</strong> What does the man mean?<br><br><strong>Narrator:</strong> Number 3.<br><br><strong>Man:</strong> How was the new Italian restaurant?<br><br><strong>Woman:</strong> I wish we'd read the reviews first.<br><br><strong>Narrator:</strong> What does the woman imply?<br><br><strong>Narrator:</strong> Number 4.<br><br><strong>Woman:</strong> Your hair looks great! Did you cut it yourself?<br><br><strong>Man:</strong> No way. I had my sister do it.<br><br><strong>Narrator:</strong> What does the man mean?<br><br><strong>Narrator:</strong> Number 5.<br><br><strong>Man:</strong> Were there many people at the lecture?<br><br><strong>Woman:</strong> There was hardly an empty seat in the room.<br><br><strong>Narrator:</strong> What does the woman say about the lecture?<br><br><strong>Narrator:</strong> Number 6.<br><br><strong>Woman:</strong> I'm going to drive downtown for the concert.<br><br><strong>Man:</strong> On a Friday night? Wouldn't the subway be quicker?<br><br><strong>Narrator:</strong> What does the man suggest?<br><br><strong>Narrator:</strong> Number 7.<br><br><strong>Man:</strong> I finished the whole assignment last night.<br><br><strong>Woman:</strong> So you did have time after all!<br><br><strong>Narrator:</strong> What had the woman assumed?<br><br><strong>Narrator:</strong> Number 8.<br><br><strong>Woman:</strong> Do you think the committee will approve the budget?<br><br><strong>Man:</strong> It's not impossible, but I wouldn't hold my breath.<br><br><strong>Narrator:</strong> What does the man mean?<br><br><strong>Narrator:</strong> Number 9.<br><br><strong>Man:</strong> There's a strange noise whenever I brake.<br><br><strong>Woman:</strong> Leave it with me. I'll check the pads and call you this afternoon.<br><br><strong>Narrator:</strong> What is the woman's occupation?<br><br><strong>Narrator:</strong> Number 10.<br><br><strong>Woman:</strong> I'd like to return this. The zip broke the first time I wore it.<br><br><strong>Man:</strong> I'm sorry about that. Do you have the receipt?<br><br><strong>Narrator:</strong> Where does this conversation probably take place?<br><br>",
+    "segments": [
+      [
+        "N",
+        "Number 1."
+      ],
+      [
+        "M",
+        "Shall I turn on the heater?"
+      ],
+      [
+        "W",
+        "Please do. It's freezing in here."
+      ],
+      [
+        "N",
+        "What does the woman mean?"
+      ],
+      5,
+      [
+        "N",
+        "Number 2."
+      ],
+      [
+        "W",
+        "Are you coming to the gym tonight?"
+      ],
+      [
+        "M",
+        "I'd better not. I've been feeling under the weather all day."
+      ],
+      [
+        "N",
+        "What does the man mean?"
+      ],
+      5,
+      [
+        "N",
+        "Number 3."
+      ],
+      [
+        "M",
+        "How was the new Italian restaurant?"
+      ],
+      [
+        "W",
+        "I wish we'd read the reviews first."
+      ],
+      [
+        "N",
+        "What does the woman imply?"
+      ],
+      5,
+      [
+        "N",
+        "Number 4."
+      ],
+      [
+        "W",
+        "Your hair looks great! Did you cut it yourself?"
+      ],
+      [
+        "M",
+        "No way. I had my sister do it."
+      ],
+      [
+        "N",
+        "What does the man mean?"
+      ],
+      5,
+      [
+        "N",
+        "Number 5."
+      ],
+      [
+        "M",
+        "Were there many people at the lecture?"
+      ],
+      [
+        "W",
+        "There was hardly an empty seat in the room."
+      ],
+      [
+        "N",
+        "What does the woman say about the lecture?"
+      ],
+      5,
+      [
+        "N",
+        "Number 6."
+      ],
+      [
+        "W",
+        "I'm going to drive downtown for the concert."
+      ],
+      [
+        "M",
+        "On a Friday night? Wouldn't the subway be quicker?"
+      ],
+      [
+        "N",
+        "What does the man suggest?"
+      ],
+      5,
+      [
+        "N",
+        "Number 7."
+      ],
+      [
+        "M",
+        "I finished the whole assignment last night."
+      ],
+      [
+        "W",
+        "So you did have time after all!"
+      ],
+      [
+        "N",
+        "What had the woman assumed?"
+      ],
+      5,
+      [
+        "N",
+        "Number 8."
+      ],
+      [
+        "W",
+        "Do you think the committee will approve the budget?"
+      ],
+      [
+        "M",
+        "It's not impossible, but I wouldn't hold my breath."
+      ],
+      [
+        "N",
+        "What does the man mean?"
+      ],
+      5,
+      [
+        "N",
+        "Number 9."
+      ],
+      [
+        "M",
+        "There's a strange noise whenever I brake."
+      ],
+      [
+        "W",
+        "Leave it with me. I'll check the pads and call you this afternoon."
+      ],
+      [
+        "N",
+        "What is the woman's occupation?"
+      ],
+      5,
+      [
+        "N",
+        "Number 10."
+      ],
+      [
+        "W",
+        "I'd like to return this. The zip broke the first time I wore it."
+      ],
+      [
+        "M",
+        "I'm sorry about that. Do you have the receipt?"
+      ],
+      [
+        "N",
+        "Where does this conversation probably take place?"
+      ],
+      5
+    ]
+  },
+  "audio-b5-l9": {
+    "title": "Bài 9 (Listening B/C): Hội thoại dài & bài nói",
+    "src": "assets/audio/audio-b5-l9.m4a",
+    "transcript": "<strong>Narrator:</strong> Listen to a conversation in a university office.<br><br><strong>Man:</strong> Hi. I'm trying to register for Introduction to Statistics, but the website won't let me.<br><br><strong>Woman:</strong> Let me look. It isn't full. Ah, I see. You haven't taken the math placement test.<br><br><strong>Man:</strong> I didn't know I had to. I studied math for two years at my old college.<br><br><strong>Woman:</strong> Then you may not need the test at all. If those credits were transferred, the system should recognize them.<br><br><strong>Man:</strong> They were supposed to be. I sent the forms in August.<br><br><strong>Woman:</strong> They're here, but nobody in the math department has signed them. That's what's holding you up.<br><br><strong>Man:</strong> So what should I do? Registration closes on Friday.<br><br><strong>Woman:</strong> Take this copy to Professor Lin, on the third floor. She's in until four today. Once she signs it, bring it back and I'll register you myself.<br><br><strong>Man:</strong> It's half past three now. I'd better run.<br><br><strong>Narrator:</strong> Question 1. What is the man's problem?<br><br><strong>Narrator:</strong> Question 2. Why does the system not recognize his earlier courses?<br><br><strong>Narrator:</strong> Question 3. What does the woman offer to do?<br><br><strong>Narrator:</strong> Question 4. What will the man probably do next?<br><br><strong>Narrator:</strong> Listen to part of a talk in a biology class.<br><br><strong>Woman 2:</strong> People often say that beavers live in their dams. They don't, and the difference matters.<br><br><strong>Woman 2:</strong> A beaver has two building projects. The dam is a wall across a stream. Its job is to raise the water level and create a pond. The lodge is the home, a dome of sticks and mud that stands in the pond.<br><br><strong>Woman 2:</strong> The dam has to come first. Beavers are slow and clumsy on land, but they're excellent swimmers, so deep water means safety. The entrance to the lodge is under the surface, where a wolf can't follow.<br><br><strong>Woman 2:</strong> How do they build a dam? They begin by laying branches across the stream, weighed down with stones. Next they pile on more sticks. Only then do they seal the gaps with mud and plants. And they never really finish: the sound of running water seems to trigger repairs.<br><br><strong>Woman 2:</strong> Now, farmers have often regarded beavers as pests, because a pond can flood a field. But those same ponds store water in dry summers and provide a habitat for frogs, fish and birds. That's why several countries that lost their beavers have begun bringing them back. Next time, we'll look at how one of those projects turned out.<br><br><strong>Narrator:</strong> Question 5. What is the talk mainly about?<br><br><strong>Narrator:</strong> Question 6. Why do beavers need deep water?<br><br><strong>Narrator:</strong> Question 7. What do beavers do last when they build a dam?<br><br><strong>Narrator:</strong> Question 8. What will the speaker probably discuss next?<br><br>",
+    "segments": [
+      [
+        "N",
+        "Listen to a conversation in a university office."
+      ],
+      1,
+      [
+        "M",
+        "Hi. I'm trying to register for Introduction to Statistics, but the website won't let me."
+      ],
+      [
+        "W",
+        "Let me look. It isn't full. Ah, I see. You haven't taken the math placement test."
+      ],
+      [
+        "M",
+        "I didn't know I had to. I studied math for two years at my old college."
+      ],
+      [
+        "W",
+        "Then you may not need the test at all. If those credits were transferred, the system should recognize them."
+      ],
+      [
+        "M",
+        "They were supposed to be. I sent the forms in August."
+      ],
+      [
+        "W",
+        "They're here, but nobody in the math department has signed them. That's what's holding you up."
+      ],
+      [
+        "M",
+        "So what should I do? Registration closes on Friday."
+      ],
+      [
+        "W",
+        "Take this copy to Professor Lin, on the third floor. She's in until four today. Once she signs it, bring it back and I'll register you myself."
+      ],
+      [
+        "M",
+        "It's half past three now. I'd better run."
+      ],
+      1,
+      [
+        "N",
+        "Question 1. What is the man's problem?"
+      ],
+      5,
+      [
+        "N",
+        "Question 2. Why does the system not recognize his earlier courses?"
+      ],
+      5,
+      [
+        "N",
+        "Question 3. What does the woman offer to do?"
+      ],
+      5,
+      [
+        "N",
+        "Question 4. What will the man probably do next?"
+      ],
+      5,
+      [
+        "N",
+        "Listen to part of a talk in a biology class."
+      ],
+      1,
+      [
+        "W2",
+        "People often say that beavers live in their dams. They don't, and the difference matters."
+      ],
+      [
+        "W2",
+        "A beaver has two building projects. The dam is a wall across a stream. Its job is to raise the water level and create a pond. The lodge is the home, a dome of sticks and mud that stands in the pond."
+      ],
+      [
+        "W2",
+        "The dam has to come first. Beavers are slow and clumsy on land, but they're excellent swimmers, so deep water means safety. The entrance to the lodge is under the surface, where a wolf can't follow."
+      ],
+      [
+        "W2",
+        "How do they build a dam? They begin by laying branches across the stream, weighed down with stones. Next they pile on more sticks. Only then do they seal the gaps with mud and plants. And they never really finish: the sound of running water seems to trigger repairs."
+      ],
+      [
+        "W2",
+        "Now, farmers have often regarded beavers as pests, because a pond can flood a field. But those same ponds store water in dry summers and provide a habitat for frogs, fish and birds. That's why several countries that lost their beavers have begun bringing them back. Next time, we'll look at how one of those projects turned out."
+      ],
+      1,
+      [
+        "N",
+        "Question 5. What is the talk mainly about?"
+      ],
+      5,
+      [
+        "N",
+        "Question 6. Why do beavers need deep water?"
+      ],
+      5,
+      [
+        "N",
+        "Question 7. What do beavers do last when they build a dam?"
+      ],
+      5,
+      [
+        "N",
+        "Question 8. What will the speaker probably discuss next?"
+      ],
+      5
+    ]
   }
 }

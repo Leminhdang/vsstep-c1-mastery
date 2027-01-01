@@ -1,6 +1,6 @@
 # VSTEP C1 Mastery
 
-Web ôn thi tiếng Anh Bậc 5 (C1) theo định dạng VSTEP.3-5, gồm 31 bài học, 231 câu luyện tập và 4 đề thi thử (3 đề đầy đủ, 1 đề rút gọn). Trang chạy ngay trên máy, không cần cài thư viện hay tài khoản.
+Web ôn thi tiếng Anh Bậc 5 (C1) theo định dạng VSTEP.3-5, gồm 41 bài học, 323 câu luyện tập và 4 đề thi thử (3 đề đầy đủ, 1 đề rút gọn). Trang còn có khu học theo sách *Delta's Key to the TOEFL Test*, xếp từ dễ đến nâng cao. Trang chạy ngay trên máy, không cần cài thư viện hay tài khoản.
 
 ## Chạy trên máy
 
@@ -44,6 +44,13 @@ Trên Windows, Linux hoặc khi chạy bằng Terminal, hãy tự mở <http://l
 | Không ghi âm được phần Nói | Cấp quyền micro cho trang. Trình duyệt chỉ cho ghi âm trên `localhost` hoặc trang `https`. |
 | Tra từ không ra nghĩa | Từ không có trong từ điển kèm theo sẽ được tra qua mạng, nên cần Internet. Kết quả tra qua mạng là tiếng Anh. |
 
+## Sách Delta's TOEFL
+
+Nút **Sách Delta's TOEFL** mở trang sách gốc kèm phiếu trả lời, chấm điểm theo đáp án và lời giải của sách. Trang sách, đáp án và file nghe nằm trong `local/delta/`. Sách có bản quyền nên thư mục này **không được đưa lên git**: muốn học trên máy khác, hãy tự chép thư mục `local` sang. Khi không có thư mục đó, các phần còn lại vẫn chạy bình thường.
+
+- Bản scan thiếu trang 353–362 (Quiz 1 phần Đọc) và trang 574–575 (lựa chọn câu 1–15 phần Nghe, Practice Test 3).
+- File nghe do máy đọc theo lời thoại in trong sách, không phải băng gốc.
+
 ## Dữ liệu học tập
 
 Tiến độ, từ đã lưu và bài thi đang làm được lưu trong trình duyệt, không gửi đi đâu. Dữ liệu sẽ mất nếu bạn xóa dữ liệu trình duyệt, và không tự chuyển sang trình duyệt, máy hay cổng khác. Bản ghi âm phần Nói mất khi tải lại trang.
@@ -57,10 +64,12 @@ css/styles.css          Giao diện
 js/app.js               Toàn bộ xử lý của trang
 data/books.json         Danh sách quyển, bài học và lý thuyết
 data/questions.json     Câu hỏi luyện tập và đề thi thử (mockTests)
+data/delta.json         10 bài tóm tắt theo sách Delta và câu hỏi
 data/audio_links.json   File nghe, lời thoại và kịch bản đọc
 data/dictionary.js      Từ điển Anh – Việt kèm theo
 assets/audio/           File nghe
 tools/make_audio.py     Tạo file nghe từ kịch bản
+local/delta/            Trang sách, đáp án, file nghe (chỉ trên máy bạn)
 ```
 
 ## Thêm nội dung

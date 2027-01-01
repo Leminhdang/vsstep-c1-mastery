@@ -1,0 +1,1300 @@
+{
+  "book": {
+    "id": "book-5",
+    "shortTitle": "Delta's TOEFL",
+    "title": "Tóm tắt Delta's Key to the TOEFL Test",
+    "subtitle": "10 bài: ngữ pháp, đọc, nghe, viết",
+    "lessons": [
+      {
+        "id": "b5-l1",
+        "title": "Bài 1 (Structure): Chủ ngữ, đồng vị ngữ, số nhiều & mạo từ",
+        "tag": "Structure 2.1–2.4",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 2.1–2.4, trang 143–168 (số in ở chân trang).</p><p>Câu hỏi đầu tiên khi làm Structure: <strong>câu này còn thiếu gì?</strong> Mỗi mệnh đề cần đúng một chủ ngữ và một động từ đã chia.</p><div class='theory-grid'><div class='theory-card'><h4>2.1 Chủ ngữ & tân ngữ</h4><ul><li>Chỗ trống cần <strong>danh từ</strong> thì loại ngay cụm giới từ và cụm chủ ngữ + động từ</li><li>Bẫy thừa chủ ngữ: <em>The whale <s>it</s> sings.</em></li><li>Danh động từ và mệnh đề danh từ cũng làm chủ ngữ được: <em>Cooking relaxes me.</em></li></ul></div><div class='theory-card'><h4>2.2 Đồng vị ngữ</h4><ul><li>Là cụm danh từ đứng cạnh danh từ khác để giải thích, ngăn bằng dấu phẩy</li><li>Mẹo thử: thêm <code>who is / which is</code> vào trước mà câu vẫn đúng</li><li>Trong đồng vị ngữ <strong>không có động từ chính</strong></li></ul></div><div class='theory-card'><h4>2.3 Số nhiều</h4><ul><li>Không đếm được: <em>information, equipment, research, advice, furniture</em> → không thêm <code>-s</code></li><li>Muốn đếm thì dùng danh từ đơn vị: <em>a piece of advice, two research papers</em></li><li><code>one of the + danh từ số nhiều</code></li></ul></div><div class='theory-card'><h4>2.4 Mạo từ</h4><ul><li><code>a/an</code> chọn theo <strong>âm</strong>: <em>an hour, a European city, a unit</em></li><li><code>the</code> đi với so sánh nhất, vật duy nhất, tên sông và dãy núi</li><li>Nhắc lần đầu dùng <code>a</code>, lần sau dùng <code>the</code></li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.1'>2.1</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.2'>2.2</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.3'>2.3</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.4'>2.4</button></div>"
+      },
+      {
+        "id": "b5-l2",
+        "title": "Bài 2 (Structure): Động từ, bị động, to V/V-ing & hai loại mệnh đề",
+        "tag": "Structure 2.5–2.8",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 2.5–2.8, trang 169–204 (số in ở chân trang).</p><div class='theory-grid'><div class='theory-card'><h4>2.5 Động từ & trợ động từ</h4><ul><li>Sau <code>can, must, will, might...</code> luôn là động từ nguyên mẫu</li><li><code>have + V3</code>, <code>be + V-ing</code>; V-ing hoặc V3 đứng một mình <strong>không</strong> phải động từ chính</li><li>Mốc thời gian quyết định thì: <em>by the time + quá khứ</em> → quá khứ hoàn thành</li></ul></div><div class='theory-card'><h4>2.6 Bị động</h4><ul><li>Công thức: <code>be (chia thì) + V3</code></li><li>Tự hỏi: chủ ngữ <strong>làm</strong> hay <strong>chịu</strong> hành động?</li><li>Chỉ động từ có tân ngữ mới dùng bị động được; <em>happen, occur, rise</em> thì không</li></ul></div><div class='theory-card'><h4>2.7 To V hay V-ing</h4><ul><li><code>to V</code>: <em>decide, hope, plan, refuse, afford</em>; chỉ mục đích</li><li><code>V-ing</code>: <em>avoid, enjoy, suggest, finish, consider</em></li><li>Sau giới từ <strong>luôn</strong> là V-ing: <em>by using, interested in learning</em></li></ul></div><div class='theory-card'><h4>2.8 Mệnh đề chính & phụ</h4><ul><li>Mệnh đề phụ bắt đầu bằng từ nối (<em>because, when, that, who...</em>) và không đứng một mình được</li><li>Hai mệnh đề chính cần liên từ, chỉ dấu phẩy là sai</li><li>Mỗi mệnh đề phụ vẫn phải có đủ chủ ngữ + động từ</li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.5'>2.5</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.6'>2.6</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.7'>2.7</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.8'>2.8</button></div>"
+      },
+      {
+        "id": "b5-l3",
+        "title": "Bài 3 (Structure): Mệnh đề danh từ, tính từ, trạng ngữ, điều kiện & đảo ngữ",
+        "tag": "Structure 2.9–2.13",
+        "duration": "25 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 2.9–2.13, trang 205–239 (số in ở chân trang).</p><div class='table-scroll'><table class='info-table'><thead><tr><th>Mệnh đề</th><th>Làm nhiệm vụ gì</th><th>Từ nối hay gặp</th><th>Ví dụ</th></tr></thead><tbody><tr><td>Danh từ (2.9)</td><td>chủ ngữ hoặc tân ngữ</td><td>that, what, whether, how, why</td><td><em>What he said</em> surprised us.</td></tr><tr><td>Tính từ (2.10)</td><td>bổ nghĩa cho danh từ đứng trước</td><td>who, which, that, whose, where</td><td>the girl <em>who called</em></td></tr><tr><td>Trạng ngữ (2.11)</td><td>chỉ thời gian, lý do, nhượng bộ...</td><td>when, because, although, so ... that</td><td><em>Although it rained</em>, we left.</td></tr></tbody></table></div><div class='theory-grid'><div class='theory-card'><h4>Rút gọn mệnh đề</h4><ul><li>Chủ động → <code>V-ing</code>; bị động → <code>V3</code></li><li>Mệnh đề trạng ngữ chỉ rút gọn khi <strong>cùng chủ ngữ</strong> với mệnh đề chính</li><li><em>That</em> không đứng sau dấu phẩy trong mệnh đề quan hệ</li></ul></div><div class='theory-card'><h4>That hay What?</h4><ul><li><code>What</code> tự làm chủ ngữ hoặc tân ngữ trong mệnh đề: <em>What matters is...</em></li><li><code>That</code> đứng trước một câu đã đủ thành phần: <em>That he lied is clear.</em></li></ul></div><div class='theory-card'><h4>2.12 Điều kiện</h4><ul><li>Hiện tại không thật: <code>If + V2, would + V</code></li><li>Quá khứ không thật: <code>If + had V3, would have V3</code></li><li>Bỏ <em>if</em> thì đảo: <em>Had we known...</em></li></ul></div><div class='theory-card'><h4>2.13 Khi nào đảo ngữ?</h4><ul><li>Cụm giới từ chỉ nơi chốn đứng đầu: <em>On the hill stands a church.</em></li><li>Từ phủ định hoặc gần phủ định đứng đầu: <em>never, rarely, seldom, not only, not until</em></li><li><em>so, neither</em>: <em>So do I.</em></li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.9'>2.9</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.10'>2.10</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.11'>2.11</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.12'>2.12</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.13'>2.13</button></div>"
+      },
+      {
+        "id": "b5-l4",
+        "title": "Bài 4 (Structure): Hòa hợp, trật tự tính từ & so sánh",
+        "tag": "Structure 2.14–2.19",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 2.14–2.19, trang 240–280 (số in ở chân trang).</p><div class='theory-grid'><div class='theory-card'><h4>2.14 Chủ ngữ – động từ</h4><ul><li>Bỏ qua cụm chen giữa: <em>The cost <s>of the repairs</s> <strong>is</strong> high.</em></li><li>Số ít: <em>each, every, everyone</em>, danh động từ, mệnh đề danh từ, <em>physics, news</em></li><li><em>A number of</em> + số nhiều; <em>the number of</em> + số ít</li></ul></div><div class='theory-card'><h4>2.15 Đại từ</h4><ul><li>Khớp với danh từ gốc về số, ngôi, giống</li><li>So sánh hai vật: <code>that of</code> (số ít), <code>those of</code> (số nhiều)</li><li>Đừng lẫn <em>its / it's</em>, <em>their / them</em></li></ul></div><div class='theory-card'><h4>2.16–2.17 Tính từ</h4><ul><li>Trật tự: ý kiến – kích thước – tuổi – hình dạng – màu – xuất xứ – chất liệu</li><li>Trạng từ bổ nghĩa cho tính từ: <em>an extremely rare bird</em></li><li><code>-ing</code> = gây ra; <code>-ed</code> = chịu tác động: <em>a boring talk, bored listeners</em></li></ul></div><div class='theory-card'><h4>2.18–2.19 Phủ định & so sánh</h4><ul><li><code>no</code> + danh từ; <code>not</code> + động từ, tính từ hoặc <em>any, many, all</em></li><li><code>as + tính từ gốc + as</code>; không dùng <em>more</em> cùng đuôi <code>-er</code></li><li>So sánh kép: <code>the + so sánh hơn ..., the + so sánh hơn ...</code></li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.14'>2.14</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.15'>2.15</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.16'>2.16</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.17'>2.17</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.18'>2.18</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.19'>2.19</button></div>"
+      },
+      {
+        "id": "b5-l5",
+        "title": "Bài 5 (Structure): Liên từ, giới từ, từ loại, thừa từ & song hành",
+        "tag": "Structure 2.20–2.25",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 2.20–2.25, trang 281–327 (số in ở chân trang).</p><div class='theory-grid'><div class='theory-card'><h4>2.20 Liên từ theo cặp</h4><ul><li><code>both ... and</code>, <code>either ... or</code>, <code>neither ... nor</code>, <code>not only ... but also</code></li><li>Hai vế sau cặp liên từ phải <strong>cùng dạng</strong></li></ul></div><div class='theory-card'><h4>2.21 Giới từ</h4><ul><li>Giới từ + danh từ; liên từ + mệnh đề: <em>because of the rain / because it rained</em></li><li><em>despite, during, due to</em> + danh từ; <em>although, while, because</em> + mệnh đề</li><li>Học theo cụm: <em>differ from, depend on, responsible for</em></li></ul></div><div class='theory-card'><h4>2.22–2.23 Từ loại & chọn từ</h4><ul><li>Nhìn đuôi từ: <code>-tion, -ness</code> danh từ; <code>-ous, -ful</code> tính từ; <code>-ly</code> thường là trạng từ</li><li><em>amount</em> + không đếm được, <em>number</em> + đếm được</li><li>Cặp dễ lẫn: <em>alike/like, hard/hardly, raise/rise, lay/lie, near/nearly</em></li></ul></div><div class='theory-card'><h4>2.24–2.25 Thừa từ & song hành</h4><ul><li>Hai từ cùng nghĩa thì bỏ một: <em>return <s>back</s>, repeat <s>again</s></em></li><li>Các phần trong một chuỗi phải cùng dạng: <em>reading, writing and <strong>speaking</strong></em></li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.20'>2.20</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.21'>2.21</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.22'>2.22</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.23'>2.23</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.24'>2.24</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='2.25'>2.25</button></div>"
+      },
+      {
+        "id": "b5-l6",
+        "title": "Bài 6 (Reading): Ý chính, chi tiết & từ quy chiếu",
+        "tag": "Reading 3.1–3.3",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 3.1–3.3, trang 343–388 (số in ở chân trang).</p><p>Cách đọc sách khuyên: <strong>đọc lướt trước</strong> (câu đầu mỗi đoạn và câu cuối bài), rồi mới đọc câu hỏi và quét tìm chi tiết.</p><div class='theory-grid'><div class='theory-card'><h4>3.1 Ý chính</h4><ul><li><strong>Chủ đề</strong>: bài nói về gì? <strong>Ý chính</strong>: điều gì quan trọng về chủ đề đó?</li><li>4 kiểu đáp án bẫy: quá rộng, quá hẹp (chỉ là một chi tiết), sai so với bài, không được nhắc đến</li></ul></div><div class='theory-card'><h4>3.2 Chi tiết</h4><ul><li>Quét từ khóa, tên riêng, con số; đáp án thường <strong>diễn đạt lại</strong></li><li>Câu <code>NOT / EXCEPT</code>: tìm ba ý <strong>có</strong> trong bài rồi chọn ý còn lại</li></ul></div><div class='theory-card'><h4>3.3 Từ quy chiếu</h4><ul><li><em>it, they, this, those, one...</em> thường chỉ danh từ đứng <strong>ngay trước</strong></li><li>Kiểm tra: thay danh từ vào câu, cả ngữ pháp lẫn nghĩa phải ổn</li></ul></div></div><div class='reading-passage'><h3>The Humble Pencil</h3><p>Few objects are as ordinary as the pencil, yet its history involves smugglers, a war and a clever piece of chemistry. The story begins in the sixteenth century in Borrowdale, a remote valley in the north of England, where people came across a large deposit of a soft, black, shiny material. Shepherds found it ideal for marking their sheep. Because it looked like lead, it was given the name ‘black lead’. In fact it was graphite, a form of carbon, and no pencil has ever needed lead in order to write.</p><p>Graphite left a clear, dark line, but it was brittle and made the hands dirty. At first, users wrapped sticks of it in string or sheepskin. Later, craftsmen enclosed thin strips in wooden cases, and the modern pencil took shape. The Borrowdale material was so pure that it could simply be sawn into strips. It was also useful in making moulds for cannonballs, which made it extremely valuable. Guards were placed at the mine, and it was opened for only a few weeks at a time. Even so, thieves managed to steal some of it and sell it in secret.</p><p>In the 1790s, war between Britain and France cut the French off from English graphite. Nicolas-Jacques Conté, an officer and inventor, was asked to find a substitute. He ground poor-quality graphite into powder, mixed it with clay and water, and baked the mixture in an oven. The result wrote well, and it had an unexpected advantage: by changing the proportion of clay, he could make the core harder or softer. Manufacturers still use this method, and the letters printed on pencils today, H for hard and B for black, describe the results of it.</p></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.1'>3.1</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.2'>3.2</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.3'>3.3</button></div>"
+      },
+      {
+        "id": "b5-l7",
+        "title": "Bài 7 (Reading): Từ vựng theo ngữ cảnh, suy luận, mục đích & chèn câu",
+        "tag": "Reading 3.4–3.7",
+        "duration": "25 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 3.4–3.7, trang 389–466 (số in ở chân trang).</p><div class='theory-grid'><div class='theory-card'><h4>3.4 Đoán nghĩa từ</h4><ul><li>Tìm manh mối quanh từ: định nghĩa (<em>is, or</em>), đồng vị ngữ, ví dụ (<em>such as</em>), tương phản (<em>unlike, but</em>)</li><li>Dấu ngoặc, gạch ngang, dấu phẩy hay đi kèm lời giải thích</li><li>Thay đáp án vào câu. Từ quen thường được hỏi ở <strong>nghĩa ít gặp</strong></li></ul></div><div class='theory-card'><h4>3.5 Suy luận</h4><ul><li>Đáp án không viết thẳng ra nhưng phải có <strong>câu làm bằng chứng</strong></li><li>Loại đáp án quá chung, lặp từ của bài nhưng sai ý, hoặc chỉ đúng ngoài đời</li></ul></div><div class='theory-card'><h4>3.6 Tổ chức & mục đích</h4><ul><li>Hỏi <em>Why does the author mention...?</em> → xem ý nào đang được chi tiết đó <strong>minh họa</strong></li><li>Động từ hay gặp: <em>illustrate, contrast, criticize, support, define</em></li></ul></div><div class='theory-card'><h4>3.7 Chèn câu</h4><ul><li>Nhìn từ nối và đại từ trong câu cần chèn: <em>this, such, however</em> chỉ về đâu?</li><li>Thứ tự thường gặp: nêu ý → định nghĩa → ví dụ</li><li>Không tách hai câu đang dính liền nhau</li></ul></div></div><div class='reading-passage'><h3>Counting the Value of a Street Tree</h3><p>To a city accountant, a street tree has long looked like a liability. It must be planted, watered, pruned and eventually removed; its roots lift pavements and its leaves block drains. Since the costs appear in the budget and the benefits do not, trees have often been the first thing to be sacrificed when money is tight.</p><p>[A] That calculation is now being revised. [B] On a summer afternoon, a mature tree can release hundreds of litres of water vapour, cooling the air much as sweat cools the skin. [C] Streets with a generous canopy, the roof formed by overlapping branches, may be several degrees cooler than bare ones nearby. [D] Leaves also intercept rain, slowing its journey to overloaded sewers, and they trap some of the dust that would otherwise be inhaled.</p><p>Yet the gains are seldom shared equally. In many cities, wealthy districts are noticeably greener than poor ones, where summers are hottest and air conditioning is least affordable. Planting programmes do not automatically correct this. Some rely on residents to request a tree, and those with the time and confidence to fill in a form tend to live in neighbourhoods that are already leafy.</p><p>Nor is planting enough in itself. A sapling contributes little shade for its first decade, and in harsh urban soil many never reach maturity. Politicians are fond of announcing how many trees they have planted; they are less inclined to report how many are still alive five years later. A city that took its trees seriously would publish the second figure.</p></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.4'>3.4</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.5'>3.5</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.6'>3.6</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='3.7'>3.7</button></div>"
+      },
+      {
+        "id": "b5-l8",
+        "title": "Bài 8 (Listening A): Hội thoại ngắn & 4 kiểu bẫy",
+        "tag": "Listening 1.1–1.9",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 1.1–1.9, trang 32–94 (số in ở chân trang).</p><p>Người thứ nhất đặt bối cảnh, <strong>người thứ hai thường chứa đáp án</strong>. Nghe ý của cả câu, đừng bám vào từng từ.</p><div class='theory-grid'><div class='theory-card'><h4>4 kiểu đáp án bẫy</h4><ul><li>Lặp lại từ vừa nghe nhưng sai ý</li><li>Từ <strong>nghe giống</strong>: <em>light / right</em></li><li>Dùng sai nghĩa của từ nhiều nghĩa</li><li>Hiểu thành ngữ theo <strong>nghĩa đen</strong></li></ul></div><div class='theory-card'><h4>1.1–1.3 Từ khóa & cấu trúc</h4><ul><li>Thành ngữ: <em>bring up, run out of, drop by, under the weather</em></li><li><code>wish, if + had V3</code> → sự thật ngược lại</li><li><code>get / have / make</code> + người: ai thật sự làm việc đó?</li></ul></div><div class='theory-card'><h4>1.4–1.6 Phủ định, lượng, ngữ điệu</h4><ul><li>Gần phủ định: <em>hardly, barely, seldom</em></li><li>Hai phủ định = khẳng định: <em>not unlikely</em> = khá có thể</li><li><em>So you <strong>did</strong> come!</em> → trước đó tôi tưởng bạn không đến</li></ul></div><div class='theory-card'><h4>1.7–1.9 Hàm ý, người, bối cảnh</h4><ul><li>Câu hỏi phủ định thường là lời gợi ý: <em>Wouldn't the bus be cheaper?</em></li><li>Suy ra nghề nghiệp và nơi chốn từ các từ cùng chủ đề</li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.1'>1.1</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.2'>1.2</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.3'>1.3</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.4'>1.4</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.5'>1.5</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.6'>1.6</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.7'>1.7</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.8'>1.8</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.9'>1.9</button></div>",
+        "audioId": "audio-b5-l8"
+      },
+      {
+        "id": "b5-l9",
+        "title": "Bài 9 (Listening B/C): Hội thoại dài & bài nói",
+        "tag": "Listening 1.10–1.15",
+        "duration": "20 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 1.10–1.15, trang 95–129 (số in ở chân trang).</p><p>Câu giới thiệu của người dẫn (<em>Listen to a talk in a ... class</em>) cho bạn biết bối cảnh. Dùng nó để đoán trước từ vựng.</p><div class='theory-grid'><div class='theory-card'><h4>1.10–1.11 Ý chính & chi tiết</h4><ul><li>Ý chính: khái niệm được <strong>nhắc lại nhiều lần</strong></li><li>Bẫy: quá rộng, quá hẹp, sai một nửa, không được nhắc</li></ul></div><div class='theory-card'><h4>1.12–1.13 Phân loại & trình tự</h4><ul><li>Ghép từng nhóm với đặc điểm của nó</li><li>Trình tự: nghe <em>first, then, once, before, finally</em>; thứ tự nói có thể khác thứ tự xảy ra</li></ul></div><div class='theory-card'><h4>1.14 Lý do</h4><ul><li>Nghe sau <em>because, since, so, in order to, that's why</em></li><li>Lý do đôi khi nằm ở câu <strong>đứng trước</strong></li></ul></div><div class='theory-card'><h4>1.15 Suy luận & dự đoán</h4><ul><li><em>What will the man probably do next?</em> → nghe lời đề nghị cuối cùng và câu đáp</li></ul></div></div><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.10'>1.10</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.11'>1.11</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.12'>1.12</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.13'>1.13</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.14'>1.14</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='1.15'>1.15</button></div>",
+        "audioId": "audio-b5-l9"
+      },
+      {
+        "id": "b5-l10",
+        "title": "Bài 10 (Writing): Viết luận 30 phút theo sách",
+        "tag": "Writing 4.1–4.7",
+        "duration": "30 phút",
+        "theory": "<p><strong>📖 Trong sách:</strong> mục 4.1–4.7, trang 479–516 (số in ở chân trang).</p><div class='table-scroll'><table class='info-table'><thead><tr><th>Dạng đề</th><th>Yêu cầu</th><th>Cách lập luận</th></tr></thead><tbody><tr><td>1. Agree / Disagree</td><td>Đồng ý hay không với một nhận định</td><td>Chọn <strong>một</strong> phía và bảo vệ</td></tr><tr><td>2. Choose a view</td><td>Chọn một trong hai quan điểm</td><td>Nêu lý do chọn, nhắc ngắn đến phía kia</td></tr><tr><td>3. Explain</td><td>Giải thích lý do, nguyên nhân, đặc điểm</td><td>Mỗi đoạn một nguyên nhân</td></tr><tr><td>4. Compare / Contrast</td><td>So sánh hai đối tượng</td><td>So theo cùng tiêu chí, kết bằng nhận định</td></tr></tbody></table></div><div class='theory-grid'><div class='theory-card'><h4>Chia 30 phút</h4><ul><li><strong>5 phút</strong>: đọc kỹ đề, gạch ý, chọn 2–3 ý tốt nhất</li><li><strong>20 phút</strong>: viết</li><li><strong>5 phút</strong>: soát câu và từ</li></ul></div><div class='theory-card'><h4>Khung bài</h4><ul><li>Mở bài 3–4 câu; câu cuối là <strong>luận điểm</strong> và báo trước các ý</li><li>Mỗi đoạn thân bài: câu chủ đề + chi tiết cụ thể</li><li>Kết bài: diễn đạt lại luận điểm, không thêm ý mới</li></ul></div><div class='theory-card'><h4>Lỗi câu cần soát (4.5)</h4><ul><li>Câu cụt: <em>Because it is cheap.</em></li><li>Hai câu nối bằng dấu phẩy</li><li>Thừa chủ ngữ, đổi thì giữa chừng</li></ul></div><div class='theory-card'><h4>Giám khảo chấm gì (4.7)</h4><ul><li>Trả lời đúng đề, tổ chức rõ, chi tiết phù hợp</li><li>Câu đa dạng, từ chính xác</li><li>Không chấm việc đồng ý hay không với bạn</li></ul></div></div><p>VSTEP Task 2 dùng cùng khung này nhưng dài hơn: <strong>ít nhất 250 từ</strong> trong khoảng 40 phút.</p><details class='mock-details'><summary>Xem ví dụ: từ dàn ý đến bài hoàn chỉnh</summary><p><strong>Đề:</strong> Do you agree or disagree? <em>People learn more from failure than from success.</em></p><p><strong>Gạch ý (5 phút):</strong> failure → forces questions ✓ | success → habits, no reason to change ✓ | but need support, otherwise give up ✓ | <s>famous inventors</s> (chung chung, bỏ)</p><p><strong>Luận điểm:</strong> đồng ý, với điều kiện được hỗ trợ.</p><hr><p>Nobody sets out to fail, and most of us remember our failures with embarrassment. Even so, when I think about what has actually changed the way I work, my successes play a surprisingly small part. I believe that failure teaches us more than success, because it forces us to ask questions, although this is true only when we have the support to try again.</p><p>The main reason is that failure makes us examine what we did. When I passed my first driving theory test, I closed the book and forgot most of it within a month. When I failed the practical test, however, I asked the examiner exactly what had gone wrong, practised parking every evening and still remember each of those lessons today. Success had given me a certificate; failure had given me a method.</p><p>Success, by contrast, can quietly discourage learning. A shop that does well has little reason to change its products, and it may not notice that its customers are growing older or moving away. By the time sales fall, competitors have already adapted.</p><p>Admittedly, failure does not teach everyone. A child who is laughed at for a wrong answer may simply stop raising a hand. What turns a mistake into a lesson is the chance to try again and someone willing to explain.</p><p>In short, success tells us that something worked, whereas failure makes us find out why it did not. Schools and employers should therefore treat mistakes as information rather than as a reason for shame.</p><p><strong>Nhìn lại:</strong> mở bài kết thúc bằng luận điểm; mỗi đoạn một ý có ví dụ cụ thể; đoạn 4 thừa nhận giới hạn; kết bài diễn đạt lại chứ không lặp nguyên văn.</p></details><p><strong>Mở trang sách:</strong></p><div class='mock-actions'><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.1'>4.1</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.2'>4.2</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.3'>4.3</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.4'>4.4</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.5'>4.5</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.6'>4.6</button><button type='button' class='btn-secondary delta-set-btn' data-delta-open='4.7'>4.7</button></div>"
+      }
+    ]
+  },
+  "questions": {
+    "b5-l1": [
+      {
+        "id": "b5-l1-q1",
+        "type": "mcq",
+        "prompt": "______ of the city's drinking water comes from mountain reservoirs.",
+        "options": [
+          "A. Nearly half is",
+          "B. In nearly half",
+          "C. That nearly half",
+          "D. Nearly half"
+        ],
+        "answer": 3,
+        "explanation": "Câu có động từ <em>comes</em> nhưng thiếu chủ ngữ, nên cần một cụm danh từ. Các lựa chọn kia là cụm giới từ, có thừa động từ, hoặc mở đầu một mệnh đề phụ."
+      },
+      {
+        "id": "b5-l1-q2",
+        "type": "mcq",
+        "prompt": "The cello, ______, is played while the musician is seated.",
+        "options": [
+          "A. it is a large stringed instrument",
+          "B. a large stringed instrument",
+          "C. that a large stringed instrument",
+          "D. is a large stringed instrument"
+        ],
+        "answer": 1,
+        "explanation": "Giữa hai dấu phẩy là đồng vị ngữ: chỉ có cụm danh từ, không có động từ. Thử lại: <em>the cello, which is a large stringed instrument</em>."
+      },
+      {
+        "id": "b5-l1-q3",
+        "type": "mcq",
+        "prompt": "______ is one of the oldest crafts still practised in the region.",
+        "options": [
+          "A. Weaving",
+          "B. Weave",
+          "C. To be woven it",
+          "D. Woven"
+        ],
+        "answer": 0,
+        "explanation": "Danh động từ <em>Weaving</em> làm chủ ngữ và chỉ một hoạt động."
+      },
+      {
+        "id": "b5-l1-q4",
+        "type": "mcq",
+        "prompt": "The guide gave us ______ about the history of the temple.",
+        "options": [
+          "A. a lot of informations",
+          "B. several information",
+          "C. a great deal of information",
+          "D. many informations"
+        ],
+        "answer": 2,
+        "explanation": "<em>Information</em> không đếm được: không có dạng số nhiều và không đi với <em>many, several</em>."
+      },
+      {
+        "id": "b5-l1-q5",
+        "type": "mcq",
+        "prompt": "______, the first woman to win a Nobel Prize, later won a second one in a different field.",
+        "options": [
+          "A. It was Marie Curie",
+          "B. Marie Curie",
+          "C. When Marie Curie",
+          "D. Marie Curie was"
+        ],
+        "answer": 1,
+        "explanation": "Động từ chính là <em>won</em>, phần giữa hai dấu phẩy là đồng vị ngữ. Câu chỉ còn thiếu chủ ngữ."
+      },
+      {
+        "id": "b5-l1-q6",
+        "type": "mcq",
+        "prompt": "At the conference she met ______ European economist who had advised three governments.",
+        "options": [
+          "A. one of",
+          "B. some of",
+          "C. a",
+          "D. an"
+        ],
+        "answer": 2,
+        "explanation": "<em>European</em> bắt đầu bằng âm /j/ (phụ âm), nên dùng <code>a</code>."
+      },
+      {
+        "id": "b5-l1-q7",
+        "type": "mcq",
+        "prompt": "(A) [Many] of the (B) [bridges] in the old town (C) [they] were (D) [built] by the same engineer.",
+        "options": [
+          "A. Many",
+          "B. bridges",
+          "C. they",
+          "D. built"
+        ],
+        "answer": 2,
+        "explanation": "Bỏ <strong>they</strong>. Chủ ngữ đã là <em>Many of the bridges</em>, thêm <em>they</em> là thừa chủ ngữ."
+      },
+      {
+        "id": "b5-l1-q8",
+        "type": "mcq",
+        "prompt": "The laboratory (A) [has ordered] some new (B) [equipments], including two (C) [microscopes] and (D) [a] set of scales.",
+        "options": [
+          "A. has ordered",
+          "B. equipments",
+          "C. microscopes",
+          "D. a"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>equipment</strong>. Đây là danh từ không đếm được."
+      },
+      {
+        "id": "b5-l1-q9",
+        "type": "mcq",
+        "prompt": "It took the team (A) [almost] (B) [a] hour (C) [to reach] the (D) [summit] of the hill.",
+        "options": [
+          "A. almost",
+          "B. a",
+          "C. to reach",
+          "D. summit"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>an</strong>. Chữ <em>h</em> trong <em>hour</em> là âm câm."
+      },
+      {
+        "id": "b5-l1-q10",
+        "type": "mcq",
+        "prompt": "(A) [One of] the most important (B) [reason] for the delay (C) [was] the (D) [lack] of trained staff.",
+        "options": [
+          "A. One of",
+          "B. reason",
+          "C. was",
+          "D. lack"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>reasons</strong>. Sau <em>one of the</em> luôn là danh từ số nhiều, còn động từ chia theo <em>one</em>."
+      }
+    ],
+    "b5-l2": [
+      {
+        "id": "b5-l2-q1",
+        "type": "mcq",
+        "prompt": "The old theatre ______ into a public library next spring.",
+        "options": [
+          "A. will convert",
+          "B. will be converting",
+          "C. is converting",
+          "D. will be converted"
+        ],
+        "answer": 3,
+        "explanation": "Nhà hát không tự chuyển đổi mà <strong>được</strong> chuyển đổi, nên dùng bị động tương lai."
+      },
+      {
+        "id": "b5-l2-q2",
+        "type": "mcq",
+        "prompt": "Most birds avoid ______ during the hottest part of the day.",
+        "options": [
+          "A. flying",
+          "B. fly",
+          "C. flown",
+          "D. to fly"
+        ],
+        "answer": 0,
+        "explanation": "<code>avoid + V-ing</code>."
+      },
+      {
+        "id": "b5-l2-q3",
+        "type": "mcq",
+        "prompt": "The purpose of the experiment was ______ how plants respond to sound.",
+        "options": [
+          "A. determined",
+          "B. for determine",
+          "C. to determine",
+          "D. it determined"
+        ],
+        "answer": 2,
+        "explanation": "Bổ ngữ chỉ mục đích dùng <code>to V</code>: <em>The purpose ... was to determine</em>."
+      },
+      {
+        "id": "b5-l2-q4",
+        "type": "mcq",
+        "prompt": "______ the bridge was completed, travel between the two towns took half a day.",
+        "options": [
+          "A. Prior",
+          "B. Before",
+          "C. During",
+          "D. Despite"
+        ],
+        "answer": 1,
+        "explanation": "Theo sau là một mệnh đề (<em>the bridge was completed</em>) nên cần liên từ. <em>During, Despite</em> đi với danh từ; <em>Prior</em> phải có <em>to</em>."
+      },
+      {
+        "id": "b5-l2-q5",
+        "type": "mcq",
+        "prompt": "By the time the rescue team arrived, the hikers ______ their way back to the road.",
+        "options": [
+          "A. already find",
+          "B. had already found",
+          "C. had already find",
+          "D. have already found"
+        ],
+        "answer": 1,
+        "explanation": "Hành động xảy ra trước một mốc quá khứ dùng quá khứ hoàn thành <code>had + V3</code>."
+      },
+      {
+        "id": "b5-l2-q6",
+        "type": "mcq",
+        "prompt": "The castle, ______ on a steep hill, could be seen from miles away.",
+        "options": [
+          "A. building",
+          "B. was built",
+          "C. built",
+          "D. it was built"
+        ],
+        "answer": 2,
+        "explanation": "Động từ chính là <em>could be seen</em>. Phần chen giữa là mệnh đề quan hệ rút gọn bị động: <em>(which was) built</em>."
+      },
+      {
+        "id": "b5-l2-q7",
+        "type": "mcq",
+        "prompt": "The results of the survey (A) [will] (B) [be publish] in (C) [a] national (D) [newspaper].",
+        "options": [
+          "A. will",
+          "B. be publish",
+          "C. a",
+          "D. newspaper"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>be published</strong>. Bị động là <code>be + V3</code>."
+      },
+      {
+        "id": "b5-l2-q8",
+        "type": "mcq",
+        "prompt": "The manager (A) [suggested] (B) [to move] the meeting (C) [to] a (D) [larger] room.",
+        "options": [
+          "A. suggested",
+          "B. to move",
+          "C. to",
+          "D. larger"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>moving</strong>. <code>suggest + V-ing</code>."
+      },
+      {
+        "id": "b5-l2-q9",
+        "type": "mcq",
+        "prompt": "Ice (A) [floats] because (B) [is] less dense (C) [than] (D) [liquid] water.",
+        "options": [
+          "A. floats",
+          "B. is",
+          "C. than",
+          "D. liquid"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>it is</strong>. Mệnh đề sau <em>because</em> thiếu chủ ngữ."
+      },
+      {
+        "id": "b5-l2-q10",
+        "type": "mcq",
+        "prompt": "The children (A) [were] (B) [so] excited that they (C) [could not] (D) [slept].",
+        "options": [
+          "A. were",
+          "B. so",
+          "C. could not",
+          "D. slept"
+        ],
+        "answer": 3,
+        "explanation": "Sửa: <strong>sleep</strong>. Sau động từ khuyết thiếu là nguyên mẫu."
+      }
+    ],
+    "b5-l3": [
+      {
+        "id": "b5-l3-q1",
+        "type": "mcq",
+        "prompt": "______ surprised the researchers was the speed of the recovery.",
+        "options": [
+          "A. That",
+          "B. What",
+          "C. Which",
+          "D. It"
+        ],
+        "answer": 1,
+        "explanation": "Mệnh đề làm chủ ngữ đang thiếu chính chủ ngữ của nó (<em>______ surprised</em>), nên dùng <em>What</em>."
+      },
+      {
+        "id": "b5-l3-q2",
+        "type": "mcq",
+        "prompt": "The region ______ most of the country's rice is grown lies in the south.",
+        "options": [
+          "A. that",
+          "B. what",
+          "C. which",
+          "D. where"
+        ],
+        "answer": 3,
+        "explanation": "Mệnh đề phía sau đã đủ thành phần (<em>rice is grown</em>), chỉ thiếu trạng ngữ nơi chốn."
+      },
+      {
+        "id": "b5-l3-q3",
+        "type": "mcq",
+        "prompt": "While ______ the attic, the new owners discovered a box of letters.",
+        "options": [
+          "A. they cleaning",
+          "B. cleaned",
+          "C. cleaning",
+          "D. to clean"
+        ],
+        "answer": 2,
+        "explanation": "Rút gọn từ <em>While they were cleaning</em>: cùng chủ ngữ, nghĩa chủ động."
+      },
+      {
+        "id": "b5-l3-q4",
+        "type": "mcq",
+        "prompt": "______ the earth's crust is constantly moving is now accepted by geologists.",
+        "options": [
+          "A. That",
+          "B. If",
+          "C. Because",
+          "D. What"
+        ],
+        "answer": 0,
+        "explanation": "Mệnh đề phía sau đã đủ thành phần và cả cụm làm chủ ngữ cho <em>is accepted</em>, nên dùng <em>That</em>."
+      },
+      {
+        "id": "b5-l3-q5",
+        "type": "mcq",
+        "prompt": "If the dam had not been built, the valley ______ every spring.",
+        "options": [
+          "A. would still flood",
+          "B. will still flood",
+          "C. still floods",
+          "D. had still flooded"
+        ],
+        "answer": 0,
+        "explanation": "Điều kiện hỗn hợp: giả thiết trong quá khứ, kết quả ở hiện tại → <code>would + V</code>."
+      },
+      {
+        "id": "b5-l3-q6",
+        "type": "mcq",
+        "prompt": "Rarely ______ such a clear example of cooperation between species.",
+        "options": [
+          "A. scientists find",
+          "B. find scientists",
+          "C. do scientists find",
+          "D. scientists do find"
+        ],
+        "answer": 2,
+        "explanation": "<em>Rarely</em> đứng đầu câu thì đảo trợ động từ lên trước chủ ngữ."
+      },
+      {
+        "id": "b5-l3-q7",
+        "type": "mcq",
+        "prompt": "At the top of the tower ______ that once warned ships of rocks.",
+        "options": [
+          "A. there a bell is",
+          "B. a bell is",
+          "C. does a bell",
+          "D. is a bell"
+        ],
+        "answer": 3,
+        "explanation": "Cụm giới từ chỉ nơi chốn đứng đầu câu: động từ <em>be</em> đứng trước chủ ngữ."
+      },
+      {
+        "id": "b5-l3-q8",
+        "type": "mcq",
+        "prompt": "The scientist (A) [which] (B) [developed] the vaccine (C) [refused] (D) [to patent] it.",
+        "options": [
+          "A. which",
+          "B. developed",
+          "C. refused",
+          "D. to patent"
+        ],
+        "answer": 0,
+        "explanation": "Sửa: <strong>who</strong>. <em>Which</em> không dùng cho người."
+      },
+      {
+        "id": "b5-l3-q9",
+        "type": "mcq",
+        "prompt": "(A) [Not until] the war ended (B) [the factory was] able (C) [to return] to (D) [normal] production.",
+        "options": [
+          "A. Not until",
+          "B. the factory was",
+          "C. to return",
+          "D. normal"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>was the factory</strong>. Với <em>Not until + mệnh đề</em>, phần đảo nằm ở mệnh đề chính."
+      },
+      {
+        "id": "b5-l3-q10",
+        "type": "mcq",
+        "prompt": "(A) [Had] the warning (B) [been] issued earlier, fewer homes (C) [will] have been (D) [damaged].",
+        "options": [
+          "A. Had",
+          "B. been",
+          "C. will",
+          "D. damaged"
+        ],
+        "answer": 2,
+        "explanation": "Sửa: <strong>would</strong>. Đây là điều kiện quá khứ không thật đã bỏ <em>if</em>."
+      }
+    ],
+    "b5-l4": [
+      {
+        "id": "b5-l4-q1",
+        "type": "mcq",
+        "prompt": "Each of the islands ______ its own dialect.",
+        "options": [
+          "A. having",
+          "B. have",
+          "C. are having",
+          "D. has"
+        ],
+        "answer": 3,
+        "explanation": "<em>Each</em> luôn đi với động từ số ít, dù sau nó là <em>islands</em>."
+      },
+      {
+        "id": "b5-l4-q2",
+        "type": "mcq",
+        "prompt": "The audience found the lecture ______, and many people left early.",
+        "options": [
+          "A. bored",
+          "B. boring",
+          "C. bore",
+          "D. boredom"
+        ],
+        "answer": 1,
+        "explanation": "Bài giảng <strong>gây</strong> chán nên dùng <code>-ing</code>."
+      },
+      {
+        "id": "b5-l4-q3",
+        "type": "mcq",
+        "prompt": "There is ______ evidence to support the claim.",
+        "options": [
+          "A. not",
+          "B. never",
+          "C. no",
+          "D. none"
+        ],
+        "answer": 2,
+        "explanation": "Trước danh từ cần tính từ <em>no</em>. <em>Not</em> phải đi với <em>any</em>."
+      },
+      {
+        "id": "b5-l4-q4",
+        "type": "mcq",
+        "prompt": "She bought ______ table at the market.",
+        "options": [
+          "A. a small round wooden",
+          "B. a wooden round small",
+          "C. a round small wooden",
+          "D. a wooden small round"
+        ],
+        "answer": 0,
+        "explanation": "Trật tự: kích thước (<em>small</em>) – hình dạng (<em>round</em>) – chất liệu (<em>wooden</em>)."
+      },
+      {
+        "id": "b5-l4-q5",
+        "type": "mcq",
+        "prompt": "The price of electric cars, like the prices of most new technologies, ______ as production grows.",
+        "options": [
+          "A. fall",
+          "B. falling",
+          "C. falls",
+          "D. have fallen"
+        ],
+        "answer": 2,
+        "explanation": "Chủ ngữ là <em>The price</em> (số ít). Cụm <em>like the prices...</em> chỉ chen giữa."
+      },
+      {
+        "id": "b5-l4-q6",
+        "type": "mcq",
+        "prompt": "The higher a plane climbs, ______ the air outside becomes.",
+        "options": [
+          "A. the colder",
+          "B. the more cold",
+          "C. the coldest",
+          "D. colder"
+        ],
+        "answer": 0,
+        "explanation": "So sánh kép: <code>the + so sánh hơn, the + so sánh hơn</code>."
+      },
+      {
+        "id": "b5-l4-q7",
+        "type": "mcq",
+        "prompt": "(A) [Physics] (B) [are] (C) [the most] demanding subject (D) [in] the programme.",
+        "options": [
+          "A. Physics",
+          "B. are",
+          "C. the most",
+          "D. in"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>is</strong>. <em>Physics</em> có đuôi <em>-s</em> nhưng là số ít."
+      },
+      {
+        "id": "b5-l4-q8",
+        "type": "mcq",
+        "prompt": "This is (A) [an] (B) [extreme] rare coin, and (C) [only] three others (D) [are known] to exist.",
+        "options": [
+          "A. an",
+          "B. extreme",
+          "C. only",
+          "D. are known"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>extremely</strong>. Bổ nghĩa cho tính từ <em>rare</em> phải là trạng từ."
+      },
+      {
+        "id": "b5-l4-q9",
+        "type": "mcq",
+        "prompt": "The second version of the program is (A) [twice] as (B) [faster] (C) [as] (D) [the first].",
+        "options": [
+          "A. twice",
+          "B. faster",
+          "C. as",
+          "D. the first"
+        ],
+        "answer": 1,
+        "explanation": "Sửa: <strong>fast</strong>. Giữa <em>as ... as</em> là tính từ dạng gốc."
+      },
+      {
+        "id": "b5-l4-q10",
+        "type": "mcq",
+        "prompt": "The lungs of (A) [a] trained swimmer can hold (B) [much] more air than (C) [that] of (D) [an] average person.",
+        "options": [
+          "A. a",
+          "B. much",
+          "C. that",
+          "D. an"
+        ],
+        "answer": 2,
+        "explanation": "Sửa: <strong>those</strong>, vì thay cho <em>the lungs</em> (số nhiều)."
+      }
+    ],
+    "b5-l5": [
+      {
+        "id": "b5-l5-q1",
+        "type": "mcq",
+        "prompt": "______ the heavy rain, the match continued.",
+        "options": [
+          "A. Although",
+          "B. Even",
+          "C. In spite",
+          "D. Despite"
+        ],
+        "answer": 3,
+        "explanation": "Theo sau là cụm danh từ nên dùng giới từ <em>Despite</em>. <em>In spite</em> thiếu <em>of</em>."
+      },
+      {
+        "id": "b5-l5-q2",
+        "type": "mcq",
+        "prompt": "The ______ of the railway changed the town completely.",
+        "options": [
+          "A. arrival",
+          "B. arrivedly",
+          "C. arrived",
+          "D. arrive"
+        ],
+        "answer": 0,
+        "explanation": "Sau mạo từ <em>The</em> và trước <em>of</em> cần danh từ."
+      },
+      {
+        "id": "b5-l5-q3",
+        "type": "mcq",
+        "prompt": "The sculptor worked not only in bronze ______ in glass.",
+        "options": [
+          "A. nor",
+          "B. but also",
+          "C. and also",
+          "D. as well"
+        ],
+        "answer": 1,
+        "explanation": "Cặp liên từ <code>not only ... but also</code>."
+      },
+      {
+        "id": "b5-l5-q4",
+        "type": "mcq",
+        "prompt": "Her latest novel is quite different ______ anything she has written before.",
+        "options": [
+          "A. of",
+          "B. with",
+          "C. from",
+          "D. by"
+        ],
+        "answer": 2,
+        "explanation": "<code>different from</code>."
+      },
+      {
+        "id": "b5-l5-q5",
+        "type": "mcq",
+        "prompt": "The two paintings look so ______ that even experts confuse them.",
+        "options": [
+          "A. likeness",
+          "B. like",
+          "C. likely",
+          "D. alike"
+        ],
+        "answer": 3,
+        "explanation": "<em>Alike</em> là tính từ đứng sau động từ. <em>Like</em> là giới từ, phải có tân ngữ đi sau."
+      },
+      {
+        "id": "b5-l5-q6",
+        "type": "mcq",
+        "prompt": "Running a small business means keeping accounts, dealing with suppliers and ______.",
+        "options": [
+          "A. the customers to serve",
+          "B. serving customers",
+          "C. customers are served",
+          "D. to serve customers"
+        ],
+        "answer": 1,
+        "explanation": "Song hành với <em>keeping</em> và <em>dealing</em> nên dùng V-ing."
+      },
+      {
+        "id": "b5-l5-q7",
+        "type": "mcq",
+        "prompt": "The nurse spoke (A) [calm] to the (B) [frightened] child and (C) [gently] (D) [held] his hand.",
+        "options": [
+          "A. calm",
+          "B. frightened",
+          "C. gently",
+          "D. held"
+        ],
+        "answer": 0,
+        "explanation": "Sửa: <strong>calmly</strong>. Bổ nghĩa cho động từ <em>spoke</em> phải là trạng từ."
+      },
+      {
+        "id": "b5-l5-q8",
+        "type": "mcq",
+        "prompt": "The (A) [number] of traffic in the city (B) [has] (C) [risen] (D) [sharply] since 2010.",
+        "options": [
+          "A. number",
+          "B. has",
+          "C. risen",
+          "D. sharply"
+        ],
+        "answer": 0,
+        "explanation": "Sửa: <strong>amount</strong> (hoặc <em>volume</em>). <em>Traffic</em> không đếm được."
+      },
+      {
+        "id": "b5-l5-q9",
+        "type": "mcq",
+        "prompt": "The (A) [festival], which is an annual event, is (B) [held] (C) [yearly] (D) [in] the main square.",
+        "options": [
+          "A. festival",
+          "B. held",
+          "C. yearly",
+          "D. in"
+        ],
+        "answer": 2,
+        "explanation": "Bỏ <strong>yearly</strong>: đã có <em>an annual event</em> nên từ này thừa."
+      },
+      {
+        "id": "b5-l5-q10",
+        "type": "mcq",
+        "prompt": "The new engine is (A) [quiet], (B) [efficient] and (C) [it costs little] (D) [to run].",
+        "options": [
+          "A. quiet",
+          "B. efficient",
+          "C. it costs little",
+          "D. to run"
+        ],
+        "answer": 2,
+        "explanation": "Sửa: <strong>inexpensive</strong>. Chuỗi này cần ba tính từ song hành."
+      }
+    ],
+    "b5-l6": [
+      {
+        "id": "b5-l6-q1",
+        "type": "mcq",
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "A. The life of a French inventor",
+          "B. How graphite was used in war",
+          "C. The mining industry in northern England",
+          "D. How the pencil developed over time"
+        ],
+        "answer": 3,
+        "explanation": "Cả ba đoạn đi từ lúc tìm ra graphite đến ruột bút hiện đại. Các đáp án còn lại chỉ là chi tiết hoặc quá rộng."
+      },
+      {
+        "id": "b5-l6-q2",
+        "type": "mcq",
+        "prompt": "According to the passage, who first made use of the material found in Borrowdale?",
+        "options": [
+          "A. Shepherds",
+          "B. Soldiers",
+          "C. Smugglers",
+          "D. Craftsmen"
+        ],
+        "answer": 0,
+        "explanation": "Đoạn 1: <em>Shepherds found it ideal for marking their sheep.</em>"
+      },
+      {
+        "id": "b5-l6-q3",
+        "type": "mcq",
+        "prompt": "Why was graphite called ‘black lead’?",
+        "options": [
+          "A. It contained a little lead.",
+          "B. It was found in a lead mine.",
+          "C. It resembled lead.",
+          "D. It was sold to lead workers."
+        ],
+        "answer": 2,
+        "explanation": "<em>Because it looked like lead</em>. Lựa chọn đúng diễn đạt lại <em>looked like</em> bằng <em>resembled</em>."
+      },
+      {
+        "id": "b5-l6-q4",
+        "type": "mcq",
+        "prompt": "The word ‘it’ in the sentence ‘Even so, thieves managed to steal some of it’ refers to ______.",
+        "options": [
+          "A. money",
+          "B. graphite",
+          "C. a few weeks",
+          "D. the mine"
+        ],
+        "answer": 1,
+        "explanation": "Kẻ trộm lấy trộm và bán <em>graphite</em>, không thể là mỏ hay thời gian."
+      },
+      {
+        "id": "b5-l6-q5",
+        "type": "mcq",
+        "prompt": "What can be said about graphite from Borrowdale?",
+        "options": [
+          "A. It was pure enough to be cut directly into strips.",
+          "B. It had to be mixed with clay.",
+          "C. It was too soft for drawing.",
+          "D. It was cheaper than other graphite."
+        ],
+        "answer": 0,
+        "explanation": "Đoạn 2: <em>so pure that it could simply be sawn into strips</em>."
+      },
+      {
+        "id": "b5-l6-q6",
+        "type": "mcq",
+        "prompt": "All of the following are mentioned as uses of graphite EXCEPT ______.",
+        "options": [
+          "A. marking animals",
+          "B. writing",
+          "C. painting wooden objects",
+          "D. helping to produce cannonballs"
+        ],
+        "answer": 2,
+        "explanation": "Đánh dấu cừu, viết và làm khuôn đạn đều có trong bài; sơn gỗ thì không."
+      },
+      {
+        "id": "b5-l6-q7",
+        "type": "mcq",
+        "prompt": "The phrase ‘this method’ in paragraph 3 refers to ______.",
+        "options": [
+          "A. printing letters on pencils",
+          "B. baking powdered graphite with clay",
+          "C. sawing graphite into strips",
+          "D. importing graphite from England"
+        ],
+        "answer": 1,
+        "explanation": "Chỉ quy trình của Conté vừa tả ở các câu ngay trước."
+      },
+      {
+        "id": "b5-l6-q8",
+        "type": "mcq",
+        "prompt": "What was the unexpected advantage of Conté's pencils?",
+        "options": [
+          "A. They were stronger than metal pens.",
+          "B. They used the purest graphite available.",
+          "C. They did not need a wooden case.",
+          "D. Their hardness could be controlled."
+        ],
+        "answer": 3,
+        "explanation": "<em>by changing the proportion of clay, he could make the core harder or softer</em>."
+      }
+    ],
+    "b5-l7": [
+      {
+        "id": "b5-l7-q1",
+        "type": "mcq",
+        "prompt": "The word ‘liability’ in paragraph 1 is closest in meaning to ______.",
+        "options": [
+          "A. investment",
+          "B. burden",
+          "C. decoration",
+          "D. responsibility"
+        ],
+        "answer": 1,
+        "explanation": "Các câu sau toàn kể chi phí và phiền toái, nên nghĩa ở đây là gánh nặng. <em>Responsibility</em> là nghĩa khác của từ này."
+      },
+      {
+        "id": "b5-l7-q2",
+        "type": "mcq",
+        "prompt": "The word ‘canopy’ in paragraph 2 refers to ______.",
+        "options": [
+          "A. the cool air under a tree",
+          "B. a cloth shelter over a street",
+          "C. the cover made by branches",
+          "D. a row of young trees"
+        ],
+        "answer": 2,
+        "explanation": "Đồng vị ngữ giải thích ngay sau: <em>the roof formed by overlapping branches</em>."
+      },
+      {
+        "id": "b5-l7-q3",
+        "type": "mcq",
+        "prompt": "Why does the author mention sweat in paragraph 2?",
+        "options": [
+          "A. To show how unpleasant hot cities can be",
+          "B. To contrast people with plants",
+          "C. To warn readers about the effects of heat",
+          "D. To explain a process by comparing it to a familiar one"
+        ],
+        "answer": 3,
+        "explanation": "<em>much as sweat cools the skin</em>: so sánh với điều quen thuộc để giải thích cơ chế làm mát."
+      },
+      {
+        "id": "b5-l7-q4",
+        "type": "mcq",
+        "prompt": "Why, according to paragraph 1, have trees often been cut from city budgets?",
+        "options": [
+          "A. Their costs are recorded, but their benefits are not.",
+          "B. Residents complain about them.",
+          "C. They rarely survive in cities.",
+          "D. They are more expensive than roads."
+        ],
+        "answer": 0,
+        "explanation": "<em>the costs appear in the budget and the benefits do not</em>."
+      },
+      {
+        "id": "b5-l7-q5",
+        "type": "mcq",
+        "prompt": "What can be inferred about programmes in which residents must request a tree?",
+        "options": [
+          "A. They cost less than other programmes.",
+          "B. They have been abandoned by most cities.",
+          "C. They are most popular in poor districts.",
+          "D. They may widen the gap between rich and poor areas."
+        ],
+        "answer": 3,
+        "explanation": "Người hay nộp đơn sống ở khu vốn đã nhiều cây, nên chênh lệch có thể tăng thêm."
+      },
+      {
+        "id": "b5-l7-q6",
+        "type": "mcq",
+        "prompt": "The word ‘inclined’ in paragraph 4 is closest in meaning to ______.",
+        "options": [
+          "A. willing",
+          "B. sloping",
+          "C. able",
+          "D. likely to refuse"
+        ],
+        "answer": 0,
+        "explanation": "<em>less inclined to report</em> = ít sẵn lòng công bố. <em>Sloping</em> là nghĩa đen, không hợp ngữ cảnh."
+      },
+      {
+        "id": "b5-l7-q7",
+        "type": "mcq",
+        "prompt": "What does the author imply about politicians in paragraph 4?",
+        "options": [
+          "A. They plant fewer trees than they promise.",
+          "B. They publish too many reports.",
+          "C. They prefer figures that look impressive.",
+          "D. They know little about gardening."
+        ],
+        "answer": 2,
+        "explanation": "Họ thích nói số cây đã trồng và tránh nói số cây còn sống."
+      },
+      {
+        "id": "b5-l7-q8",
+        "type": "mcq",
+        "prompt": "Câu sau đây hợp nhất ở vị trí nào trong bài đọc? <em>Shade is only the most obvious benefit.</em>",
+        "options": [
+          "A. Vị trí [A]",
+          "B. Vị trí [B]",
+          "C. Vị trí [C]",
+          "D. Vị trí [D]"
+        ],
+        "answer": 1,
+        "explanation": "Câu này mở ra danh sách lợi ích (bay hơi, giữ nước mưa, giữ bụi), nên đứng sau câu chủ đề <em>That calculation is now being revised</em> và trước lợi ích đầu tiên."
+      }
+    ],
+    "b5-l8": [
+      {
+        "id": "b5-l8-q1",
+        "type": "mcq",
+        "prompt": "<strong>Câu 1.</strong> What does the woman mean?",
+        "options": [
+          "A. She would like the room to be warmer.",
+          "B. She has already turned on the heater.",
+          "C. She is about to leave the room.",
+          "D. She wants to eat some frozen food."
+        ],
+        "answer": 0,
+        "explanation": "<em>Please do</em> = đồng ý. Bẫy lặp âm: <em>freezing / frozen</em>."
+      },
+      {
+        "id": "b5-l8-q2",
+        "type": "mcq",
+        "prompt": "<strong>Câu 2.</strong> What does the man mean?",
+        "options": [
+          "A. He prefers exercising outdoors.",
+          "B. He is not feeling well.",
+          "C. He has been at the gym all day.",
+          "D. He dislikes the weather."
+        ],
+        "answer": 1,
+        "explanation": "<em>under the weather</em> = không khỏe. Bẫy nghĩa đen là thời tiết."
+      },
+      {
+        "id": "b5-l8-q3",
+        "type": "mcq",
+        "prompt": "<strong>Câu 3.</strong> What does the woman imply?",
+        "options": [
+          "A. They could not find the restaurant.",
+          "B. The reviews were written in Italian.",
+          "C. The restaurant was disappointing.",
+          "D. She enjoyed reading the menu."
+        ],
+        "answer": 2,
+        "explanation": "<code>wish + had V3</code>: tiếc vì đã không đọc đánh giá trước, tức là quán không ngon."
+      },
+      {
+        "id": "b5-l8-q4",
+        "type": "mcq",
+        "prompt": "<strong>Câu 4.</strong> What does the man mean?",
+        "options": [
+          "A. He and his sister went to a salon.",
+          "B. His sister dislikes his hair.",
+          "C. He cut his sister's hair.",
+          "D. His sister cut his hair."
+        ],
+        "answer": 3,
+        "explanation": "<code>have + người + V</code>: nhờ người đó làm."
+      },
+      {
+        "id": "b5-l8-q5",
+        "type": "mcq",
+        "prompt": "<strong>Câu 5.</strong> What does the woman say about the lecture?",
+        "options": [
+          "A. It was very well attended.",
+          "B. The seats were uncomfortable.",
+          "C. Almost nobody came.",
+          "D. It was moved to another room."
+        ],
+        "answer": 0,
+        "explanation": "<em>hardly an empty seat</em> = gần như không còn ghế trống. Bẫy: <em>hardly / hard</em>."
+      },
+      {
+        "id": "b5-l8-q6",
+        "type": "mcq",
+        "prompt": "<strong>Câu 6.</strong> What does the man suggest?",
+        "options": [
+          "A. Leaving the concert early",
+          "B. Driving more slowly",
+          "C. Taking the subway",
+          "D. Going on another night"
+        ],
+        "answer": 2,
+        "explanation": "Câu hỏi phủ định dùng để gợi ý."
+      },
+      {
+        "id": "b5-l8-q7",
+        "type": "mcq",
+        "prompt": "<strong>Câu 7.</strong> What had the woman assumed?",
+        "options": [
+          "A. The man had finished days ago.",
+          "B. The man would be too busy to finish.",
+          "C. The assignment was very short.",
+          "D. She would have to help the man."
+        ],
+        "answer": 1,
+        "explanation": "Nhấn <em>did ... after all</em> cho thấy trước đó cô nghĩ ngược lại."
+      },
+      {
+        "id": "b5-l8-q8",
+        "type": "mcq",
+        "prompt": "<strong>Câu 8.</strong> What does the man mean?",
+        "options": [
+          "A. He has trouble breathing.",
+          "B. He is certain the budget will be rejected.",
+          "C. He is waiting for the committee to arrive.",
+          "D. He doubts the budget will be approved soon."
+        ],
+        "answer": 3,
+        "explanation": "<em>not impossible</em> = vẫn có thể; <em>wouldn't hold my breath</em> = không trông mong gì nhiều. Vì vậy là nghi ngờ, không phải chắc chắn."
+      },
+      {
+        "id": "b5-l8-q9",
+        "type": "mcq",
+        "prompt": "<strong>Câu 9.</strong> What is the woman's occupation?",
+        "options": [
+          "A. Telephone operator",
+          "B. Doctor",
+          "C. Taxi driver",
+          "D. Mechanic"
+        ],
+        "answer": 3,
+        "explanation": "<em>brake, pads</em> là từ về xe; cô sẽ kiểm tra rồi gọi lại."
+      },
+      {
+        "id": "b5-l8-q10",
+        "type": "mcq",
+        "prompt": "<strong>Câu 10.</strong> Where does this conversation probably take place?",
+        "options": [
+          "A. In a tailor's home",
+          "B. At a bank",
+          "C. In a clothing store",
+          "D. At a post office"
+        ],
+        "answer": 2,
+        "explanation": "<em>return, zip, wore, receipt</em> → trả quần áo ở cửa hàng."
+      }
+    ],
+    "b5-l9": [
+      {
+        "id": "b5-l9-q1",
+        "type": "mcq",
+        "prompt": "<strong>Conversation: At the registrar's office</strong><br>What is the man's problem?",
+        "options": [
+          "A. He wants to drop statistics.",
+          "B. He failed a placement test.",
+          "C. He cannot register for a course.",
+          "D. He has lost his transfer forms."
+        ],
+        "answer": 2,
+        "explanation": "Câu đầu tiên: trang web không cho anh đăng ký."
+      },
+      {
+        "id": "b5-l9-q2",
+        "type": "mcq",
+        "prompt": "<strong>Conversation: At the registrar's office</strong><br>Why does the system not recognize his earlier courses?",
+        "options": [
+          "A. The class is already full.",
+          "B. The forms have not been signed.",
+          "C. His old college has closed.",
+          "D. He sent the forms too late."
+        ],
+        "answer": 1,
+        "explanation": "<em>nobody in the math department has signed them. That's what's holding you up.</em>"
+      },
+      {
+        "id": "b5-l9-q3",
+        "type": "mcq",
+        "prompt": "<strong>Conversation: At the registrar's office</strong><br>What does the woman offer to do?",
+        "options": [
+          "A. Register him after he returns",
+          "B. Call Professor Lin",
+          "C. Extend the Friday deadline",
+          "D. Give him the placement test"
+        ],
+        "answer": 0,
+        "explanation": "<em>bring it back and I'll register you myself</em>."
+      },
+      {
+        "id": "b5-l9-q4",
+        "type": "mcq",
+        "prompt": "<strong>Conversation: At the registrar's office</strong><br>What will the man probably do next?",
+        "options": [
+          "A. Go home and try the website again",
+          "B. Write to his old college",
+          "C. Study for a math test",
+          "D. Go to the third floor"
+        ],
+        "answer": 3,
+        "explanation": "Giáo sư Lin ở tầng ba và chỉ có mặt đến bốn giờ, nên anh phải đi ngay."
+      },
+      {
+        "id": "b5-l9-q5",
+        "type": "mcq",
+        "prompt": "<strong>Talk: How beavers build</strong><br>What is the talk mainly about?",
+        "options": [
+          "A. What beavers build and why",
+          "B. The history of beaver hunting",
+          "C. How wolves catch their prey",
+          "D. How to control animal pests"
+        ],
+        "answer": 0,
+        "explanation": "Toàn bài nói về đập, hang và ích lợi của chúng."
+      },
+      {
+        "id": "b5-l9-q6",
+        "type": "mcq",
+        "prompt": "<strong>Talk: How beavers build</strong><br>Why do beavers need deep water?",
+        "options": [
+          "A. It makes mud easier to find.",
+          "B. It protects them from enemies.",
+          "C. It helps trees grow faster.",
+          "D. It keeps their food cold."
+        ],
+        "answer": 1,
+        "explanation": "<em>deep water means safety ... where a wolf can't follow</em>."
+      },
+      {
+        "id": "b5-l9-q7",
+        "type": "mcq",
+        "prompt": "<strong>Talk: How beavers build</strong><br>What do beavers do last when they build a dam?",
+        "options": [
+          "A. Put stones on the branches",
+          "B. Lay branches across the stream",
+          "C. Pile up more sticks",
+          "D. Close the holes with mud and plants"
+        ],
+        "answer": 3,
+        "explanation": "Trình tự: cành cây và đá → thêm que → <em>Only then</em> trát bùn."
+      },
+      {
+        "id": "b5-l9-q8",
+        "type": "mcq",
+        "prompt": "<strong>Talk: How beavers build</strong><br>What will the speaker probably discuss next?",
+        "options": [
+          "A. Why farmers dislike wolves",
+          "B. How frogs survive dry summers",
+          "C. A project that returned beavers to the wild",
+          "D. How to build a dam by hand"
+        ],
+        "answer": 2,
+        "explanation": "<em>Next time, we'll look at how one of those projects turned out.</em>"
+      }
+    ],
+    "b5-l10": [
+      {
+        "id": "b5-l10-q1",
+        "type": "mcq",
+        "prompt": "‘Some students like to study in a group. Others prefer to study alone. Which do you prefer?’ What type of question is this?",
+        "options": [
+          "A. Explaining causes",
+          "B. Describing a process",
+          "C. Choosing and defending a point of view",
+          "D. Comparing two cities"
+        ],
+        "answer": 2,
+        "explanation": "Đề đưa hai phía và yêu cầu chọn một."
+      },
+      {
+        "id": "b5-l10-q2",
+        "type": "mcq",
+        "prompt": "Which is the best thesis statement for the topic ‘Should university students have part-time jobs?’",
+        "options": [
+          "A. Many students in my country have part-time jobs.",
+          "B. Part-time work benefits students because it teaches responsibility and builds useful contacts.",
+          "C. This essay is about part-time jobs for students.",
+          "D. Are part-time jobs good or bad for students?"
+        ],
+        "answer": 1,
+        "explanation": "Luận điểm tốt nêu rõ ý kiến và báo trước các ý. Các câu kia chỉ nêu chủ đề, nêu sự thật hoặc đặt câu hỏi."
+      },
+      {
+        "id": "b5-l10-q3",
+        "type": "mcq",
+        "prompt": "Which detail best supports ‘Public libraries strengthen communities’?",
+        "options": [
+          "A. Our library was painted last year.",
+          "B. Some people prefer to read at home.",
+          "C. Books have existed for many centuries.",
+          "D. Our library's weekly language table introduced me to neighbours from six countries."
+        ],
+        "answer": 3,
+        "explanation": "Chỉ chi tiết này cho thấy thư viện gắn kết mọi người, lại cụ thể và từ trải nghiệm."
+      },
+      {
+        "id": "b5-l10-q4",
+        "type": "mcq",
+        "prompt": "Which of these is a complete, correct sentence?",
+        "options": [
+          "A. Because the bus was late, we missed the start of the film.",
+          "B. Because the bus was late that morning.",
+          "C. The bus was late, we missed the start of the film.",
+          "D. The bus it was late, so we missed the start."
+        ],
+        "answer": 0,
+        "explanation": "Các câu kia lần lượt là câu cụt, hai câu nối bằng dấu phẩy, và thừa chủ ngữ."
+      },
+      {
+        "id": "b5-l10-q5",
+        "type": "mcq",
+        "prompt": "Choose the best way to join: ‘Living in a city is expensive. It offers more opportunities.’",
+        "options": [
+          "A. Living in a city is expensive, so it offers more opportunities.",
+          "B. Because living in a city is expensive, it offers more opportunities.",
+          "C. Living in a city is expensive, it offers more opportunities.",
+          "D. Although living in a city is expensive, it offers more opportunities."
+        ],
+        "answer": 3,
+        "explanation": "Hai ý tương phản nên dùng <em>Although</em>."
+      },
+      {
+        "id": "b5-l10-q6",
+        "type": "mcq",
+        "prompt": "Which sentence uses the most appropriate words for an academic essay?",
+        "options": [
+          "A. Regular exercise improves both physical health and concentration.",
+          "B. Exercise gets you a better body and things.",
+          "C. Doing exercise is super nice, you know.",
+          "D. Exercise is a really good thing for lots of stuff."
+        ],
+        "answer": 0,
+        "explanation": "Từ cụ thể, trang trọng. Tránh <em>really good thing, stuff, things</em>."
+      },
+      {
+        "id": "b5-l10-q7",
+        "type": "mcq",
+        "prompt": "What should a concluding paragraph NOT do?",
+        "options": [
+          "A. Summarize the main points",
+          "B. Restate the thesis in different words",
+          "C. Introduce a new supporting argument",
+          "D. Make a recommendation"
+        ],
+        "answer": 2,
+        "explanation": "Ý mới ở kết bài sẽ không được phát triển và phá vỡ tính thống nhất."
+      },
+      {
+        "id": "b5-l10-q8",
+        "type": "mcq",
+        "prompt": "An essay is well written but discusses a different question from the one given. What is its main problem?",
+        "options": [
+          "A. It uses too many examples.",
+          "B. It does not address the writing task.",
+          "C. It lacks variety in its sentences.",
+          "D. Its introduction is too short."
+        ],
+        "answer": 1,
+        "explanation": "Tiêu chí đầu tiên trong thang điểm là trả lời đúng yêu cầu đề. Bài lạc đề sẽ mất điểm nặng."
+      }
+    ]
+  }
+}

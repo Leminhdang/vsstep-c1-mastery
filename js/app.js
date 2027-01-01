@@ -35,6 +35,7 @@
           answers: parsed.answers || {},
           bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
           mock: parsed.mock || null,
+          delta: parsed.delta || {},
           mockHistory: Array.isArray(parsed.mockHistory) ? parsed.mockHistory : [],
           tourDone: parsed.tourDone === true,
           sidebarCollapsed: parsed.sidebarCollapsed === true,
@@ -50,6 +51,7 @@
       answers: {},
       bookmarks: [],
       mock: null,
+      delta: {},
       mockHistory: [],
       tourDone: false,
       sidebarCollapsed: false,
@@ -83,6 +85,7 @@
   const bookmarkCountEl = document.getElementById("bookmarkCount");
   const resetProgressBtn = document.getElementById("resetProgressBtn");
   const openMockTestBtn = document.getElementById("openMockTestBtn");
+  const openDeltaBtn = document.getElementById("openDeltaBtn");
 
   // Theme
   const themeToggleBtn = document.getElementById("themeToggleBtn");
@@ -113,16 +116,18 @@
   let currentDictEntry = null;
   let mockTimerInterval = null;
   let isMockMode = false;
+  let isDeltaMode = false;
 
   // =========================================================================
   // 3. TẢI DỮ LIỆU TỪ 3 FILE JSON
   // =========================================================================
   async function loadJsonData() {
     try {
-      const [booksRes, questionsRes, audioRes] = await Promise.all([
-        fetch("data/books.json"),
-        fetch("data/questions.json"),
-        fetch("data/audio_links.json")
+      const [booksRes, questionsRes, audioRes, deltaRes] = await Promise.all([
+        fetch("data/books.json", { cache: "no-cache" }),
+        fetch("data/questions.json", { cache: "no-cache" }),
+        fetch("data/audio_links.json", { cache: "no-cache" }),
+        fetch("data/delta.json", { cache: "no-cache" }).catch(() => null)
       ]);
 
       if (!booksRes.ok || !questionsRes.ok || !audioRes.ok) {
@@ -134,6 +139,12 @@
       AUDIO_MAP = await audioRes.json();
 
       BOOKS = booksJson.books || [];
+      // Thiếu phần Delta thì các quyển còn lại vẫn học bình thường
+      if (deltaRes && deltaRes.ok) {
+        const deltaJson = await deltaRes.json();
+        Object.assign(QUESTIONS_MAP, deltaJson.questions);
+        BOOKS.push(deltaJson.book);
+      }
       TARGET_SCORE = (booksJson.appInfo && booksJson.appInfo.targetScore) || 8.5;
 
       ALL_LESSONS = BOOKS.flatMap((book) =>
@@ -150,6 +161,7 @@
         state.currentLessonId = ALL_LESSONS[0].id;
       }
 
+      await loadDelta();
       renderSidebar();
       renderLesson();
       if (!state.tourDone) startTour();
@@ -246,7 +258,8 @@
     let totalScoreRatio = 0;
 
     booksNavEl.innerHTML = "";
-    openMockTestBtn.classList.toggle("active", isMockMode);
+    openMockTestBtn.classList.toggle("active", isMockMode && !isDeltaMode);
+    openDeltaBtn.classList.toggle("active", isDeltaMode);
 
     BOOKS.forEach((book) => {
       const group = document.createElement("div");
@@ -340,6 +353,7 @@
       if (url) URL.revokeObjectURL(url);
     });
     activeAudios = [];
+    lessonContainerEl.classList.remove("delta-wide");
     stopRecording();
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
@@ -353,6 +367,7 @@
   function selectLesson(lessonId) {
     cleanupMediaAndTimers();
     isMockMode = false;
+    isDeltaMode = false;
     state.currentLessonId = lessonId;
     // Mở quyển chứa bài vừa chọn để luôn thấy bài đang học trong menu
     const selected = ALL_LESSONS.find((l) => l.id === lessonId);
@@ -510,6 +525,8 @@
       .catch(() => {
         audio.src = audioData.src;
       });
+
+    entry.ready = ready;
 
     const playBtn = card.querySelector("#audioPlayBtn");
     const seekBackBtn = card.querySelector("#seekBackBtn");
@@ -836,9 +853,10 @@
     return ans !== undefined && ans !== "";
   }
 
-  function enterMockView(crumb) {
+  function enterMockView(crumb, delta = false) {
     cleanupMediaAndTimers();
     isMockMode = true;
+    isDeltaMode = delta;
     renderSidebar();
     closeSidebar();
     breadcrumbEl.textContent = crumb;
@@ -1380,6 +1398,476 @@
   }
 
   // =========================================================================
+  // 9B. SÁCH DELTA'S KEY TO THE TOEFL TEST
+  // Trang sách, đáp án và file nghe nằm trong local/delta/ (không đưa lên git)
+  // =========================================================================
+  const DELTA_DIR = "local/delta/";
+  const SECTION_ICONS = { listening: "🎧", structure: "🧩", reading: "📖", writing: "✍️" };
+  const SECTION_NAMES = { listening: "Nghe", structure: "Ngữ pháp", reading: "Đọc", writing: "Viết" };
+  let DELTA = null;
+  let deltaSets = []; // Mọi bộ câu hỏi, xếp từ dễ đến khó
+
+  async function loadDelta() {
+    try {
+      const res = await fetch(`${DELTA_DIR}book.json`, { cache: "no-cache" });
+      if (!res.ok) return;
+      DELTA = await res.json();
+      deltaSets = [
+        ...DELTA.tests.slice(0, 1).flatMap((t) => t.sets.map((s) => ({ ...s, title: `${t.title} – ${s.title}` }))),
+        ...DELTA.units.flatMap((u) => u.sets.map((s) => ({ ...s, sub: `${u.code} ${u.title}` }))),
+        ...DELTA.quizzes,
+        ...DELTA.reviews,
+        ...DELTA.tests.slice(1).flatMap((t) => t.sets.map((s) => ({ ...s, title: `${t.title} – ${s.title}` }))),
+        DELTA.writing
+      ];
+    } catch (err) {
+      console.warn("Không có dữ liệu sách Delta:", err);
+    }
+  }
+
+  function deltaRecord(id) {
+    if (!state.delta[id]) state.delta[id] = { answers: {}, done: false };
+    return state.delta[id];
+  }
+
+  // So đáp án không phụ thuộc dấu phân cách; câu chọn nhiều đáp án không cần đúng thứ tự
+  function isDeltaCorrect(q, ans) {
+    const letters = (v) => String(v || "").toUpperCase().replace(/[^A-F]/g, "");
+    const normal = (v) => (q.a.includes(",") ? [...letters(v)].sort().join("") : letters(v));
+    return normal(ans) === normal(q.a);
+  }
+
+  function deltaScore(set) {
+    const rec = state.delta[set.id];
+    const qs = set.questions.map((q, i) => ({ q, n: i + 1 })).filter(({ q }) => !q.missing);
+    return {
+      total: qs.length,
+      answered: rec ? qs.filter(({ n }) => rec.answers[n]).length : 0,
+      correct: rec ? qs.filter(({ q, n }) => isDeltaCorrect(q, rec.answers[n])).length : 0,
+      done: Boolean(rec && rec.done)
+    };
+  }
+
+  function deltaSetButton(set, label) {
+    const s = deltaScore(set);
+    const status = s.done ? (s.total ? ` ✓ ${s.correct}/${s.total}` : " ✓") : s.answered ? ` ${s.answered}/${s.total}…` : "";
+    return `<button type="button" class="btn-secondary delta-set-btn ${s.done ? "done" : ""}" data-set="${set.id}">${label || set.title}<small>${status}</small></button>`;
+  }
+
+  function enterDeltaView(crumb, wide) {
+    enterMockView(crumb, true);
+    lessonContainerEl.classList.toggle("delta-wide", wide);
+  }
+
+  function bindDeltaLinks(root) {
+    root.querySelectorAll("[data-set]").forEach((b) => b.addEventListener("click", () => openDeltaSet(b.dataset.set)));
+    root.querySelectorAll("[data-unit]").forEach((b) => b.addEventListener("click", () => openDeltaTheory(b.dataset.unit)));
+  }
+
+  function openDeltaMenu() {
+    enterDeltaView("Sách Delta's TOEFL  ›  Từ dễ đến nâng cao", false);
+    if (!DELTA) {
+      addCard(`
+        <p class="section-label">Chưa có dữ liệu sách</p>
+        <h3 class="mock-card-title">Không tìm thấy thư mục local/delta</h3>
+        <p class="mock-note">Trang sách, đáp án và file nghe chỉ nằm trên máy đã tạo chúng. Nếu bạn vừa chuyển sang máy khác, hãy chép thư mục <code>local</code> sang. Mười bài tóm tắt của quyển Delta trong menu vẫn học được bình thường.</p>
+      `);
+      return;
+    }
+
+    const done = deltaSets.filter((s) => deltaScore(s).done).length;
+    const next = deltaSets.find((s) => !deltaScore(s).done);
+    addCard(`
+      <p class="section-label">Delta's Key to the TOEFL Test – Nancy Gallagher</p>
+      <h3 class="mock-card-title">Học theo sách, từ dễ đến nâng cao</h3>
+      <p class="mock-note">Đề và bài tập là nguyên trang sách. Bạn trả lời trên phiếu bên cạnh, nộp bài rồi xem điểm và lời giải của sách. Đã xong <strong>${done}/${deltaSets.length}</strong> bộ.</p>
+      ${next ? `<div class="mock-actions">${`<button type="button" class="btn-primary" data-set="${next.id}">${done ? "Học tiếp" : "Bắt đầu"}: ${next.title}</button>`}</div>` : ""}
+    `);
+
+    addCard(`
+      <p class="section-label">Bước 0 · Kiểm tra đầu vào</p>
+      <h3 class="mock-card-title">Quick Diagnostic Test</h3>
+      <p class="mock-note">50 câu, khoảng 50 phút. Làm trước để biết nên ôn kỹ phần nào.</p>
+      <div class="mock-actions">${DELTA.tests[0].sets.map((s) => deltaSetButton(s)).join("")}</div>
+    `);
+
+    addCard(`
+      <p class="section-label">Mức 1 · Cơ bản</p>
+      <h3 class="mock-card-title">Lý thuyết và bài tập từng kỹ năng</h3>
+      ${Object.keys(SECTION_NAMES)
+        .map((sec) => {
+          const units = DELTA.units.filter((u) => u.section === sec);
+          const sets = units.flatMap((u) => u.sets);
+          const count = sets.length ? ` · ${sets.filter((s) => deltaScore(s).done).length}/${sets.length} bài tập` : "";
+          return `<details class="mock-details"><summary>${SECTION_ICONS[sec]} ${SECTION_NAMES[sec]} (${units.length} mục${count})</summary>
+            ${units
+              .map(
+                (u) => `<div class="delta-unit"><div><strong>${u.code}</strong> ${u.title}</div>
+                  <div class="mock-actions"><button type="button" class="btn-secondary delta-set-btn" data-unit="${u.code}">Lý thuyết</button>${u.sets
+                    .map((s) => deltaSetButton(s, `Bài ${s.title.split(".").pop()}`))
+                    .join("")}</div></div>`
+              )
+              .join("")}
+          </details>`;
+        })
+        .join("")}
+    `);
+
+    addCard(`
+      <p class="section-label">Mức 2 · Trung bình</p>
+      <h3 class="mock-card-title">Quiz có tính giờ</h3>
+      ${["listening", "structure", "reading"]
+        .map(
+          (sec) => `<h4 class="mock-group-title">${SECTION_ICONS[sec]} ${SECTION_NAMES[sec]}</h4>
+          <div class="mock-actions">${DELTA.quizzes.filter((q) => q.section === sec).map((q) => deltaSetButton(q, `${q.title} <span class="delta-dim">${q.sub.replace("Kỹ năng ", "")}</span>`)).join("")}</div>`
+        )
+        .join("")}
+      <p class="mock-note">Không có Quiz 1 phần Đọc vì bản scan thiếu trang 353–362.</p>
+    `);
+
+    addCard(`
+      <p class="section-label">Mức 3 · Khá</p>
+      <h3 class="mock-card-title">Review Test tổng ôn từng phần</h3>
+      <div class="mock-actions">${DELTA.reviews.map((s) => deltaSetButton(s, `${SECTION_ICONS[s.section]} ${SECTION_NAMES[s.section]}`)).join("")}</div>
+    `);
+
+    addCard(`
+      <p class="section-label">Mức 4 · Nâng cao</p>
+      <h3 class="mock-card-title">4 đề thi đầy đủ</h3>
+      ${DELTA.tests.slice(1).map((t) => `<h4 class="mock-group-title">${t.title}</h4><div class="mock-actions">${t.sets.map((s) => deltaSetButton(s, `${SECTION_ICONS[s.section]} ${SECTION_NAMES[s.section]}`)).join("")}</div>`).join("")}
+      <h4 class="mock-group-title">Luyện viết thêm</h4>
+      <div class="mock-actions">${deltaSetButton(DELTA.writing)}</div>
+      <p class="mock-note">Đây là đề TOEFL bản cũ (giấy và máy tính), không phải đề VSTEP. Muốn thi đúng định dạng C1, hãy dùng mục <strong>Thi thử VSTEP.3-5</strong>.</p>
+    `);
+    bindDeltaLinks(lessonContainerEl);
+  }
+
+  // ----- Trang sách: ảnh kèm lớp chữ trong suốt để tra từ -----
+  function buildBookPages(range) {
+    const wrap = document.createElement("div");
+    wrap.className = "delta-pages";
+    const more = (label, step) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn-secondary delta-more";
+      btn.textContent = label;
+      let page = step < 0 ? range[0] : range[1];
+      btn.addEventListener("click", () => {
+        page += step;
+        if (step < 0) btn.after(makePage(page));
+        else btn.before(makePage(page));
+        btn.hidden = page + step < 9 || page + step > 631;
+      });
+      return btn;
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) =>
+        entries.filter((e) => e.isIntersecting).forEach(async ({ target }) => {
+          observer.unobserve(target);
+          try {
+            const { w, r } = await (await fetch(`${DELTA_DIR}pages/${target.dataset.page}.json`)).json();
+            const layer = document.createElement("div");
+            layer.className = "delta-words";
+            layer.setAttribute("aria-hidden", "true");
+            w.forEach(([x, y, width, height, text]) => {
+              const span = document.createElement("span");
+              span.textContent = text;
+              span.style.cssText = `left:${x}%;top:${y}%;width:${width}%;height:${height}%;font-size:${(height * r * 0.8).toFixed(2)}cqw`;
+              layer.appendChild(span);
+            });
+            target.appendChild(layer);
+          } catch (err) {
+            console.warn("Không tải được lớp chữ của trang sách:", err);
+          }
+        }),
+      { rootMargin: "400px" }
+    );
+
+    function makePage(n) {
+      const page = document.createElement("figure");
+      page.className = "delta-page";
+      page.dataset.page = n;
+      const img = document.createElement("img");
+      img.loading = "lazy";
+      img.width = 1500;
+      img.height = 1933;
+      img.alt = "Trang sách Delta's Key to the TOEFL Test";
+      img.src = `${DELTA_DIR}pages/${n}.webp`;
+      page.appendChild(img);
+      observer.observe(page);
+      return page;
+    }
+
+    wrap.appendChild(more("↑ Xem trang trước", -1));
+    for (let n = range[0]; n <= range[1]; n += 1) wrap.appendChild(makePage(n));
+    wrap.appendChild(more("↓ Xem trang sau", 1));
+    return wrap;
+  }
+
+  function deltaHeader(title, sub) {
+    const bar = document.createElement("div");
+    bar.className = "mock-header-bar mock-header-sticky delta-header";
+    bar.innerHTML = `
+      <div><h2 class="mock-card-title">${title}</h2><span class="mock-note">${sub}</span></div>
+      <div class="mock-actions"><button type="button" class="btn-secondary" id="deltaBackBtn">← Danh sách</button></div>
+    `;
+    bar.querySelector("#deltaBackBtn").addEventListener("click", openDeltaMenu);
+    lessonContainerEl.appendChild(bar);
+    return bar.querySelector(".mock-actions");
+  }
+
+  function openDeltaTheory(code) {
+    const unit = DELTA && DELTA.units.find((u) => u.code === code);
+    if (!unit) {
+      openDeltaMenu();
+      return;
+    }
+    enterDeltaView(`Sách Delta's TOEFL  ›  ${SECTION_NAMES[unit.section]}  ›  ${unit.code}`, true);
+    const actions = deltaHeader(`${unit.code} ${unit.title}`, "Lý thuyết trong sách. Click đúp vào từ để tra nghĩa.");
+    actions.insertAdjacentHTML("beforeend", unit.sets.map((s) => deltaSetButton(s, `Bài ${s.title.split(".").pop()}`)).join(""));
+    bindDeltaLinks(actions);
+    lessonContainerEl.appendChild(buildBookPages(unit.theory));
+  }
+
+  function openDeltaSet(id) {
+    const set = deltaSets.find((s) => s.id === id);
+    if (!set) return;
+    const rec = deltaRecord(id);
+    enterDeltaView(`Sách Delta's TOEFL  ›  ${SECTION_NAMES[set.section]}  ›  ${set.title}`, true);
+    const info = [set.sub, set.page && `trang ${set.page}`, set.questions.length && `${deltaScore(set).total} câu`].filter(Boolean).join(" · ");
+    const actions = deltaHeader(set.title, info);
+
+    const layout = document.createElement("div");
+    layout.className = "delta-layout";
+    const main = document.createElement("div");
+    const sheet = document.createElement("aside");
+    sheet.className = "card delta-sheet";
+    sheet.setAttribute("aria-label", "Phiếu trả lời");
+    layout.append(main, sheet);
+    lessonContainerEl.appendChild(layout);
+
+    let player = null;
+    if (set.audio) {
+      const isDrill = !set.minutes;
+      main.appendChild(
+        buildAudioPlayer({ title: set.title, src: DELTA_DIR + set.audio, transcript: set.transcript }, isDrill || rec.done)
+      );
+      player = activeAudios[activeAudios.length - 1];
+    }
+    if (set.note) main.insertAdjacentHTML("beforeend", `<p class="card mock-note">${set.note}</p>`);
+    main.appendChild(buildBookPages(set.pages));
+
+    const finish = () => {
+      rec.done = true;
+      saveState();
+      openDeltaSet(id);
+    };
+
+    if (set.minutes && !rec.done) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn-secondary";
+      btn.textContent = `⏱ Tính giờ ${set.minutes} phút`;
+      btn.addEventListener("click", () => {
+        const timer = document.createElement("div");
+        timer.className = "mock-timer";
+        btn.replaceWith(timer);
+        startCountdown({ remaining: set.minutes * 60 }, timer, finish);
+      });
+      actions.appendChild(btn);
+    }
+
+    if (set.essay) buildEssaySheet(set, rec, sheet, finish);
+    else if (set.self) buildSelfSheet(set, rec, sheet, finish);
+    else buildAnswerSheet(set, rec, sheet, player, finish);
+
+    const index = deltaSets.indexOf(set);
+    const next = deltaSets[index + 1];
+    if (rec.done) {
+      const foot = document.createElement("div");
+      foot.className = "mock-actions";
+      foot.innerHTML = `<button type="button" class="btn-secondary">↻ Làm lại</button>${next ? `<button type="button" class="btn-primary" data-set="${next.id}">Tiếp: ${next.title} →</button>` : ""}`;
+      foot.firstElementChild.addEventListener("click", () => {
+        if (set.essay) rec.done = false;
+        else delete state.delta[id];
+        saveState();
+        openDeltaSet(id);
+      });
+      bindDeltaLinks(foot);
+      sheet.appendChild(foot);
+    }
+  }
+
+  function buildAnswerSheet(set, rec, sheet, player, finish) {
+    const score = deltaScore(set);
+    sheet.innerHTML = `
+      <p class="section-label">Phiếu trả lời</p>
+      <div class="delta-sheet-head"><strong id="deltaCount"></strong>${rec.done ? `<label class="mock-note"><input type="checkbox" id="deltaOnlyWrong" /> Chỉ câu sai</label>` : ""}</div>
+      <div class="delta-rows"></div>
+    `;
+    const rows = sheet.querySelector(".delta-rows");
+    const count = () => {
+      const s = deltaScore(set);
+      sheet.querySelector("#deltaCount").textContent = rec.done
+        ? `Đúng ${s.correct}/${s.total} (${Math.round((s.correct / s.total) * 100)}%)`
+        : `Đã trả lời ${s.answered}/${s.total}`;
+    };
+    count();
+
+    set.questions.forEach((q, i) => {
+      const n = i + 1;
+      if (q.missing) return;
+      const multi = q.a.includes(",");
+      const order = q.a.includes("-");
+      const ok = isDeltaCorrect(q, rec.answers[n]);
+      const row = document.createElement("div");
+      row.className = `delta-row ${rec.done ? (ok ? "is-correct" : "is-wrong") : ""}`;
+      const line = document.createElement("div");
+      line.className = "delta-row-line";
+      line.innerHTML = `<span class="delta-num">${n}</span>`;
+
+      if (order) {
+        const input = document.createElement("input");
+        input.type = "text";
+        input.className = "fill-input";
+        input.placeholder = `Thứ tự, ví dụ ${[..."ABCDEF"].slice(0, q.a.split("-").length).join("-")}`;
+        input.setAttribute("aria-label", `Câu ${n}: nhập thứ tự`);
+        input.value = rec.answers[n] || "";
+        input.disabled = rec.done;
+        input.addEventListener("input", () => {
+          rec.answers[n] = input.value.trim();
+          saveState();
+          count();
+        });
+        line.appendChild(input);
+      } else {
+        const letters = document.createElement("div");
+        letters.className = "delta-letters";
+        letters.setAttribute("role", "group");
+        letters.setAttribute("aria-label", `Câu ${n}${multi ? ", chọn 2 đáp án" : ""}`);
+        [..."ABCD"].forEach((letter) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = letter;
+          btn.disabled = rec.done;
+          const paint = () => {
+            const on = (rec.answers[n] || "").includes(letter);
+            btn.classList.toggle("selected", on);
+            btn.setAttribute("aria-pressed", String(on));
+          };
+          btn.paint = paint;
+          paint();
+          if (rec.done) {
+            if (q.a.includes(letter)) btn.classList.add("correct");
+            else if ((rec.answers[n] || "").includes(letter)) btn.classList.add("wrong");
+          }
+          btn.addEventListener("click", () => {
+            const cur = rec.answers[n] || "";
+            if (!multi) rec.answers[n] = letter;
+            else if (cur.includes(letter)) rec.answers[n] = cur.replace(letter, "");
+            else if (cur.length < q.a.split(",").length) rec.answers[n] = cur + letter;
+            saveState();
+            [...letters.children].forEach((b) => b.paint());
+            count();
+          });
+          letters.appendChild(btn);
+        });
+        line.appendChild(letters);
+        if (multi) line.insertAdjacentHTML("beforeend", `<small class="delta-dim">chọn 2</small>`);
+      }
+
+      if (player && set.marks && set.marks[n] !== undefined) {
+        const listen = document.createElement("button");
+        listen.type = "button";
+        listen.className = "icon-btn-sm";
+        listen.textContent = "🔊";
+        listen.title = `Nghe từ câu ${n}`;
+        listen.setAttribute("aria-label", listen.title);
+        listen.addEventListener("click", async () => {
+          await player.ready;
+          player.audio.currentTime = set.marks[n];
+          player.audio.play().catch((err) => console.warn("Audio play blocked:", err));
+        });
+        line.appendChild(listen);
+      }
+      row.appendChild(line);
+
+      if (rec.done) {
+        const key = document.createElement("p");
+        key.className = "delta-key";
+        const strong = document.createElement("strong");
+        strong.textContent = ok ? `✓ ${q.a}` : `✗ Đáp án: ${q.a}${rec.answers[n] ? "" : " (bỏ trống)"}`;
+        key.append(strong, q.e ? ` – ${q.e}` : "");
+        row.appendChild(key);
+      }
+      rows.appendChild(row);
+    });
+
+    if (rec.done) {
+      sheet.querySelector("#deltaOnlyWrong").addEventListener("change", (e) => rows.classList.toggle("only-wrong", e.target.checked));
+      return;
+    }
+    const submit = document.createElement("button");
+    submit.type = "button";
+    submit.className = "btn-primary delta-submit";
+    submit.textContent = "Nộp bài";
+    submit.addEventListener("click", () => {
+      const s = deltaScore(set);
+      const left = s.total - s.answered;
+      if (left > 0 && !confirm(`Bạn còn ${left} câu chưa trả lời. Vẫn nộp bài?`)) return;
+      finish();
+    });
+    sheet.appendChild(submit);
+    if (score.total === 0) submit.disabled = true;
+  }
+
+  // Bài trả lời tự do: tự so với đáp án của sách
+  function buildSelfSheet(set, rec, sheet, finish) {
+    sheet.innerHTML = `<p class="section-label">Tự trả lời rồi đối chiếu</p>`;
+    if (rec.done) {
+      const ol = document.createElement("ol");
+      ol.className = "delta-self";
+      set.self.forEach((text) => {
+        const li = document.createElement("li");
+        li.textContent = text;
+        ol.appendChild(li);
+      });
+      sheet.appendChild(ol);
+      return;
+    }
+    sheet.insertAdjacentHTML("beforeend", `<p class="mock-note">Bài này không có lựa chọn A–D. Hãy tự trả lời ${set.self.length} câu ra giấy trước.</p><button type="button" class="btn-primary delta-submit">Xem đáp án</button>`);
+    sheet.querySelector("button").addEventListener("click", finish);
+  }
+
+  function buildEssaySheet(set, rec, sheet, finish) {
+    sheet.innerHTML = `
+      <p class="section-label">Bài viết của bạn</p>
+      <textarea class="essay-textarea" spellcheck="false" aria-label="Bài viết" placeholder="Viết bài tại đây..."></textarea>
+      <p class="mock-note" id="deltaWords"></p>
+      ${rec.done ? `<div class="rubric-box"><strong>Tự chấm theo thang 1–6 của sách (trang 509)</strong><ul><li>Trả lời đúng và đủ yêu cầu đề</li><li>Tổ chức rõ, ý được phát triển</li><li>Chi tiết cụ thể, phục vụ luận điểm</li><li>Câu đa dạng, dùng từ chính xác</li></ul></div>` : `<button type="button" class="btn-primary delta-submit">Viết xong</button>`}
+    `;
+    const area = sheet.querySelector("textarea");
+    const words = () => (sheet.querySelector("#deltaWords").textContent = `${countWords(area.value)} từ`);
+    area.value = rec.text || "";
+    words();
+    area.addEventListener("input", () => {
+      rec.text = area.value;
+      saveState();
+      words();
+    });
+    const btn = sheet.querySelector(".delta-submit");
+    if (btn) btn.addEventListener("click", finish);
+  }
+
+  openDeltaBtn.addEventListener("click", openDeltaMenu);
+  // Nút "Mở trong sách" ở các bài tóm tắt
+  lessonContainerEl.addEventListener("click", (e) => {
+    const link = e.target.closest("[data-delta-open]");
+    if (link) openDeltaTheory(link.dataset.deltaOpen);
+  });
+
+  // =========================================================================
   // 10. POPUP DICTIONARY (TRA TỪ ĐIỂN TRỰC TIẾP)
   // =========================================================================
   function cleanWord(raw) {
@@ -1628,9 +2116,11 @@
       state.bookmarks = [];
       state.mock = null;
       state.mockHistory = [];
+      state.delta = {};
       saveState();
       renderSidebar();
-      if (isMockMode) openMockMenu();
+      if (isDeltaMode) openDeltaMenu();
+      else if (isMockMode) openMockMenu();
       else renderLesson();
     }
   });
@@ -1675,6 +2165,7 @@
     { target: "#closeSidebarBtn", sidebar: true, title: "Thu gọn menu", text: "Bấm « để ẩn menu cho rộng chỗ học. Bấm ☰ ở góc trên bên trái để mở lại." },
     { target: ".progress-summary", sidebar: true, title: "Tiến độ và từ đã lưu", text: "Xem số bài đã hoàn thành, điểm trung bình và ôn lại các từ bạn đã lưu." },
     { target: "#openMockTestBtn", sidebar: true, title: "Thi thử VSTEP.3-5", text: "Làm đề có tính giờ, thi cả 4 kỹ năng hoặc chọn riêng một kỹ năng." },
+    { target: "#openDeltaBtn", sidebar: true, title: "Sách Delta's TOEFL", text: "Học lý thuyết, làm bài tập và đề trong sách theo thứ tự từ dễ đến nâng cao, có chấm điểm và lời giải." },
     { target: "#lessonContainer .card", lesson: true, title: "Nội dung bài và tra từ", text: "Đọc nội dung bài ở đây. Click đúp vào một từ tiếng Anh để xem nghĩa, nghe phát âm và lưu từ." },
     { target: "#lessonContainer .question-card", lesson: true, title: "Bài tập", text: "Trả lời để được chấm ngay, rồi bấm “Xem đáp án & Giải thích” để hiểu lý do." },
     { target: "#themeToggleBtn", title: "Giao diện sáng hoặc tối", text: "Đổi sang nền tối nếu bạn học buổi tối cho đỡ chói mắt." },
